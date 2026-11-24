@@ -4,16 +4,16 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="curso-openpcbotv3" name="inema-course"/>
+<meta content="curso-openpcbotv3" name="ARCKHÉ-course"/>
 <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -22,17 +22,17 @@
       } else {
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -42,7 +42,7 @@
     html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -80,7 +80,7 @@
       }
     }
   </script>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "curso-openpcbotv3",
   "tracks": [
@@ -90,7 +90,7 @@
       "modules": [
         {
           "id": "1-1",
-          "title": "O que é o openpcbot v3",
+          "title": "O que Ã© o openpcbot v3",
           "topics": 6,
           "href": "curso/trilha1/modulo-1-1.html"
         },
@@ -132,7 +132,7 @@
         },
         {
           "id": "3-2",
-          "title": "Cérebro e conectores",
+          "title": "CÃ©rebro e conectores",
           "topics": 6,
           "href": "curso/trilha3/modulo-3-2.html"
         }
@@ -160,7 +160,7 @@
 }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<title>openpcbot v3: your local Jarvis | INEMA.CLUB</title>
+<title>openpcbot v3: your local Jarvis | ARCKHÉ AI</title>
 <style>
 body { font-family: 'Inter', sans-serif; }
 .dark body { background-color: #111827; }
@@ -264,24 +264,24 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 }
 .module-shell { scroll-margin-top: 5rem; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .inema-bar { margin-top: .75rem; }
+.course-meter .ARCKHÉ-bar { margin-top: .75rem; }
   </style>
 <link href="../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/curso-openpcbotv3/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-openpcbotv3/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-openpcbotv3/es/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex flex-wrap justify-between items-center min-h-14 gap-3 py-2">
 <div class="flex items-center space-x-4 min-w-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html">
-<span class="text-2xl">🧠</span>
+<span class="text-2xl">ðŸ§ </span>
 <span class="font-bold text-lg hidden sm:inline">openpcbot v3</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium" href="https://inema.pro" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-1 sm:gap-2">
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../curso/trilha1/index.html">
@@ -300,67 +300,67 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 <span class="sm:hidden">T4</span>
 <span class="hidden sm:inline">Configure and extend</span>
 </a>
-<button class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-journey-open="" type="button">
-<span aria-hidden="true">◷</span>
+<button class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" type="button">
+<span aria-hidden="true">â—·</span>
 <span class="hidden lg:inline">My journey</span>
-<span aria-hidden="true" class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Appearance" class="inema-appearance-trigger" data-inema-appearance-toggle="[data-inema-appearance]" type="button">
-<span aria-hidden="true">◑</span>
+<button aria-expanded="false" aria-label="Appearance" class="ARCKHÉ-appearance-trigger" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" type="button">
+<span aria-hidden="true">â—‘</span>
 <span class="hidden lg:inline">Appearance</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="">
-<div class="inema-pref-group">
-<span class="inema-pref-group__label">Theme</span>
-<div class="inema-segment">
-<button data-inema-set-theme="inema-dark" type="button">Dark</button>
-<button data-inema-set-theme="claro" type="button">Light</button>
-<button data-inema-set-theme="sepia" type="button">Sepia</button>
-<button data-inema-set-theme="foco" type="button">Focus</button>
-<button data-inema-set-theme="contraste" type="button">Contrast</button>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="">
+<div class="ARCKHÉ-pref-group">
+<span class="ARCKHÉ-pref-group__label">Theme</span>
+<div class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Dark</button>
+<button data-ARCKHÉ-set-theme="claro" type="button">Light</button>
+<button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button>
+<button data-ARCKHÉ-set-theme="foco" type="button">Focus</button>
+<button data-ARCKHÉ-set-theme="contraste" type="button">Contrast</button>
 </div>
 </div>
-<div class="inema-pref-group">
-<span class="inema-pref-group__label">Font</span>
-<div class="inema-segment">
-<button data-inema-set-font="inter" type="button">Inter</button>
-<button data-inema-set-font="system" type="button">System</button>
-<button data-inema-set-font="leitura" type="button">Reading</button>
+<div class="ARCKHÉ-pref-group">
+<span class="ARCKHÉ-pref-group__label">Font</span>
+<div class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
+<button data-ARCKHÉ-set-font="system" type="button">System</button>
+<button data-ARCKHÉ-set-font="leitura" type="button">Reading</button>
 </div>
 </div>
-<div class="inema-pref-group">
-<span class="inema-pref-group__label">Text</span>
-<div class="inema-segment">
-<button data-inema-set-fontscale="100" type="button">A</button>
-<button data-inema-set-fontscale="112" type="button">A+</button>
-<button data-inema-set-fontscale="125" type="button">A++</button>
+<div class="ARCKHÉ-pref-group">
+<span class="ARCKHÉ-pref-group__label">Text</span>
+<div class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
+<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
+<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
 </div>
 </div>
-<div class="inema-pref-group">
-<span class="inema-pref-group__label">Line</span>
-<div class="inema-segment">
-<button data-inema-set-linewidth="60" type="button">60</button>
-<button data-inema-set-linewidth="68" type="button">68</button>
-<button data-inema-set-linewidth="75" type="button">75</button>
+<div class="ARCKHÉ-pref-group">
+<span class="ARCKHÉ-pref-group__label">Line</span>
+<div class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-linewidth="60" type="button">60</button>
+<button data-ARCKHÉ-set-linewidth="68" type="button">68</button>
+<button data-ARCKHÉ-set-linewidth="75" type="button">75</button>
 </div>
 </div>
-<div class="inema-pref-group">
-<span class="inema-pref-group__label">Line spacing</span>
-<div class="inema-segment">
-<button data-inema-set-leading="1.45" type="button">Compact</button>
-<button data-inema-set-leading="1.7" type="button">Comfortable</button>
+<div class="ARCKHÉ-pref-group">
+<span class="ARCKHÉ-pref-group__label">Line spacing</span>
+<div class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-leading="1.45" type="button">Compact</button>
+<button data-ARCKHÉ-set-leading="1.7" type="button">Comfortable</button>
 </div>
 </div>
-<div class="inema-pref-group">
-<span class="inema-pref-group__label">Accent</span>
-<div class="inema-accent-grid">
-<button aria-label="Emerald accent" data-accent="emerald" data-inema-set-accent="emerald" type="button"></button>
-<button aria-label="Blue accent" data-accent="blue" data-inema-set-accent="blue" type="button"></button>
-<button aria-label="Purple accent" data-accent="purple" data-inema-set-accent="purple" type="button"></button>
-<button aria-label="Amber accent" data-accent="amber" data-inema-set-accent="amber" type="button"></button>
-<button aria-label="Teal accent" data-accent="teal" data-inema-set-accent="teal" type="button"></button>
-<button aria-label="Rose accent" data-accent="rose" data-inema-set-accent="rose" type="button"></button>
+<div class="ARCKHÉ-pref-group">
+<span class="ARCKHÉ-pref-group__label">Accent</span>
+<div class="ARCKHÉ-accent-grid">
+<button aria-label="Emerald accent" data-accent="emerald" data-ARCKHÉ-set-accent="emerald" type="button"></button>
+<button aria-label="Blue accent" data-accent="blue" data-ARCKHÉ-set-accent="blue" type="button"></button>
+<button aria-label="Purple accent" data-accent="purple" data-ARCKHÉ-set-accent="purple" type="button"></button>
+<button aria-label="Amber accent" data-accent="amber" data-ARCKHÉ-set-accent="amber" type="button"></button>
+<button aria-label="Teal accent" data-accent="teal" data-ARCKHÉ-set-accent="teal" type="button"></button>
+<button aria-label="Rose accent" data-accent="rose" data-ARCKHÉ-set-accent="rose" type="button"></button>
 </div>
 </div>
 </div>
@@ -380,27 +380,27 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 <header class="bg-gradient-to-br from-primary/10 via-dark-800 to-dark-900 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
 <span class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-4">COURSE V2</span>
-<h1 class="text-4xl sm:text-5xl font-bold mb-4">🤖 openpcbot v3: your local Jarvis</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Hands-on course on <code class="text-primary">openpcbotv3</code>: a multichannel personal assistant (Telegram, CLI, HTTP) with a durable SQLite queue, an Ollama manager with a RAM preflight, per-call costs and a budget, and a brain that remembers what you said. You’ll learn what it is, how to deploy it, how to use it every day, and how to make it your own.</p>
+<h1 class="text-4xl sm:text-5xl font-bold mb-4">ðŸ¤– openpcbot v3: your local Jarvis</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Hands-on course on <code class="text-primary">openpcbotv3</code>: a multichannel personal assistant (Telegram, CLI, HTTP) with a durable SQLite queue, an Ollama manager with a RAM preflight, per-call costs and a budget, and a brain that remembers what you said. Youâ€™ll learn what it is, how to deploy it, how to use it every day, and how to make it your own.</p>
 <div class="grid grid-cols-1 sm:grid-cols-4 gap-4 mt-8 max-w-4xl">
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">4</div><div class="text-xs text-neutral-400">Tracks</div></div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">8</div><div class="text-xs text-neutral-400">Modules</div></div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">48</div><div class="text-xs text-neutral-400">Topics</div></div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">~6h</div><div class="text-xs text-neutral-400">Duration</div></div>
 </div>
-<div class="mt-8 max-w-xl"><div aria-label="Course progress" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" data-inema-meter="curso">
+<div class="mt-8 max-w-xl"><div aria-label="Course progress" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" data-ARCKHÉ-meter="curso">
 <div class="flex items-center justify-between gap-4">
 <span class="text-sm text-neutral-400">Course progress</span>
-<span class="text-sm font-semibold text-primary" data-inema-meter-pct="">0%</span>
+<span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
 <div class="flex items-center justify-between gap-4 mt-1">
-<span class="text-xs text-neutral-500" data-inema-meter-frac="">0 of 0</span>
+<span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac="">0 of 0</span>
 </div>
-<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div></div>
 <div class="flex justify-start gap-3 mt-8">
 <a class="px-5 py-3 bg-primary text-dark-900 rounded-lg font-semibold hover:bg-yellow-300 transition-colors" href="../curso/trilha1/index.html">Start with Track 1</a>
-<button class="px-5 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" data-inema-journey-open="" type="button">My journey</button>
+<button class="px-5 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" data-ARCKHÉ-journey-open="" type="button">My journey</button>
 </div>
 </div>
 </header>
@@ -410,11 +410,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-6 transition-colors" href="../curso/trilha1/index.html">
 <div class="flex items-center justify-between mb-4">
-<span class="text-3xl">🧠</span>
+<span class="text-3xl">ðŸ§ </span>
 <span class="text-emerald-400 font-bold">T1</span>
 </div>
 <h2 class="text-2xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">Fundamentals</h2>
-<p class="text-neutral-400 mb-4">You’ll understand the bot’s six layers (channels, queue, orchestrator, brain, Ollama, cost) and the exact path a message takes from Telegram to the result.</p>
+<p class="text-neutral-400 mb-4">Youâ€™ll understand the botâ€™s six layers (channels, queue, orchestrator, brain, Ollama, cost) and the exact path a message takes from Telegram to the result.</p>
 <div class="flex items-center justify-between text-sm">
 <span class="text-neutral-500">~80 min</span>
 <span class="text-emerald-400">Understand what runs</span>
@@ -422,11 +422,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-6 transition-colors" href="../curso/trilha2/index.html">
 <div class="flex items-center justify-between mb-4">
-<span class="text-3xl">🚀</span>
+<span class="text-3xl">ðŸš€</span>
 <span class="text-blue-400 font-bold">T2</span>
 </div>
 <h2 class="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">Install and operate</h2>
-<p class="text-neutral-400 mb-4">You’ll finish with v3 running as a systemd service, your own Telegram bot, a green doctor check, and the ability to read logs, the dashboard, and alerts when something breaks.</p>
+<p class="text-neutral-400 mb-4">Youâ€™ll finish with v3 running as a systemd service, your own Telegram bot, a green doctor check, and the ability to read logs, the dashboard, and alerts when something breaks.</p>
 <div class="flex items-center justify-between text-sm">
 <span class="text-neutral-500">~90 min</span>
 <span class="text-blue-400">Deploy and maintain</span>
@@ -434,11 +434,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-6 transition-colors" href="../curso/trilha3/index.html">
 <div class="flex items-center justify-between mb-4">
-<span class="text-3xl">💬</span>
+<span class="text-3xl">ðŸ’¬</span>
 <span class="text-purple-400 font-bold">T3</span>
 </div>
 <h2 class="text-2xl font-bold mb-2 group-hover:text-purple-400 transition-colors">Use it every day</h2>
-<p class="text-neutral-400 mb-4">You’ll master the commands, queue, tasks, and cron, and understand how the brain stores memory, proposes facts for the vault, and ingests emails, calendars, and groups.</p>
+<p class="text-neutral-400 mb-4">Youâ€™ll master the commands, queue, tasks, and cron, and understand how the brain stores memory, proposes facts for the vault, and ingests emails, calendars, and groups.</p>
 <div class="flex items-center justify-between text-sm">
 <span class="text-neutral-500">~90 min</span>
 <span class="text-purple-400">Chat, delegate, remember</span>
@@ -446,11 +446,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-6 transition-colors" href="../curso/trilha4/index.html">
 <div class="flex items-center justify-between mb-4">
-<span class="text-3xl">🎛️</span>
+<span class="text-3xl">ðŸŽ›ï¸</span>
 <span class="text-amber-400 font-bold">T4</span>
 </div>
 <h2 class="text-2xl font-bold mb-2 group-hover:text-amber-400 transition-colors">Configure and extend</h2>
-<p class="text-neutral-400 mb-4">You’ll know how to stop and prioritize the bot and give it a personality, measure the prompt’s fixed cost, create agents and skills, adjust the budget and Ollama, and understand what comes in phases 8 and 10.</p>
+<p class="text-neutral-400 mb-4">Youâ€™ll know how to stop and prioritize the bot and give it a personality, measure the promptâ€™s fixed cost, create agents and skills, adjust the budget and Ollama, and understand what comes in phases 8 and 10.</p>
 <div class="flex items-center justify-between text-sm">
 <span class="text-neutral-500">~100 min</span>
 <span class="text-amber-400">Make it your own</span>
@@ -461,7 +461,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h2 class="text-xl font-bold mb-3 text-primary">The problem</h2>
-<p class="text-neutral-300">V2 became a 145 KB monolith, with no cost tracking, no durable queue, and it ran out of memory twice in August. A personal assistant that goes down in the middle of the night isn’t an assistant.</p>
+<p class="text-neutral-300">V2 became a 145 KB monolith, with no cost tracking, no durable queue, and it ran out of memory twice in August. A personal assistant that goes down in the middle of the night isnâ€™t an assistant.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h2 class="text-xl font-bold mb-3 text-primary">The answer</h2>
@@ -475,18 +475,18 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>openpcbot v3: your local Jarvis · INEMA.CLUB · 2026</p>
+<p>openpcbot v3: your local Jarvis Â· ARCKHÉ AI Â· 2026</p>
 </div>
-<!-- inema-backlink:v1 -->
-<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.inema.club/cursos/274-openpcbot-v3-seu-jarvis-local-instalar-usar-e-configurar/" style="color:inherit;text-decoration:underline">Full details of this course on INEMA.CLUB</a> · <a href="https://www.inema.club/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guide: how to learn artificial intelligence</a></p>
-<!-- /inema-backlink:v1 -->
+<!-- ARCKHÉ-backlink:v1 -->
+<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.ARCKHÉ AI/cursos/274-openpcbot-v3-seu-jarvis-local-instalar-usar-e-configurar/" style="color:inherit;text-decoration:underline">Full details of this course on ARCKHÉ AI</a> Â· <a href="https://www.ARCKHÉ AI/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guide: how to learn artificial intelligence</a></p>
+<!-- /ARCKHÉ-backlink:v1 -->
 </footer>
 <script>
 function toggleTopic(button) {
   var panelId = button.getAttribute('aria-controls');
   var explanation = panelId ? document.getElementById(panelId) : null;
   if (!explanation) return;
-  var moduleCard = button.closest('[data-inema-module]') || button.closest('.module-shell') || document;
+  var moduleCard = button.closest('[data-ARCKHÉ-module]') || button.closest('.module-shell') || document;
   moduleCard.querySelectorAll('.topic-explanation.active').forEach(function (exp) {
     if (exp !== explanation) {
       exp.classList.remove('active');
@@ -519,24 +519,24 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') {
-  window.INEMA.init();
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+  window.ARCKHÉ.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
   var nav = t.closest('nav');
   if (!nav) return;
-  var journey = t.closest('[data-inema-journey-open]');
-  if (journey && window.INEMA && INEMA.openJourney) {
+  var journey = t.closest('[data-ARCKHÉ-journey-open]');
+  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
     e.preventDefault();
-    INEMA.openJourney();
+    ARCKHÉ.openJourney();
     return;
   }
-  var toggle = t.closest('[data-inema-appearance-toggle]');
+  var toggle = t.closest('[data-ARCKHÉ-appearance-toggle]');
   if (toggle) {
-    var targetSel = toggle.getAttribute('data-inema-appearance-toggle');
-    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-inema-appearance]');
+    var targetSel = toggle.getAttribute('data-ARCKHÉ-appearance-toggle');
+    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHÉ-appearance]');
     if (panel) {
       var open = panel.getAttribute('data-open') !== 'true';
       panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -545,29 +545,29 @@ document.addEventListener('click', function (e) {
     return;
   }
   var pairs = [
-    ['data-inema-set-theme', 'theme'],
-    ['data-inema-set-font', 'font'],
-    ['data-inema-set-fontscale', 'fontScale'],
-    ['data-inema-set-linewidth', 'lineWidth'],
-    ['data-inema-set-leading', 'leading'],
-    ['data-inema-set-accent', 'accent']
+    ['data-ARCKHÉ-set-theme', 'theme'],
+    ['data-ARCKHÉ-set-font', 'font'],
+    ['data-ARCKHÉ-set-fontscale', 'fontScale'],
+    ['data-ARCKHÉ-set-linewidth', 'lineWidth'],
+    ['data-ARCKHÉ-set-leading', 'leading'],
+    ['data-ARCKHÉ-set-accent', 'accent']
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.INEMA && INEMA.setPref) {
+    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
-      INEMA.setPref(key, value);
+      ARCKHÉ.setPref(key, value);
       return;
     }
   }
   var theme = t.closest('#theme-toggle');
   if (theme) {
     var html = document.documentElement;
-    var next = html.classList.contains('dark') ? 'claro' : 'inema-dark';
-    if (window.INEMA && INEMA.setPref) {
-      INEMA.setPref('theme', next);
+    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark';
+    if (window.ARCKHÉ && ARCKHÉ.setPref) {
+      ARCKHÉ.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');

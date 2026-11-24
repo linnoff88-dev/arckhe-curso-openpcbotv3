@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="inema-course" content="curso-openpcbotv3">
+  <meta name="ARCKHÉ-course" content="curso-openpcbotv3">
   <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -21,17 +21,17 @@
       } else {
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -41,7 +41,7 @@
     html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -79,7 +79,7 @@
       }
     }
   </script>
-  <script type="application/json" data-inema-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
 {
   "course": "curso-openpcbotv3",
   "tracks": [
@@ -89,7 +89,7 @@
       "modules": [
         {
           "id": "1-1",
-          "title": "O que é o openpcbot v3",
+          "title": "O que Ã© o openpcbot v3",
           "topics": 6,
           "href": "curso/trilha1/modulo-1-1.html"
         },
@@ -131,7 +131,7 @@
         },
         {
           "id": "3-2",
-          "title": "Cérebro e conectores",
+          "title": "CÃ©rebro e conectores",
           "topics": 6,
           "href": "curso/trilha3/modulo-3-2.html"
         }
@@ -262,28 +262,28 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
 .module-shell { scroll-margin-top: 5rem; }
-.inema-prose pre, .inema-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
-article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
+.ARCKHÉ-prose pre, .ARCKHÉ-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+article[data-ARCKHÉ-module] > .ARCKHÉ-prose { width: 100%; min-width: 0; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .inema-bar { margin-top: .75rem; }
+.course-meter .ARCKHÉ-bar { margin-top: .75rem; }
   </style>
   <link rel="stylesheet" href="../../assets/learn.css">
   
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex flex-wrap justify-between items-center min-h-14 gap-3 py-2">
       <div class="flex items-center space-x-4 min-w-0">
         <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-          <span class="text-2xl">🧠</span>
+          <span class="text-2xl">ðŸ§ </span>
           <span class="font-bold text-lg hidden sm:inline">openpcbot v3</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         <span class="text-neutral-600">-</span>
-        <a href="https://inema.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium">PRO</a>
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium">PRO</a>
       </div>
       <div class="flex items-center gap-1 sm:gap-2">
         <a href="index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10">
@@ -302,67 +302,67 @@ article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
         <span class="sm:hidden">T4</span>
         <span class="hidden sm:inline">Configurar e estender</span>
       </a>
-        <button type="button" data-inema-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
-          <span aria-hidden="true">◷</span>
+        <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
+          <span aria-hidden="true">â—·</span>
           <span class="hidden lg:inline">Minha jornada</span>
-          <span class="inema-journey-badge hidden" data-inema-journey-badge data-count="0" aria-hidden="true"></span>
+          <span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0" aria-hidden="true"></span>
         </button>
         <div class="relative">
-          <button type="button" class="inema-appearance-trigger" data-inema-appearance-toggle="[data-inema-appearance]" aria-expanded="false" aria-label="Aparência">
-            <span aria-hidden="true">◑</span>
-            <span class="hidden lg:inline">Aparência</span>
+          <button type="button" class="ARCKHÉ-appearance-trigger" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" aria-label="AparÃªncia">
+            <span aria-hidden="true">â—‘</span>
+            <span class="hidden lg:inline">AparÃªncia</span>
           </button>
-          <div data-inema-appearance class="inema-appearance-pop right-0">
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Tema</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-theme="inema-dark">Escuro</button>
-      <button type="button" data-inema-set-theme="claro">Claro</button>
-      <button type="button" data-inema-set-theme="sepia">Sépia</button>
-      <button type="button" data-inema-set-theme="foco">Foco</button>
-      <button type="button" data-inema-set-theme="contraste">Contraste</button>
+          <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop right-0">
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Tema</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+      <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+      <button type="button" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
+      <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+      <button type="button" data-ARCKHÉ-set-theme="contraste">Contraste</button>
     </div>
   </div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Fonte</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-font="inter">Inter</button>
-      <button type="button" data-inema-set-font="system">Sistema</button>
-      <button type="button" data-inema-set-font="leitura">Leitura</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Fonte</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+      <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+      <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
     </div>
   </div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Texto</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-fontscale="100">A</button>
-      <button type="button" data-inema-set-fontscale="112">A+</button>
-      <button type="button" data-inema-set-fontscale="125">A++</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Texto</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
     </div>
   </div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Linha</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-linewidth="60">60</button>
-      <button type="button" data-inema-set-linewidth="68">68</button>
-      <button type="button" data-inema-set-linewidth="75">75</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Linha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-linewidth="60">60</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="68">68</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="75">75</button>
     </div>
   </div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Entrelinha</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-leading="1.45">Compacta</button>
-      <button type="button" data-inema-set-leading="1.7">Confortável</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Entrelinha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+      <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
     </div>
   </div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Acento</span>
-    <div class="inema-accent-grid">
-      <button type="button" data-inema-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
-<button type="button" data-inema-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
-<button type="button" data-inema-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
-<button type="button" data-inema-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
-<button type="button" data-inema-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
-<button type="button" data-inema-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Acento</span>
+    <div class="ARCKHÉ-accent-grid">
+      <button type="button" data-ARCKHÉ-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
+<button type="button" data-ARCKHÉ-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
+<button type="button" data-ARCKHÉ-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
+<button type="button" data-ARCKHÉ-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
+<button type="button" data-ARCKHÉ-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
+<button type="button" data-ARCKHÉ-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
     </div>
   </div>
 </div>
@@ -379,32 +379,32 @@ article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </nav>
-  <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-track="1">
+  <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="1">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">TRILHA 1</span>
-    <h1 class="text-3xl sm:text-4xl font-bold mb-4">🧭 Fundamentos</h1>
-    <p class="text-lg text-neutral-400 max-w-3xl">Entenda o que roda: as peças do openpcbot v3, por que ele vive ao lado do v2, e o caminho exato que uma mensagem sua percorre do Telegram até a resposta.</p>
+    <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§­ Fundamentos</h1>
+    <p class="text-lg text-neutral-400 max-w-3xl">Entenda o que roda: as peÃ§as do openpcbot v3, por que ele vive ao lado do v2, e o caminho exato que uma mensagem sua percorre do Telegram atÃ© a resposta.</p>
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-3xl">
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">2</div><div class="text-xs text-neutral-400">Módulos</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">12</div><div class="text-xs text-neutral-400">Tópicos</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">105 min</div><div class="text-xs text-neutral-400">Duração</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Essencial</div><div class="text-xs text-neutral-400">Nível</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">2</div><div class="text-xs text-neutral-400">MÃ³dulos</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">12</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">105 min</div><div class="text-xs text-neutral-400">DuraÃ§Ã£o</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Essencial</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
     </div>
-    <div class="mt-8 max-w-xl"><div data-inema-meter="trilha:1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso da trilha 1">
+    <div class="mt-8 max-w-xl"><div data-ARCKHÉ-meter="trilha:1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso da trilha 1">
   <div class="flex items-center justify-between gap-4">
     <span class="text-sm text-neutral-400">Progresso da trilha 1</span>
-    <span class="text-sm font-semibold text-primary" data-inema-meter-pct>0%</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
   </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-inema-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
   </div>
-  <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
   </div>
 </header>
 <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
   <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg viewBox="0 0 1000 260" class="w-full h-auto" role="img" aria-label="Mapa da trilha 1: a sua mensagem entra por Telegram, CLI ou HTTP, atravessa o bus, a fila e o cérebro, e sai como resposta medida pelo gateway de custo">
+<svg viewBox="0 0 1000 260" class="w-full h-auto" role="img" aria-label="Mapa da trilha 1: a sua mensagem entra por Telegram, CLI ou HTTP, atravessa o bus, a fila e o cÃ©rebro, e sai como resposta medida pelo gateway de custo">
   <defs>
     <linearGradient id="svg-t1-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient>
     <filter id="svg-t1-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -421,18 +421,18 @@ article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
   </g>
   <g filter="url(#svg-t1-glow)"><rect x="50" y="92" width="156" height="76" rx="14" fill="#0e2018" stroke="url(#svg-t1-grad)" stroke-width="2"/></g>
   <text x="128" y="124" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="19">sua mensagem</text>
-  <text x="128" y="146" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Telegram · CLI · HTTP</text>
+  <text x="128" y="146" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Telegram Â· CLI Â· HTTP</text>
   <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
     <g class="wf-a"><rect x="455" y="54" width="130" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="75" text-anchor="middle" fill="#bfe6ff">bus</text></g>
     <g class="wf-a"><rect x="455" y="114" width="130" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="135" text-anchor="middle" fill="#bfe6ff">fila</text></g>
-    <g class="wf-a"><rect x="455" y="174" width="130" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="195" text-anchor="middle" fill="#bfe6ff">cérebro</text></g>
+    <g class="wf-a"><rect x="455" y="174" width="130" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="195" text-anchor="middle" fill="#bfe6ff">cÃ©rebro</text></g>
   </g>
   <g filter="url(#svg-t1-glow)"><rect x="800" y="92" width="156" height="76" rx="14" fill="#0e2018" stroke="url(#svg-t1-grad)" stroke-width="2"/></g>
   <text x="878" y="124" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="18">resposta</text>
   <text x="878" y="146" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">com custo medido</text>
 </svg>
 </div>
-  <p class="text-sm text-neutral-400 mb-10">O que olhar: a trilha 1 percorre esse desenho da esquerda para a direita. O módulo 1.1 apresenta as peças, o 1.2 segue a seta.</p>
+  <p class="text-sm text-neutral-400 mb-10">O que olhar: a trilha 1 percorre esse desenho da esquerda para a direita. O mÃ³dulo 1.1 apresenta as peÃ§as, o 1.2 segue a seta.</p>
   <section class="mb-12">
   <h2 class="text-2xl font-bold mb-6">Mapa da trilha</h2>
   <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -441,121 +441,121 @@ article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
         <span class="text-emerald-400 font-bold text-sm">1.1</span>
         <span class="text-xs text-neutral-500">~50 min</span>
       </div>
-      <h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">🧠 O que é o openpcbot v3</h3>
-      <p class="text-xs text-neutral-400">Um Jarvis que cabe na sua máquina</p>
+      <h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ðŸ§  O que Ã© o openpcbot v3</h3>
+      <p class="text-xs text-neutral-400">Um Jarvis que cabe na sua mÃ¡quina</p>
     </a>
     <a href="#modulo-1-2" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-colors">
       <div class="flex items-center justify-between mb-2">
         <span class="text-emerald-400 font-bold text-sm">1.2</span>
         <span class="text-xs text-neutral-500">~55 min</span>
       </div>
-      <h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">🔀 O caminho de uma mensagem</h3>
+      <h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ðŸ”€ O caminho de uma mensagem</h3>
       <p class="text-xs text-neutral-400">Do Telegram ao resultado, passo a passo</p>
     </a>
   </div>
 </section>
-  <h2 class="text-2xl font-bold mb-6">Conteúdo detalhado</h2>
-  <article id="modulo-1-1" data-inema-module="1-1" data-inema-track="1" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
+  <h2 class="text-2xl font-bold mb-6">ConteÃºdo detalhado</h2>
+  <article id="modulo-1-1" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
   <div class="p-6 border-b border-dark-600">
     <div class="flex items-center justify-between mb-2">
       <span class="text-emerald-400 font-bold">1.1</span>
       <span class="text-xs text-neutral-500">~50 min</span>
     </div>
-    <h3 class="text-2xl font-bold mb-2">🧠 O que é o openpcbot v3</h3>
-    <p class="text-neutral-400 text-sm">Um Jarvis que cabe na sua máquina: as peças do assistente, de onde ele veio e o que ele já faz na versão 3.2.3.</p>
-    <div class="mt-5 max-w-md"><div data-inema-meter="modulo:1-1" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do módulo 1.1">
+    <h3 class="text-2xl font-bold mb-2">ðŸ§  O que Ã© o openpcbot v3</h3>
+    <p class="text-neutral-400 text-sm">Um Jarvis que cabe na sua mÃ¡quina: as peÃ§as do assistente, de onde ele veio e o que ele jÃ¡ faz na versÃ£o 3.2.3.</p>
+    <div class="mt-5 max-w-md"><div data-ARCKHÉ-meter="modulo:1-1" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mÃ³dulo 1.1">
   <div class="flex items-center justify-between gap-4">
-    <span class="text-sm text-neutral-400">Progresso do módulo 1.1</span>
-    <span class="text-sm font-semibold text-primary" data-inema-meter-pct>0%</span>
+    <span class="text-sm text-neutral-400">Progresso do mÃ³dulo 1.1</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
   </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-inema-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
   </div>
-  <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
   </div>
   <div class="divide-y divide-dark-600">
-    <div class="topic-item" data-inema-topic="modulo-1-1#topico-1">
+    <div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-1">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">1</span>
-    <span class="text-lg">📡</span>
-    <div><span class="font-medium">Um assistente com três portas de entrada</span><span class="text-neutral-500 text-sm ml-2">- Telegram, CLI e HTTP</span></div>
+    <span class="text-lg">ðŸ“¡</span>
+    <div><span class="font-medium">Um assistente com trÃªs portas de entrada</span><span class="text-neutral-500 text-sm ml-2">- Telegram, CLI e HTTP</span></div>
   </button>
   <div id="painel-1-1-1" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A mesma cabeça atende por três canais: o bot @inemav3bot no Telegram, o terminal com <code>npm run cli</code> e a porta HTTP local em 127.0.0.1:3142.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Saber que os canais são só adaptadores explica por que o assistente continua útil mesmo sem token do Telegram configurado.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Canal · Adaptador · ALLOWED_CHAT_ID · HTTP_BIND_V3</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">A mesma cabeÃ§a atende por trÃªs canais: o bot @ARCKHÉv3bot no Telegram, o terminal com <code>npm run cli</code> e a porta HTTP local em 127.0.0.1:3142.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Saber que os canais sÃ£o sÃ³ adaptadores explica por que o assistente continua Ãºtil mesmo sem token do Telegram configurado.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Canal Â· Adaptador Â· ALLOWED_CHAT_ID Â· HTTP_BIND_V3</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-1#topico-2">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-2">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">2</span>
-    <span class="text-lg">🧱</span>
+    <span class="text-lg">ðŸ§±</span>
     <div><span class="font-medium">As camadas que formam o v3</span><span class="text-neutral-500 text-sm ml-2">- Uma pasta por responsabilidade</span></div>
   </button>
   <div id="painel-1-1-2" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Canais, bus, fila, orquestrador, cérebro, gestor do Ollama e custo. Cada uma é uma subpasta de <code>src/</code>, nenhuma com módulo acima de 500 linhas.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Com o mapa das camadas na cabeça, qualquer erro no log já aponta para um lugar em vez de virar caça ao tesouro.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Bus · Fila durável · Orquestrador · Gateway de custo</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Canais, bus, fila, orquestrador, cÃ©rebro, gestor do Ollama e custo. Cada uma Ã© uma subpasta de <code>src/</code>, nenhuma com mÃ³dulo acima de 500 linhas.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Com o mapa das camadas na cabeÃ§a, qualquer erro no log jÃ¡ aponta para um lugar em vez de virar caÃ§a ao tesouro.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Bus Â· Fila durÃ¡vel Â· Orquestrador Â· Gateway de custo</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-1#topico-3">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-3">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">3</span>
-    <span class="text-lg">🕰️</span>
-    <div><span class="font-medium">O v3 roda ao lado do v2</span><span class="text-neutral-500 text-sm ml-2">- Estrangulamento, não corte</span></div>
+    <span class="text-lg">ðŸ•°ï¸</span>
+    <div><span class="font-medium">O v3 roda ao lado do v2</span><span class="text-neutral-500 text-sm ml-2">- Estrangulamento, nÃ£o corte</span></div>
   </button>
   <div id="painel-1-1-3" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">O v2 segue em produção no @inemaclaudebot. O v3 tem bot, porta 3142 e banco próprios, e só lê o banco do v2 por snapshot.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">As regras de coexistência explicam decisões que de fora parecem arbitrárias, como recusar o token do v2 no boot.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Estrangulamento · Erro 409 · Banco próprio · Fases 0 a 9</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O v2 segue em produÃ§Ã£o no @ARCKHÉclaudebot. O v3 tem bot, porta 3142 e banco prÃ³prios, e sÃ³ lÃª o banco do v2 por snapshot.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">As regras de coexistÃªncia explicam decisÃµes que de fora parecem arbitrÃ¡rias, como recusar o token do v2 no boot.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Estrangulamento Â· Erro 409 Â· Banco prÃ³prio Â· Fases 0 a 9</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-1#topico-4">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-4">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">4</span>
-    <span class="text-lg">🏠</span>
-    <div><span class="font-medium">O que roda local e o que vai para a nuvem</span><span class="text-neutral-500 text-sm ml-2">- Três tiers, um portão só</span></div>
+    <span class="text-lg">ðŸ </span>
+    <div><span class="font-medium">O que roda local e o que vai para a nuvem</span><span class="text-neutral-500 text-sm ml-2">- TrÃªs tiers, um portÃ£o sÃ³</span></div>
   </button>
   <div id="painel-1-1-4" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Tier local no Ollama com custo zero, tier barato no OpenRouter e tier premium pelo CLI claude. Subir de degrau registra o motivo.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o que separa um assistente com conta previsível de um que surpreende no fim do mês.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Tier · Gateway · precos.yaml · Trava em 100 %</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Tier local no Ollama com custo zero, tier barato no OpenRouter e tier premium pelo CLI claude. Subir de degrau registra o motivo.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ o que separa um assistente com conta previsÃ­vel de um que surpreende no fim do mÃªs.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Tier Â· Gateway Â· precos.yaml Â· Trava em 100 %</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-1#topico-5">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-5">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">5</span>
-    <span class="text-lg">📏</span>
+    <span class="text-lg">ðŸ“</span>
     <div><span class="font-medium">As regras de ouro do projeto</span><span class="text-neutral-500 text-sm ml-2">- Quatro linhas que evitam OOM</span></div>
   </button>
   <div id="painel-1-1-5" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Toda chamada de modelo pelo gateway, Ollama só pelo serviço systemd, módulo abaixo de 500 linhas, falha real vira linha em FALHAS.md.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cada regra existe por causa de um problema já vivido: gasto cego, memória estourada, arquivo impossível de revisar, erro repetido.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Gateway único · MemoryMax=2G · Tag do papel geral · FALHAS.md</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Toda chamada de modelo pelo gateway, Ollama sÃ³ pelo serviÃ§o systemd, mÃ³dulo abaixo de 500 linhas, falha real vira linha em FALHAS.md.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cada regra existe por causa de um problema jÃ¡ vivido: gasto cego, memÃ³ria estourada, arquivo impossÃ­vel de revisar, erro repetido.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Gateway Ãºnico Â· MemoryMax=2G Â· Tag do papel geral Â· FALHAS.md</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-1#topico-6">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-6">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">6</span>
-    <span class="text-lg">✅</span>
-    <div><span class="font-medium">O que ele já faz e o que ainda não</span><span class="text-neutral-500 text-sm ml-2">- A lista do que falta é pública</span></div>
+    <span class="text-lg">âœ…</span>
+    <div><span class="font-medium">O que ele jÃ¡ faz e o que ainda nÃ£o</span><span class="text-neutral-500 text-sm ml-2">- A lista do que falta Ã© pÃºblica</span></div>
   </button>
   <div id="painel-1-1-6" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Na 3.2.3 o bot conversa, delega, lembra, agenda, alerta e mede custo. Fase 8 (o corte) e fase 10 (MCP nativo, voz) estão anotadas, não iniciadas.</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Na 3.2.3 o bot conversa, delega, lembra, agenda, alerta e mede custo. Fase 8 (o corte) e fase 10 (MCP nativo, voz) estÃ£o anotadas, nÃ£o iniciadas.</p></div>
       <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Conhecer o limite evita cobrar do sistema algo que ele nunca prometeu, e mostra onde vale contribuir.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Versão 3.2.3 · Fase 8 · Fase 10 · 187 testes</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">VersÃ£o 3.2.3 Â· Fase 8 Â· Fase 10 Â· 187 testes</p></div>
     </div>
   </div>
 </div>
@@ -565,107 +565,107 @@ article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
     <a href="modulo-1-1.html" class="px-4 py-2 text-sm bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 rounded-lg transition-colors">Ver Completo</a>
   </div>
 </article>
-  <article id="modulo-1-2" data-inema-module="1-2" data-inema-track="1" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
+  <article id="modulo-1-2" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
   <div class="p-6 border-b border-dark-600">
     <div class="flex items-center justify-between mb-2">
       <span class="text-emerald-400 font-bold">1.2</span>
       <span class="text-xs text-neutral-500">~55 min</span>
     </div>
-    <h3 class="text-2xl font-bold mb-2">🔀 O caminho de uma mensagem</h3>
+    <h3 class="text-2xl font-bold mb-2">ðŸ”€ O caminho de uma mensagem</h3>
     <p class="text-neutral-400 text-sm">Do Telegram ao resultado, passo a passo: quem recebe, quem decide, quem responde e o que fica gravado no fim.</p>
-    <div class="mt-5 max-w-md"><div data-inema-meter="modulo:1-2" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do módulo 1.2">
+    <div class="mt-5 max-w-md"><div data-ARCKHÉ-meter="modulo:1-2" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mÃ³dulo 1.2">
   <div class="flex items-center justify-between gap-4">
-    <span class="text-sm text-neutral-400">Progresso do módulo 1.2</span>
-    <span class="text-sm font-semibold text-primary" data-inema-meter-pct>0%</span>
+    <span class="text-sm text-neutral-400">Progresso do mÃ³dulo 1.2</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
   </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-inema-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
   </div>
-  <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
   </div>
   <div class="divide-y divide-dark-600">
-    <div class="topic-item" data-inema-topic="modulo-1-2#topico-1">
+    <div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-1">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">1</span>
-    <span class="text-lg">📥</span>
-    <div><span class="font-medium">O adaptador do canal publica no bus</span><span class="text-neutral-500 text-sm ml-2">- Responder ou só observar</span></div>
+    <span class="text-lg">ðŸ“¥</span>
+    <div><span class="font-medium">O adaptador do canal publica no bus</span><span class="text-neutral-500 text-sm ml-2">- Responder ou sÃ³ observar</span></div>
   </button>
   <div id="painel-1-2-1" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Cada canal traduz o que chegou para o aviso <code>mensagem.recebida</code> no bus. Chats em TELEGRAM_CHATS_OBSERVAR alimentam o cérebro e nunca respondem.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o desacoplamento que permite trocar ou somar canais sem mexer no orquestrador nem no cérebro.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Bus · Adaptador · Chat observado · conversation_log</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Cada canal traduz o que chegou para o aviso <code>mensagem.recebida</code> no bus. Chats em TELEGRAM_CHATS_OBSERVAR alimentam o cÃ©rebro e nunca respondem.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ o desacoplamento que permite trocar ou somar canais sem mexer no orquestrador nem no cÃ©rebro.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Bus Â· Adaptador Â· Chat observado Â· conversation_log</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-2#topico-2">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-2">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">2</span>
-    <span class="text-lg">⏱️</span>
+    <span class="text-lg">â±ï¸</span>
     <div><span class="font-medium">A janela de 2 segundos e os outros modos</span><span class="text-neutral-500 text-sm ml-2">- collect, followup, steer, interrupt</span></div>
   </button>
   <div id="painel-1-2-2" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">O modo padrão junta mensagens seguidas por 2 segundos. Os outros três decidem o que fazer quando uma nova chega com outra em curso.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cada modo tem um limite honesto: steer não injeta no agente em execução e interrupt não aborta geração já em voo no Ollama.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Janela collect · Lane · Tabela prefs · Contador de geração</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O modo padrÃ£o junta mensagens seguidas por 2 segundos. Os outros trÃªs decidem o que fazer quando uma nova chega com outra em curso.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cada modo tem um limite honesto: steer nÃ£o injeta no agente em execuÃ§Ã£o e interrupt nÃ£o aborta geraÃ§Ã£o jÃ¡ em voo no Ollama.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Janela collect Â· Lane Â· Tabela prefs Â· Contador de geraÃ§Ã£o</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-2#topico-3">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-3">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">3</span>
-    <span class="text-lg">🧭</span>
-    <div><span class="font-medium">O roteador decide direto ou agente</span><span class="text-neutral-500 text-sm ml-2">- Um JSON local e grátis</span></div>
+    <span class="text-lg">ðŸ§­</span>
+    <div><span class="font-medium">O roteador decide direto ou agente</span><span class="text-neutral-500 text-sm ml-2">- Um JSON local e grÃ¡tis</span></div>
   </button>
   <div id="painel-1-2-3" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">O papel roteador usa llama3.2 e devolve {rota, agente, tier, motivo}. Quando indica consultar, especialistas só leitura rodam antes do lead.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Classificar de graça antes de gastar é a principal economia do desenho, e o campo motivo deixa a decisão auditável.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Roteador · Rota direto · Rota agente · Especialistas read-only</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O papel roteador usa llama3.2 e devolve {rota, agente, tier, motivo}. Quando indica consultar, especialistas sÃ³ leitura rodam antes do lead.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Classificar de graÃ§a antes de gastar Ã© a principal economia do desenho, e o campo motivo deixa a decisÃ£o auditÃ¡vel.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Roteador Â· Rota direto Â· Rota agente Â· Especialistas read-only</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-2#topico-4">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-4">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">4</span>
-    <span class="text-lg">💬</span>
-    <div><span class="font-medium">Resposta direta: o prompt em camadas</span><span class="text-neutral-500 text-sm ml-2">- Memória com teto de 600 tokens</span></div>
+    <span class="text-lg">ðŸ’¬</span>
+    <div><span class="font-medium">Resposta direta: o prompt em camadas</span><span class="text-neutral-500 text-sm ml-2">- MemÃ³ria com teto de 600 tokens</span></div>
   </button>
   <div id="painel-1-2-4" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Identidade, persona, USER.md, memória em três camadas (palavra-chave com FTS5, vetor bge-m3, importância e recência) e histórico do chat.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Essas camadas são pagas em toda mensagem. Saber o que ocupa espaço é o primeiro passo para cortar overhead com <code>/context</code>.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">FTS5 · Embedding bge-m3 · Salience · Vault USER.md</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Identidade, persona, USER.md, memÃ³ria em trÃªs camadas (palavra-chave com FTS5, vetor bge-m3, importÃ¢ncia e recÃªncia) e histÃ³rico do chat.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Essas camadas sÃ£o pagas em toda mensagem. Saber o que ocupa espaÃ§o Ã© o primeiro passo para cortar overhead com <code>/context</code>.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">FTS5 Â· Embedding bge-m3 Â· Salience Â· Vault USER.md</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-2#topico-5">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-5">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">5</span>
-    <span class="text-lg">🤖</span>
+    <span class="text-lg">ðŸ¤–</span>
     <div><span class="font-medium">Agente: um job na fila, um resultado</span><span class="text-neutral-500 text-sm ml-2">- Lane agente, um por vez</span></div>
   </button>
   <div id="painel-1-2-5" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A rota agente vira job na lane <code>agente</code>, e o worker roda <code>claude -p --output-format json</code> com sessão retomada e custo real registrado.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender lease, retry e idempotência explica por que nada se perde no restart e por que cancelar leva até 30 segundos.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Job · Lease · idem_key · Lead e especialistas</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">A rota agente vira job na lane <code>agente</code>, e o worker roda <code>claude -p --output-format json</code> com sessÃ£o retomada e custo real registrado.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender lease, retry e idempotÃªncia explica por que nada se perde no restart e por que cancelar leva atÃ© 30 segundos.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Job Â· Lease Â· idem_key Â· Lead e especialistas</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-1-2#topico-6">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-6">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">6</span>
-    <span class="text-lg">🧾</span>
-    <div><span class="font-medium">Depois da resposta: o que fica gravado</span><span class="text-neutral-500 text-sm ml-2">- Turno, memória, vault, custo</span></div>
+    <span class="text-lg">ðŸ§¾</span>
+    <div><span class="font-medium">Depois da resposta: o que fica gravado</span><span class="text-neutral-500 text-sm ml-2">- Turno, memÃ³ria, vault, custo</span></div>
   </button>
   <div id="painel-1-2-6" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">O turno entra no log, a mensagem vira memória classificada por regex PT-BR, um fato durável vira proposta para o vault e a chamada é gravada em chamadas_llm.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Esse rastro é o que transforma conversa em memória, e a guarda de exfiltração é o que impede um segredo de vazar na saída.</p></div>
-      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">conversation_log · Memória semantic · Proposta de vault · Guarda de exfiltração</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O turno entra no log, a mensagem vira memÃ³ria classificada por regex PT-BR, um fato durÃ¡vel vira proposta para o vault e a chamada Ã© gravada em chamadas_llm.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Esse rastro Ã© o que transforma conversa em memÃ³ria, e a guarda de exfiltraÃ§Ã£o Ã© o que impede um segredo de vazar na saÃ­da.</p></div>
+      <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">conversation_log Â· MemÃ³ria semantic Â· Proposta de vault Â· Guarda de exfiltraÃ§Ã£o</p></div>
     </div>
   </div>
 </div>
@@ -677,7 +677,7 @@ article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
 </article>
   <div class="flex justify-start gap-4 mt-10">
     <a href="../../index.html" class="px-5 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">Voltar ao curso</a>
-<a href="../trilha2/index.html" class="px-5 py-3 bg-blue-500/20 text-blue-400 border border-blue-500/30 rounded-lg font-semibold hover:bg-blue-500/30 transition-colors">Próxima trilha</a>
+<a href="../trilha2/index.html" class="px-5 py-3 bg-blue-500/20 text-blue-400 border border-blue-500/30 rounded-lg font-semibold hover:bg-blue-500/30 transition-colors">PrÃ³xima trilha</a>
   </div>
 </main>
 <div id="modal-1-1" class="modal hidden fixed inset-0 z-50 flex items-center p-2 sm:p-4 bg-black/80" onclick="if(event.target === this) closeModal()">
@@ -685,11 +685,11 @@ article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
     <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
       <div class="flex items-center space-x-3">
         <span class="text-emerald-400 font-bold">1.1</span>
-        <span class="font-semibold">O que é o openpcbot v3</span>
+        <span class="font-semibold">O que Ã© o openpcbot v3</span>
       </div>
       <button type="button" data-modal-close onclick="closeModal()" class="text-neutral-400 hover:text-white text-2xl leading-none" aria-label="Fechar modal">&times;</button>
     </div>
-    <iframe src="modulo-1-1.html" class="flex-1 w-full rounded-b-xl" title="O que é o openpcbot v3"></iframe>
+    <iframe src="modulo-1-1.html" class="flex-1 w-full rounded-b-xl" title="O que Ã© o openpcbot v3"></iframe>
   </div>
 </div>
 <div id="modal-1-2" class="modal hidden fixed inset-0 z-50 flex items-center p-2 sm:p-4 bg-black/80" onclick="if(event.target === this) closeModal()">
@@ -706,7 +706,7 @@ article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
 </div>
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>openpcbot v3: seu Jarvis local · INEMA.CLUB · 2026</p>
+      <p>openpcbot v3: seu Jarvis local Â· ARCKHÉ AI Â· 2026</p>
     </div>
   </footer>
   <script>
@@ -714,7 +714,7 @@ function toggleTopic(button) {
   var panelId = button.getAttribute('aria-controls');
   var explanation = panelId ? document.getElementById(panelId) : null;
   if (!explanation) return;
-  var moduleCard = button.closest('[data-inema-module]') || button.closest('.module-shell') || document;
+  var moduleCard = button.closest('[data-ARCKHÉ-module]') || button.closest('.module-shell') || document;
   moduleCard.querySelectorAll('.topic-explanation.active').forEach(function (exp) {
     if (exp !== explanation) {
       exp.classList.remove('active');
@@ -747,24 +747,24 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') {
-  window.INEMA.init();
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+  window.ARCKHÉ.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
   var nav = t.closest('nav');
   if (!nav) return;
-  var journey = t.closest('[data-inema-journey-open]');
-  if (journey && window.INEMA && INEMA.openJourney) {
+  var journey = t.closest('[data-ARCKHÉ-journey-open]');
+  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
     e.preventDefault();
-    INEMA.openJourney();
+    ARCKHÉ.openJourney();
     return;
   }
-  var toggle = t.closest('[data-inema-appearance-toggle]');
+  var toggle = t.closest('[data-ARCKHÉ-appearance-toggle]');
   if (toggle) {
-    var targetSel = toggle.getAttribute('data-inema-appearance-toggle');
-    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-inema-appearance]');
+    var targetSel = toggle.getAttribute('data-ARCKHÉ-appearance-toggle');
+    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHÉ-appearance]');
     if (panel) {
       var open = panel.getAttribute('data-open') !== 'true';
       panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -773,29 +773,29 @@ document.addEventListener('click', function (e) {
     return;
   }
   var pairs = [
-    ['data-inema-set-theme', 'theme'],
-    ['data-inema-set-font', 'font'],
-    ['data-inema-set-fontscale', 'fontScale'],
-    ['data-inema-set-linewidth', 'lineWidth'],
-    ['data-inema-set-leading', 'leading'],
-    ['data-inema-set-accent', 'accent']
+    ['data-ARCKHÉ-set-theme', 'theme'],
+    ['data-ARCKHÉ-set-font', 'font'],
+    ['data-ARCKHÉ-set-fontscale', 'fontScale'],
+    ['data-ARCKHÉ-set-linewidth', 'lineWidth'],
+    ['data-ARCKHÉ-set-leading', 'leading'],
+    ['data-ARCKHÉ-set-accent', 'accent']
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.INEMA && INEMA.setPref) {
+    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
-      INEMA.setPref(key, value);
+      ARCKHÉ.setPref(key, value);
       return;
     }
   }
   var theme = t.closest('#theme-toggle');
   if (theme) {
     var html = document.documentElement;
-    var next = html.classList.contains('dark') ? 'claro' : 'inema-dark';
-    if (window.INEMA && INEMA.setPref) {
-      INEMA.setPref('theme', next);
+    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark';
+    if (window.ARCKHÉ && ARCKHÉ.setPref) {
+      ARCKHÉ.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');

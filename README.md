@@ -1,4 +1,4 @@
-﻿# Curso: openpcbot v3, seu Jarvis local
+# Curso: openpcbot v3, seu Jarvis local
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,9 +6,9 @@
 </div>
 
 
-Curso completo sobre o [openpcbotv3](https://github.com/inematds/openpcbotv3): o que Ã©, como instalar e operar, como usar no dia a dia e como configurar e estender. Formato INEMA.CLUB v2 (dark Ã¢mbar com camada de aprendizagem: progresso, marcar lido, dÃºvidas, anotaÃ§Ãµes, minha jornada, temas).
+Curso completo sobre o [openpcbotv3](https://github.com/linnoff88-dev/openpcbotv3): o que Ã©, como instalar e operar, como usar no dia a dia e como configurar e estender. Formato ARCKHÉ AI v2 (dark Ã¢mbar com camada de aprendizagem: progresso, marcar lido, dÃºvidas, anotaÃ§Ãµes, minha jornada, temas).
 
-**No ar:** https://inematds.github.io/curso-openpcbotv3/
+**No ar:** https://linnoff88-dev.github.io/
 
 ## Trilhas
 
@@ -41,13 +41,13 @@ PLANO-CURSO.md        plano tÃ³pico a tÃ³pico
 
 Mudou o projeto? Atualize o mÃ³dulo correspondente e rode `python3 scripts/verificar.py` antes do push. O manifesto embutido precisa ser idÃªntico em todas as pÃ¡ginas (o script confere).
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/274-openpcbot-v3-seu-jarvis-local-instalar-usar-e-configurar/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/274-openpcbot-v3-seu-jarvis-local-instalar-usar-e-configurar/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 

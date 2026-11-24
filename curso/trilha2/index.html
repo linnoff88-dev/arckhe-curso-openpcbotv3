@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="inema-course" content="curso-openpcbotv3">
+  <meta name="ARCKHÉ-course" content="curso-openpcbotv3">
   <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -21,17 +21,17 @@
       } else {
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -41,7 +41,7 @@
     html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -70,7 +70,7 @@
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
       primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
-  <script type="application/json" data-inema-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
 {
   "course": "curso-openpcbotv3",
   "tracks": [
@@ -80,7 +80,7 @@
       "modules": [
         {
           "id": "1-1",
-          "title": "O que é o openpcbot v3",
+          "title": "O que Ã© o openpcbot v3",
           "topics": 6,
           "href": "curso/trilha1/modulo-1-1.html"
         },
@@ -122,7 +122,7 @@
         },
         {
           "id": "3-2",
-          "title": "Cérebro e conectores",
+          "title": "CÃ©rebro e conectores",
           "topics": 6,
           "href": "curso/trilha3/modulo-3-2.html"
         }
@@ -206,10 +206,10 @@ html:not(.dark) .border-red-500\/30 { border-color: rgba(220, 38, 38, 0.24); } h
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
 .module-shell { scroll-margin-top: 5rem; }
-.inema-prose pre, .inema-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
-article[data-inema-module] > .inema-prose { width: 100%; min-width: 0; }
+.ARCKHÉ-prose pre, .ARCKHÉ-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+article[data-ARCKHÉ-module] > .ARCKHÉ-prose { width: 100%; min-width: 0; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .inema-bar { margin-top: .75rem; }
+.course-meter .ARCKHÉ-bar { margin-top: .75rem; }
 table.tabela-ops { width: 100%; border-collapse: collapse; font-size: .875rem; }
 table.tabela-ops th, table.tabela-ops td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid #374151; vertical-align: top; }
 html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { border-bottom-color: #d1d5db; }
@@ -218,19 +218,19 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
 
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex flex-wrap justify-between items-center min-h-14 gap-3 py-2">
       <div class="flex items-center space-x-4 min-w-0">
         <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-          <span class="text-2xl">🧠</span>
+          <span class="text-2xl">ðŸ§ </span>
           <span class="font-bold text-lg hidden sm:inline">openpcbot v3</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         <span class="text-neutral-600">-</span>
-        <a href="https://inema.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
 </div>
       <div class="flex items-center gap-1 sm:gap-2">
         <a href="../trilha1/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -249,62 +249,62 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
         <span class="sm:hidden">T4</span>
         <span class="hidden sm:inline">Configurar e estender</span>
       </a>
-        <button type="button" data-inema-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
-          <span aria-hidden="true">◷</span>
+        <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
+          <span aria-hidden="true">â—·</span>
           <span class="hidden lg:inline">Minha jornada</span>
-          <span class="inema-journey-badge hidden" data-inema-journey-badge data-count="0" aria-hidden="true"></span>
+          <span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0" aria-hidden="true"></span>
 </button>
         <div class="relative">
-          <button type="button" class="inema-appearance-trigger" data-inema-appearance-toggle="[data-inema-appearance]" aria-expanded="false" aria-label="Aparência">
-            <span aria-hidden="true">◑</span>
-            <span class="hidden lg:inline">Aparência</span>
+          <button type="button" class="ARCKHÉ-appearance-trigger" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" aria-label="AparÃªncia">
+            <span aria-hidden="true">â—‘</span>
+            <span class="hidden lg:inline">AparÃªncia</span>
 </button>
-          <div data-inema-appearance class="inema-appearance-pop right-0">
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Tema</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-theme="inema-dark">Escuro</button>
-      <button type="button" data-inema-set-theme="claro">Claro</button>
-      <button type="button" data-inema-set-theme="sepia">Sépia</button>
-      <button type="button" data-inema-set-theme="foco">Foco</button>
-      <button type="button" data-inema-set-theme="contraste">Contraste</button>
+          <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop right-0">
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Tema</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+      <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+      <button type="button" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
+      <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+      <button type="button" data-ARCKHÉ-set-theme="contraste">Contraste</button>
 </div></div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Fonte</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-font="inter">Inter</button>
-      <button type="button" data-inema-set-font="system">Sistema</button>
-      <button type="button" data-inema-set-font="leitura">Leitura</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Fonte</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+      <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+      <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
 </div></div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Texto</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-fontscale="100">A</button>
-      <button type="button" data-inema-set-fontscale="112">A+</button>
-      <button type="button" data-inema-set-fontscale="125">A++</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Texto</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
 </div></div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Linha</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-linewidth="60">60</button>
-      <button type="button" data-inema-set-linewidth="68">68</button>
-      <button type="button" data-inema-set-linewidth="75">75</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Linha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-linewidth="60">60</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="68">68</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="75">75</button>
 </div></div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Entrelinha</span>
-    <div class="inema-segment">
-      <button type="button" data-inema-set-leading="1.45">Compacta</button>
-      <button type="button" data-inema-set-leading="1.7">Confortável</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Entrelinha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+      <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
 </div></div>
-  <div class="inema-pref-group">
-    <span class="inema-pref-group__label">Acento</span>
-    <div class="inema-accent-grid">
-      <button type="button" data-inema-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
-<button type="button" data-inema-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
-<button type="button" data-inema-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
-<button type="button" data-inema-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
-<button type="button" data-inema-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
-<button type="button" data-inema-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Acento</span>
+    <div class="ARCKHÉ-accent-grid">
+      <button type="button" data-ARCKHÉ-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
+<button type="button" data-ARCKHÉ-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
+<button type="button" data-ARCKHÉ-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
+<button type="button" data-ARCKHÉ-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
+<button type="button" data-ARCKHÉ-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
+<button type="button" data-ARCKHÉ-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
 </div></div></div></div>
         <button id="theme-toggle" type="button" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" aria-label="Alternar tema claro e escuro">
           <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20">
@@ -314,32 +314,32 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
             <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zM10 15a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path>
 </svg></button></div></div></div>
 </nav>
-  <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-track="2">
+  <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="2">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">TRILHA 2</span>
-    <h1 class="text-3xl sm:text-4xl font-bold mb-4">🚀 Instalar e operar</h1>
-    <p class="text-lg text-neutral-400 max-w-3xl">Coloque no ar e mantenha no ar: do clone ao serviço do systemd, e depois o dia a dia de quem opera. Diagnóstico, logs, alertas, backup e o procedimento de quando quebra.</p>
+    <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸš€ Instalar e operar</h1>
+    <p class="text-lg text-neutral-400 max-w-3xl">Coloque no ar e mantenha no ar: do clone ao serviÃ§o do systemd, e depois o dia a dia de quem opera. DiagnÃ³stico, logs, alertas, backup e o procedimento de quando quebra.</p>
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-3xl">
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">2</div><div class="text-xs text-neutral-400">Módulos</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">12</div><div class="text-xs text-neutral-400">Tópicos</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">90 min</div><div class="text-xs text-neutral-400">Duração</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Prático</div><div class="text-xs text-neutral-400">Tipo</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">2</div><div class="text-xs text-neutral-400">MÃ³dulos</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">12</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">90 min</div><div class="text-xs text-neutral-400">DuraÃ§Ã£o</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrÃ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-    <div class="mt-8 max-w-xl"><div data-inema-meter="trilha:2" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso da trilha 2">
+    <div class="mt-8 max-w-xl"><div data-ARCKHÉ-meter="trilha:2" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso da trilha 2">
   <div class="flex items-center justify-between gap-4">
     <span class="text-sm text-neutral-400">Progresso da trilha 2</span>
-    <span class="text-sm font-semibold text-primary" data-inema-meter-pct>0%</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
 </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-inema-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
 </div>
-  <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
 </div>
 </header>
 <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
   <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg viewBox="0 0 1000 260" class="w-full h-auto" role="img" aria-label="A trilha em dois tempos: à esquerda, subir o v3 (pré-requisitos, bot próprio, .env, config YAML, unit do systemd); no centro, o serviço openpcbotv3 na porta 3142 ao lado do v2; à direita, operar (doctor, journal e dashboard, alertas no Telegram, backup noturno)">
+<svg viewBox="0 0 1000 260" class="w-full h-auto" role="img" aria-label="A trilha em dois tempos: Ã  esquerda, subir o v3 (prÃ©-requisitos, bot prÃ³prio, .env, config YAML, unit do systemd); no centro, o serviÃ§o openpcbotv3 na porta 3142 ao lado do v2; Ã  direita, operar (doctor, journal e dashboard, alertas no Telegram, backup noturno)">
   <defs>
     <linearGradient id="svg-trilha2-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
     <filter id="svg-trilha2-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -359,7 +359,7 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
     <path d="M580,130 C660,130 680,200 760,200" marker-end="url(#svg-trilha2-ah)"/>
 </g>
   <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-    <g class="wf-a"><rect x="54" y="44" width="182" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="145" y="65" text-anchor="middle" fill="#bfe6ff">pré-requisitos</text></g>
+    <g class="wf-a"><rect x="54" y="44" width="182" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="145" y="65" text-anchor="middle" fill="#bfe6ff">prÃ©-requisitos</text></g>
     <g class="wf-a"><rect x="54" y="114" width="182" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="145" y="135" text-anchor="middle" fill="#bfe6ff">.env e config/*.yaml</text></g>
     <g class="wf-a"><rect x="54" y="184" width="182" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="145" y="205" text-anchor="middle" fill="#bfe6ff">unit do systemd</text></g>
     <rect x="760" y="44" width="186" height="32" rx="9" fill="#0e1b26" stroke="#60a5fa" stroke-width="2"/><text x="853" y="65" text-anchor="middle" fill="#bfe6ff">doctor e doctor --deep</text>
@@ -379,124 +379,124 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
         <span class="text-blue-400 font-bold text-sm">2.1</span>
         <span class="text-xs text-neutral-500">~45 min</span>
 </div>
-      <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🚀 Subir o v3</h3>
-      <p class="text-xs text-neutral-400">Do clone ao serviço em 20 minutos</p>
+      <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸš€ Subir o v3</h3>
+      <p class="text-xs text-neutral-400">Do clone ao serviÃ§o em 20 minutos</p>
 </a>
     <a href="#modulo-2-2" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-colors">
       <div class="flex items-center justify-between mb-2">
         <span class="text-blue-400 font-bold text-sm">2.2</span>
         <span class="text-xs text-neutral-500">~45 min</span>
 </div>
-      <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">🩺 Operar no dia a dia</h3>
-      <p class="text-xs text-neutral-400">Diagnóstico, logs e o que fazer quando quebra</p>
+      <h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ©º Operar no dia a dia</h3>
+      <p class="text-xs text-neutral-400">DiagnÃ³stico, logs e o que fazer quando quebra</p>
 </a>
 </div>
 </section>
-  <h2 class="text-2xl font-bold mb-6">Conteúdo detalhado</h2>
-  <article id="modulo-2-1" data-inema-module="2-1" data-inema-track="2" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
+  <h2 class="text-2xl font-bold mb-6">ConteÃºdo detalhado</h2>
+  <article id="modulo-2-1" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
   <div class="p-6 border-b border-dark-600">
     <div class="flex items-center justify-between mb-2">
       <span class="text-blue-400 font-bold">2.1</span>
       <span class="text-xs text-neutral-500">~45 min</span>
 </div>
-    <h3 class="text-2xl font-bold mb-2">🚀 Subir o v3</h3>
-    <p class="text-neutral-400 text-sm">Pré-requisitos na máquina, bot próprio no BotFather, o <code>.env</code> mínimo, os três YAML de <code>config/</code>, a unit de usuário do systemd e a primeira conversa.</p>
-    <div class="mt-5 max-w-md"><div data-inema-meter="modulo:2-1" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do módulo 2.1">
+    <h3 class="text-2xl font-bold mb-2">ðŸš€ Subir o v3</h3>
+    <p class="text-neutral-400 text-sm">PrÃ©-requisitos na mÃ¡quina, bot prÃ³prio no BotFather, o <code>.env</code> mÃ­nimo, os trÃªs YAML de <code>config/</code>, a unit de usuÃ¡rio do systemd e a primeira conversa.</p>
+    <div class="mt-5 max-w-md"><div data-ARCKHÉ-meter="modulo:2-1" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mÃ³dulo 2.1">
   <div class="flex items-center justify-between gap-4">
-    <span class="text-sm text-neutral-400">Progresso do módulo 2.1</span>
-    <span class="text-sm font-semibold text-primary" data-inema-meter-pct>0%</span>
+    <span class="text-sm text-neutral-400">Progresso do mÃ³dulo 2.1</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
 </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-inema-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
 </div>
-  <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
 </div>
   <div class="divide-y divide-dark-600">
-    <div class="topic-item" data-inema-topic="modulo-2-1#topico-1">
+    <div class="topic-item" data-ARCKHÉ-topic="modulo-2-1#topico-1">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-1-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">1</span>
-    <span class="text-lg">📋</span>
+    <span class="text-lg">ðŸ“‹</span>
     <div>
-      <span class="font-medium">Pré-requisitos</span>
+      <span class="font-medium">PrÃ©-requisitos</span>
       <span class="text-neutral-500 text-sm ml-2">- Node, Ollama, claude, .env do v2</span>
 </div>
 </button>
   <div id="painel-2-1-1" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">Quatro coisas prontas antes do primeiro boot: Node, o Ollama como serviço do systemd na porta 11434, o CLI <code>claude</code> no PATH e o <code>.env</code> do v2, de onde vêm as keys compartilhadas em runtime.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">Quatro coisas prontas antes do primeiro boot: Node, o Ollama como serviÃ§o do systemd na porta 11434, o CLI <code>claude</code> no PATH e o <code>.env</code> do v2, de onde vÃªm as keys compartilhadas em runtime.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">O <code>npm run doctor</code> aponta exatamente o que falta antes de você configurar qualquer coisa, e sai com código 1 se houver falha crítica.</p></div>
+        <p class="text-neutral-300 text-sm">O <code>npm run doctor</code> aponta exatamente o que falta antes de vocÃª configurar qualquer coisa, e sai com cÃ³digo 1 se houver falha crÃ­tica.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">Ollama via systemd · claude CLI · keys em runtime · doctor</p></div>
+        <p class="text-neutral-300 text-sm">Ollama via systemd Â· claude CLI Â· keys em runtime Â· doctor</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-1#topico-2">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-1#topico-2">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-1-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">2</span>
-    <span class="text-lg">🤖</span>
+    <span class="text-lg">ðŸ¤–</span>
     <div>
-      <span class="font-medium">Bot próprio e o token</span>
-      <span class="text-neutral-500 text-sm ml-2">- O do v2 é recusado</span>
+      <span class="font-medium">Bot prÃ³prio e o token</span>
+      <span class="text-neutral-500 text-sm ml-2">- O do v2 Ã© recusado</span>
 </div>
 </button>
   <div id="painel-2-1-2" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
         <p class="text-neutral-300 text-sm">Um bot novo no BotFather e o token dele em <code>TELEGRAM_BOT_TOKEN_V3</code>. O v3 reconhece o token do v2 e recusa subir com ele.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">Dois processos chamando <code>getUpdates</code> com o mesmo token recebem 409 e os dois bots ficam surdos, inclusive o que já está em produção.</p></div>
+        <p class="text-neutral-300 text-sm">Dois processos chamando <code>getUpdates</code> com o mesmo token recebem 409 e os dois bots ficam surdos, inclusive o que jÃ¡ estÃ¡ em produÃ§Ã£o.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">BotFather · getUpdates · 409 · bot id</p></div>
+        <p class="text-neutral-300 text-sm">BotFather Â· getUpdates Â· 409 Â· bot id</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-1#topico-3">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-1#topico-3">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-1-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">3</span>
-    <span class="text-lg">⚙️</span>
+    <span class="text-lg">âš™ï¸</span>
     <div>
       <span class="font-medium">O .env do v3</span>
-      <span class="text-neutral-500 text-sm ml-2">- Só o que é deste bot</span>
+      <span class="text-neutral-500 text-sm ml-2">- SÃ³ o que Ã© deste bot</span>
 </div>
 </button>
   <div id="painel-2-1-3" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">Token, <code>PORT_V3</code> (3142), <code>HTTP_BIND_V3</code> (127.0.0.1), <code>DASHBOARD_TOKEN_V3</code>, <code>PISO_RAM_GB</code> (40) e <code>ORCAMENTO_MENSAL_USD</code> (50). As keys compartilhadas não se duplicam aqui.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">Token, <code>PORT_V3</code> (3142), <code>HTTP_BIND_V3</code> (127.0.0.1), <code>DASHBOARD_TOKEN_V3</code>, <code>PISO_RAM_GB</code> (40) e <code>ORCAMENTO_MENSAL_USD</code> (50). As keys compartilhadas nÃ£o se duplicam aqui.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">A precedência é fixa: o que já está no processo ganha do <code>.env</code> do v3, que ganha do <code>.env</code> do v2. Saber disso evita caçar valor fantasma.</p></div>
+        <p class="text-neutral-300 text-sm">A precedÃªncia Ã© fixa: o que jÃ¡ estÃ¡ no processo ganha do <code>.env</code> do v3, que ganha do <code>.env</code> do v2. Saber disso evita caÃ§ar valor fantasma.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">ALLOWED_CHAT_ID · PORT_V3 · PISO_RAM_GB · precedência</p></div>
+        <p class="text-neutral-300 text-sm">ALLOWED_CHAT_ID Â· PORT_V3 Â· PISO_RAM_GB Â· precedÃªncia</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-1#topico-4">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-1#topico-4">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-1-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">4</span>
-    <span class="text-lg">🧩</span>
+    <span class="text-lg">ðŸ§©</span>
     <div>
       <span class="font-medium">config/*.yaml</span>
-      <span class="text-neutral-500 text-sm ml-2">- Papéis, preços, orçamento</span>
+      <span class="text-neutral-500 text-sm ml-2">- PapÃ©is, preÃ§os, orÃ§amento</span>
 </div>
 </button>
   <div id="painel-2-1-4" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm"><code>ollama.yaml</code> define os papéis roteador, geral e embed (com piso de RAM e probe), <code>precos.yaml</code> traz USD por milhão de tokens por tier e <code>orcamento.yaml</code> o teto do mês.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm"><code>ollama.yaml</code> define os papÃ©is roteador, geral e embed (com piso de RAM e probe), <code>precos.yaml</code> traz USD por milhÃ£o de tokens por tier e <code>orcamento.yaml</code> o teto do mÃªs.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">As tags de modelo precisam ser as mesmas do v2: um modelo grande residente serve os dois bots. Mudar só de um lado leva a máquina a OOM.</p></div>
+        <p class="text-neutral-300 text-sm">As tags de modelo precisam ser as mesmas do v2: um modelo grande residente serve os dois bots. Mudar sÃ³ de um lado leva a mÃ¡quina a OOM.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">Papel · tag do modelo · tier · keep_alive</p></div>
+        <p class="text-neutral-300 text-sm">Papel Â· tag do modelo Â· tier Â· keep_alive</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-1#topico-5">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-1#topico-5">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-1-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">5</span>
-    <span class="text-lg">🛠</span>
+    <span class="text-lg">ðŸ› </span>
     <div>
       <span class="font-medium">instalar-servico.sh</span>
       <span class="text-neutral-500 text-sm ml-2">- Build, unit, restart sem sudo</span>
@@ -504,19 +504,19 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
 </button>
   <div id="painel-2-1-5" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">Um script que copia a unit para <code>~/.config/systemd/user/</code>, roda <code>npm run build</code>, recarrega o systemd, habilita e reinicia o serviço, e imprime status e <code>MemoryMax</code>.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">Um script que copia a unit para <code>~/.config/systemd/user/</code>, roda <code>npm run build</code>, recarrega o systemd, habilita e reinicia o serviÃ§o, e imprime status e <code>MemoryMax</code>.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">É o mesmo comando para o primeiro boot e para qualquer restart depois de mexer em <code>src/</code> ou no <code>.env</code>. Tudo com <code>systemctl --user</code>, sem tocar no v2.</p></div>
+        <p class="text-neutral-300 text-sm">Ã‰ o mesmo comando para o primeiro boot e para qualquer restart depois de mexer em <code>src/</code> ou no <code>.env</code>. Tudo com <code>systemctl --user</code>, sem tocar no v2.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">unit de usuário · MemoryMax 2G · Restart=on-failure · npm run build</p></div>
+        <p class="text-neutral-300 text-sm">unit de usuÃ¡rio Â· MemoryMax 2G Â· Restart=on-failure Â· npm run build</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-1#topico-6">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-1#topico-6">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-1-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">6</span>
-    <span class="text-lg">💬</span>
+    <span class="text-lg">ðŸ’¬</span>
     <div>
       <span class="font-medium">Primeira conversa</span>
       <span class="text-neutral-500 text-sm ml-2">- /versao, /health, /chatid</span>
@@ -524,12 +524,12 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
 </button>
   <div id="painel-2-1-6" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">Três comandos que provam o essencial: qual binário respondeu, se o bot enxerga Ollama, RAM e fila, e se o seu chat é o permitido. Sem Telegram, o mesmo teste sai por <code>npm run cli</code>.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">TrÃªs comandos que provam o essencial: qual binÃ¡rio respondeu, se o bot enxerga Ollama, RAM e fila, e se o seu chat Ã© o permitido. Sem Telegram, o mesmo teste sai por <code>npm run cli</code>.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">Você confirma o caminho inteiro antes de confiar tarefa nenhuma ao bot, e descobre cedo se ficou rodando uma versão antiga.</p></div>
+        <p class="text-neutral-300 text-sm">VocÃª confirma o caminho inteiro antes de confiar tarefa nenhuma ao bot, e descobre cedo se ficou rodando uma versÃ£o antiga.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">/versao · /health · /chatid · POST /mensagem</p></div>
+        <p class="text-neutral-300 text-sm">/versao Â· /health Â· /chatid Â· POST /mensagem</p></div>
 </div>
 </div>
 </div>
@@ -539,30 +539,30 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
     <a href="modulo-2-1.html" class="px-4 py-2 text-sm bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 rounded-lg transition-colors">Ver Completo</a>
 </div>
 </article>
-  <article id="modulo-2-2" data-inema-module="2-2" data-inema-track="2" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
+  <article id="modulo-2-2" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
   <div class="p-6 border-b border-dark-600">
     <div class="flex items-center justify-between mb-2">
       <span class="text-blue-400 font-bold">2.2</span>
       <span class="text-xs text-neutral-500">~45 min</span>
 </div>
-    <h3 class="text-2xl font-bold mb-2">🩺 Operar no dia a dia</h3>
-    <p class="text-neutral-400 text-sm">Diagnóstico com <code>doctor</code>, journal e dashboard, os comandos de saúde e custo, alertas com dedupe, backup noturno e o procedimento de quando quebra.</p>
-    <div class="mt-5 max-w-md"><div data-inema-meter="modulo:2-2" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do módulo 2.2">
+    <h3 class="text-2xl font-bold mb-2">ðŸ©º Operar no dia a dia</h3>
+    <p class="text-neutral-400 text-sm">DiagnÃ³stico com <code>doctor</code>, journal e dashboard, os comandos de saÃºde e custo, alertas com dedupe, backup noturno e o procedimento de quando quebra.</p>
+    <div class="mt-5 max-w-md"><div data-ARCKHÉ-meter="modulo:2-2" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mÃ³dulo 2.2">
   <div class="flex items-center justify-between gap-4">
-    <span class="text-sm text-neutral-400">Progresso do módulo 2.2</span>
-    <span class="text-sm font-semibold text-primary" data-inema-meter-pct>0%</span>
+    <span class="text-sm text-neutral-400">Progresso do mÃ³dulo 2.2</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
 </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-inema-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
 </div>
-  <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
 </div>
   <div class="divide-y divide-dark-600">
-    <div class="topic-item" data-inema-topic="modulo-2-2#topico-1">
+    <div class="topic-item" data-ARCKHÉ-topic="modulo-2-2#topico-1">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-2-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">1</span>
-    <span class="text-lg">🔎</span>
+    <span class="text-lg">ðŸ”Ž</span>
     <div>
       <span class="font-medium">doctor e doctor --deep</span>
       <span class="text-neutral-500 text-sm ml-2">- Config contra realidade</span>
@@ -570,59 +570,59 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
 </button>
   <div id="painel-2-2-1" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">O <code>npm run doctor</code> lê configuração, RAM, modelos, CLIs e units sem mudar nada. O <code>--deep</code> acrescenta quatro probes reais: health, sendMessage, modelo roteador pelo gateway e um job na lane io.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">O <code>npm run doctor</code> lÃª configuraÃ§Ã£o, RAM, modelos, CLIs e units sem mudar nada. O <code>--deep</code> acrescenta quatro probes reais: health, sendMessage, modelo roteador pelo gateway e um job na lane io.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">Só o probe da fila revela serviço no ar com binário antigo, um erro que a configuração sozinha nunca mostra.</p></div>
+        <p class="text-neutral-300 text-sm">SÃ³ o probe da fila revela serviÃ§o no ar com binÃ¡rio antigo, um erro que a configuraÃ§Ã£o sozinha nunca mostra.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">Falha crítica · probe · doctor-probe · lane io</p></div>
+        <p class="text-neutral-300 text-sm">Falha crÃ­tica Â· probe Â· doctor-probe Â· lane io</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-2#topico-2">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-2#topico-2">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-2-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">2</span>
-    <span class="text-lg">📜</span>
+    <span class="text-lg">ðŸ“œ</span>
     <div>
       <span class="font-medium">Journal e dashboard</span>
-      <span class="text-neutral-500 text-sm ml-2">- As duas janelas do serviço</span>
+      <span class="text-neutral-500 text-sm ml-2">- As duas janelas do serviÃ§o</span>
 </div>
 </button>
   <div id="painel-2-2-2" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">Log pino em JSON no journal do systemd do usuário, e um dashboard em <code>127.0.0.1:3142</code> com health, Ollama e RAM, fila por lane, custo de 14 dias, memória e jobs recentes.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">Log pino em JSON no journal do systemd do usuÃ¡rio, e um dashboard em <code>127.0.0.1:3142</code> com health, Ollama e RAM, fila por lane, custo de 14 dias, memÃ³ria e jobs recentes.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">O log conta a sequência, o dashboard mostra o conjunto. Um responde "o que aconteceu", o outro "como está agora".</p></div>
+        <p class="text-neutral-300 text-sm">O log conta a sequÃªncia, o dashboard mostra o conjunto. Um responde "o que aconteceu", o outro "como estÃ¡ agora".</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">journalctl --user · -o cat · DASHBOARD_TOKEN_V3 · HTTP_BIND_V3</p></div>
+        <p class="text-neutral-300 text-sm">journalctl --user Â· -o cat Â· DASHBOARD_TOKEN_V3 Â· HTTP_BIND_V3</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-2#topico-3">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-2#topico-3">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-2-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">3</span>
-    <span class="text-lg">📊</span>
+    <span class="text-lg">ðŸ“Š</span>
     <div>
       <span class="font-medium">/health, /status e /usage</span>
-      <span class="text-neutral-500 text-sm ml-2">- Saúde, fila e custo</span>
+      <span class="text-neutral-500 text-sm ml-2">- SaÃºde, fila e custo</span>
 </div>
 </button>
   <div id="painel-2-2-3" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">Três leituras no chat: saúde (Ollama, RAM e swap, RSS, fila, heartbeat), trabalho (fila por lane ou um job pelo id) e dinheiro (dia, semana, mês, por tier e por agente).</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">TrÃªs leituras no chat: saÃºde (Ollama, RAM e swap, RSS, fila, heartbeat), trabalho (fila por lane ou um job pelo id) e dinheiro (dia, semana, mÃªs, por tier e por agente).</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">O <code>ok</code> do health tem critério: Ollama online, RAM de 10 GB ou mais e heartbeat de menos de 90 minutos. Sem esse critério, "está lento" vira palpite.</p></div>
+        <p class="text-neutral-300 text-sm">O <code>ok</code> do health tem critÃ©rio: Ollama online, RAM de 10 GB ou mais e heartbeat de menos de 90 minutos. Sem esse critÃ©rio, "estÃ¡ lento" vira palpite.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">Lane · heartbeat · tier · /cancelar e /prioridade</p></div>
+        <p class="text-neutral-300 text-sm">Lane Â· heartbeat Â· tier Â· /cancelar e /prioridade</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-2#topico-4">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-2#topico-4">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-2-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">4</span>
-    <span class="text-lg">🔔</span>
+    <span class="text-lg">ðŸ””</span>
     <div>
       <span class="font-medium">Alertas e dedupe</span>
       <span class="text-neutral-500 text-sm ml-2">- Sete gatilhos, 30 minutos</span>
@@ -630,39 +630,39 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
 </button>
   <div id="painel-2-2-4" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">Ollama fora, RAM baixa, lease morto, job zumbi, três falhas da mesma tarefa em uma hora, orçamento em 70 % e em 100 %, entregues no chat permitido com dedupe de 30 minutos por chave.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">Ollama fora, RAM baixa, lease morto, job zumbi, trÃªs falhas da mesma tarefa em uma hora, orÃ§amento em 70 % e em 100 %, entregues no chat permitido com dedupe de 30 minutos por chave.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">Cada alerta tem uma resposta certa e uma resposta que piora. Lease morto e zumbi, por exemplo, o heartbeat já recupera sozinho.</p></div>
+        <p class="text-neutral-300 text-sm">Cada alerta tem uma resposta certa e uma resposta que piora. Lease morto e zumbi, por exemplo, o heartbeat jÃ¡ recupera sozinho.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">Dedupe por chave · lease · zumbi · ALLOWED_CHAT_ID</p></div>
+        <p class="text-neutral-300 text-sm">Dedupe por chave Â· lease Â· zumbi Â· ALLOWED_CHAT_ID</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-2#topico-5">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-2#topico-5">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-2-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">5</span>
-    <span class="text-lg">💾</span>
+    <span class="text-lg">ðŸ’¾</span>
     <div>
       <span class="font-medium">Backup noturno</span>
-      <span class="text-neutral-500 text-sm ml-2">- VACUUM INTO, cifra, retenção 14</span>
+      <span class="text-neutral-500 text-sm ml-2">- VACUUM INTO, cifra, retenÃ§Ã£o 14</span>
 </div>
 </button>
   <div id="painel-2-2-5" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">Às 4h15 o cron copia o SQLite com <code>VACUUM INTO</code>, cifra com <code>age</code> se houver <code>AGE_RECIPIENT</code> ou comprime com gzip, e mantém 14 arquivos em <code>store/backups/</code>.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">Ã€s 4h15 o cron copia o SQLite com <code>VACUUM INTO</code>, cifra com <code>age</code> se houver <code>AGE_RECIPIENT</code> ou comprime com gzip, e mantÃ©m 14 arquivos em <code>store/backups/</code>.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">Todo o estado do bot mora nesse arquivo: fila, memórias, custo e preferências. Conferir que o backup existe é mais barato que descobrir que não existe.</p></div>
+        <p class="text-neutral-300 text-sm">Todo o estado do bot mora nesse arquivo: fila, memÃ³rias, custo e preferÃªncias. Conferir que o backup existe Ã© mais barato que descobrir que nÃ£o existe.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">VACUUM INTO · WAL · age e gzip · retenção 14</p></div>
+        <p class="text-neutral-300 text-sm">VACUUM INTO Â· WAL Â· age e gzip Â· retenÃ§Ã£o 14</p></div>
 </div>
 </div>
 </div>
-<div class="topic-item" data-inema-topic="modulo-2-2#topico-6">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-2-2#topico-6">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-2-2-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold inline-grid place-items-center flex-shrink-0">6</span>
-    <span class="text-lg">🚨</span>
+    <span class="text-lg">ðŸš¨</span>
     <div>
       <span class="font-medium">Quando quebra</span>
       <span class="text-neutral-500 text-sm ml-2">- Parar, reinstalar, registrar</span>
@@ -670,12 +670,12 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
 </button>
   <div id="painel-2-2-6" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-blue-400 font-semibold">O que é:</span>
-        <p class="text-neutral-300 text-sm">Conter com <code>/parar tudo</code>, diagnosticar com journal e doctor, reinstalar com <code>bash scripts/instalar-servico.sh</code> e registrar uma linha no <code>FALHAS.md</code> antes da próxima tarefa.</p></div>
+      <div><span class="text-blue-400 font-semibold">O que Ã©:</span>
+        <p class="text-neutral-300 text-sm">Conter com <code>/parar tudo</code>, diagnosticar com journal e doctor, reinstalar com <code>bash scripts/instalar-servico.sh</code> e registrar uma linha no <code>FALHAS.md</code> antes da prÃ³xima tarefa.</p></div>
       <div><span class="text-blue-400 font-semibold">Por que aprender:</span>
-        <p class="text-neutral-300 text-sm">A coluna da menor correção possível é a que ensina: quase sempre faltava uma proteção, não uma reescrita.</p></div>
+        <p class="text-neutral-300 text-sm">A coluna da menor correÃ§Ã£o possÃ­vel Ã© a que ensina: quase sempre faltava uma proteÃ§Ã£o, nÃ£o uma reescrita.</p></div>
       <div><span class="text-blue-400 font-semibold">Conceitos-chave:</span>
-        <p class="text-neutral-300 text-sm">/parar e /retomar · prefs · drain gracioso · prompt ou infra</p></div>
+        <p class="text-neutral-300 text-sm">/parar e /retomar Â· prefs Â· drain gracioso Â· prompt ou infra</p></div>
 </div>
 </div>
 </div>
@@ -688,7 +688,7 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
   <div class="flex justify-start gap-4 mt-10">
     <a href="../trilha1/index.html" class="px-5 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">Trilha anterior</a>
 <a href="../../index.html" class="px-5 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">Voltar ao curso</a>
-<a href="../trilha3/index.html" class="px-5 py-3 bg-purple-500/20 text-purple-400 border border-purple-500/30 rounded-lg font-semibold hover:bg-purple-500/30 transition-colors">Próxima trilha</a>
+<a href="../trilha3/index.html" class="px-5 py-3 bg-purple-500/20 text-purple-400 border border-purple-500/30 rounded-lg font-semibold hover:bg-purple-500/30 transition-colors">PrÃ³xima trilha</a>
 </div>
 </main>
 <div id="modal-2-1" class="modal hidden fixed inset-0 z-50 grid place-items-center p-2 sm:p-4 bg-black/80" onclick="if(event.target === this) closeModal()">
@@ -717,7 +717,7 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
 </div>
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>openpcbot v3: seu Jarvis local - INEMA.CLUB - 2026</p>
+      <p>openpcbot v3: seu Jarvis local - ARCKHÉ AI - 2026</p>
 </div>
   </footer>
   <script>
@@ -725,7 +725,7 @@ function toggleTopic(button) {
   var panelId = button.getAttribute('aria-controls');
   var explanation = panelId ? document.getElementById(panelId) : null;
   if (!explanation) return;
-  var moduleCard = button.closest('[data-inema-module]') || button.closest('.module-shell') || document;
+  var moduleCard = button.closest('[data-ARCKHÉ-module]') || button.closest('.module-shell') || document;
   moduleCard.querySelectorAll('.topic-explanation.active').forEach(function (exp) {
     if (exp !== explanation) {
       exp.classList.remove('active');
@@ -770,24 +770,24 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') {
-  window.INEMA.init();
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+  window.ARCKHÉ.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
   var nav = t.closest('nav');
   if (!nav) return;
-  var journey = t.closest('[data-inema-journey-open]');
-  if (journey && window.INEMA && INEMA.openJourney) {
+  var journey = t.closest('[data-ARCKHÉ-journey-open]');
+  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
     e.preventDefault();
-    INEMA.openJourney();
+    ARCKHÉ.openJourney();
     return;
   }
-  var toggle = t.closest('[data-inema-appearance-toggle]');
+  var toggle = t.closest('[data-ARCKHÉ-appearance-toggle]');
   if (toggle) {
-    var targetSel = toggle.getAttribute('data-inema-appearance-toggle');
-    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-inema-appearance]');
+    var targetSel = toggle.getAttribute('data-ARCKHÉ-appearance-toggle');
+    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHÉ-appearance]');
     if (panel) {
       var open = panel.getAttribute('data-open') !== 'true';
       panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -796,29 +796,29 @@ document.addEventListener('click', function (e) {
     return;
   }
   var pairs = [
-    ['data-inema-set-theme', 'theme'],
-    ['data-inema-set-font', 'font'],
-    ['data-inema-set-fontscale', 'fontScale'],
-    ['data-inema-set-linewidth', 'lineWidth'],
-    ['data-inema-set-leading', 'leading'],
-    ['data-inema-set-accent', 'accent']
+    ['data-ARCKHÉ-set-theme', 'theme'],
+    ['data-ARCKHÉ-set-font', 'font'],
+    ['data-ARCKHÉ-set-fontscale', 'fontScale'],
+    ['data-ARCKHÉ-set-linewidth', 'lineWidth'],
+    ['data-ARCKHÉ-set-leading', 'leading'],
+    ['data-ARCKHÉ-set-accent', 'accent']
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.INEMA && INEMA.setPref) {
+    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
-      INEMA.setPref(key, value);
+      ARCKHÉ.setPref(key, value);
       return;
     }
   }
   var theme = t.closest('#theme-toggle');
   if (theme) {
     var html = document.documentElement;
-    var next = html.classList.contains('dark') ? 'claro' : 'inema-dark';
-    if (window.INEMA && INEMA.setPref) {
-      INEMA.setPref('theme', next);
+    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark';
+    if (window.ARCKHÉ && ARCKHÉ.setPref) {
+      ARCKHÉ.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
