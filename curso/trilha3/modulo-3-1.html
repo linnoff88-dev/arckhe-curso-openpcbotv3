@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="curso-openpcbotv3">
+  <meta name="ARCKHê-course" content="curso-openpcbotv3">
   <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHÉ.prefs');
+      var raw = localStorage.getItem('ARCKHê.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -21,17 +21,17 @@
       } else {
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
       }
     } catch (e) { p = clone(DEF); }
     var THEMES = {
-      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -41,7 +41,7 @@
     html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -79,7 +79,7 @@
       }
     }
   </script>
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <script type="application/json" data-ARCKHê-manifest>
 {
   "course": "curso-openpcbotv3",
   "tracks": [
@@ -89,7 +89,7 @@
       "modules": [
         {
           "id": "1-1",
-          "title": "O que Ã© o openpcbot v3",
+          "title": "O que êÂ© o openpcbot v3",
           "topics": 6,
           "href": "curso/trilha1/modulo-1-1.html"
         },
@@ -131,7 +131,7 @@
         },
         {
           "id": "3-2",
-          "title": "CÃ©rebro e conectores",
+          "title": "CêÂ©rebro e conectores",
           "topics": 6,
           "href": "curso/trilha3/modulo-3-2.html"
         }
@@ -159,7 +159,7 @@
 }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <title>MÃ³dulo 3.1: Comandos e conversa | openpcbot v3: seu Jarvis local</title>
+  <title>MêÂ³dulo 3.1: Comandos e conversa | openpcbot v3: seu Jarvis local</title>
   <style>
 body { font-family: 'Inter', sans-serif; }
 .dark body { background-color: #111827; }
@@ -262,10 +262,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
 .module-shell { scroll-margin-top: 5rem; }
-.ARCKHÉ-prose pre, .ARCKHÉ-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
-article[data-ARCKHÉ-module] > .ARCKHÉ-prose { width: 100%; min-width: 0; }
+.ARCKHê-prose pre, .ARCKHê-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .ARCKHÉ-bar { margin-top: .75rem; }
+.course-meter .ARCKHê-bar { margin-top: .75rem; }
 .tbl { width: 100%; border-collapse: collapse; font-size: .875rem; }
 .tbl th, .tbl td { text-align: left; vertical-align: top; padding: .5rem .75rem; border-bottom: 1px solid #374151; }
 html:not(.dark) .tbl th, html:not(.dark) .tbl td { border-bottom-color: #e5e7eb; }
@@ -277,19 +277,19 @@ html:not(.dark) .tbl th { color: #7c3aed; }
 
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
+  <a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex flex-wrap justify-between items-center min-h-14 gap-3 py-2">
       <div class="flex items-center space-x-4 min-w-0">
         <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-          <span class="text-2xl">ðŸ§ </span>
+          <span class="text-2xl">ê°Å¸Â§Â </span>
           <span class="font-bold text-lg hidden sm:inline">openpcbot v3</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+        <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
         <span class="text-neutral-600">-</span>
-        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium">PRO</a>
+        <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium">PRO</a>
       </div>
       <div class="flex items-center gap-1 sm:gap-2">
         <a href="../trilha1/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -308,67 +308,67 @@ html:not(.dark) .tbl th { color: #7c3aed; }
         <span class="sm:hidden">T4</span>
         <span class="hidden sm:inline">Configurar e estender</span>
       </a>
-        <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
-          <span aria-hidden="true">â—·</span>
+        <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
+          <span aria-hidden="true">ê¢âÂ·</span>
           <span class="hidden lg:inline">Minha jornada</span>
-          <span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0" aria-hidden="true"></span>
+          <span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0" aria-hidden="true"></span>
         </button>
         <div class="relative">
-          <button type="button" class="ARCKHÉ-appearance-trigger" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" aria-label="AparÃªncia">
-            <span aria-hidden="true">â—‘</span>
-            <span class="hidden lg:inline">AparÃªncia</span>
+          <button type="button" class="ARCKHê-appearance-trigger" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" aria-label="AparêÂªncia">
+            <span aria-hidden="true">ê¢ââ</span>
+            <span class="hidden lg:inline">AparêÂªncia</span>
           </button>
-          <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop right-0">
-  <div class="ARCKHÉ-pref-group">
-    <span class="ARCKHÉ-pref-group__label">Tema</span>
-    <div class="ARCKHÉ-segment">
-      <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
-      <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
-      <button type="button" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
-      <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
-      <button type="button" data-ARCKHÉ-set-theme="contraste">Contraste</button>
+          <div data-ARCKHê-appearance class="ARCKHê-appearance-pop right-0">
+  <div class="ARCKHê-pref-group">
+    <span class="ARCKHê-pref-group__label">Tema</span>
+    <div class="ARCKHê-segment">
+      <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
+      <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
+      <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
+      <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
+      <button type="button" data-ARCKHê-set-theme="contraste">Contraste</button>
     </div>
   </div>
-  <div class="ARCKHÉ-pref-group">
-    <span class="ARCKHÉ-pref-group__label">Fonte</span>
-    <div class="ARCKHÉ-segment">
-      <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
-      <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
-      <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
+  <div class="ARCKHê-pref-group">
+    <span class="ARCKHê-pref-group__label">Fonte</span>
+    <div class="ARCKHê-segment">
+      <button type="button" data-ARCKHê-set-font="inter">Inter</button>
+      <button type="button" data-ARCKHê-set-font="system">Sistema</button>
+      <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
     </div>
   </div>
-  <div class="ARCKHÉ-pref-group">
-    <span class="ARCKHÉ-pref-group__label">Texto</span>
-    <div class="ARCKHÉ-segment">
-      <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
-      <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
-      <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
+  <div class="ARCKHê-pref-group">
+    <span class="ARCKHê-pref-group__label">Texto</span>
+    <div class="ARCKHê-segment">
+      <button type="button" data-ARCKHê-set-fontscale="100">A</button>
+      <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
+      <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
     </div>
   </div>
-  <div class="ARCKHÉ-pref-group">
-    <span class="ARCKHÉ-pref-group__label">Linha</span>
-    <div class="ARCKHÉ-segment">
-      <button type="button" data-ARCKHÉ-set-linewidth="60">60</button>
-      <button type="button" data-ARCKHÉ-set-linewidth="68">68</button>
-      <button type="button" data-ARCKHÉ-set-linewidth="75">75</button>
+  <div class="ARCKHê-pref-group">
+    <span class="ARCKHê-pref-group__label">Linha</span>
+    <div class="ARCKHê-segment">
+      <button type="button" data-ARCKHê-set-linewidth="60">60</button>
+      <button type="button" data-ARCKHê-set-linewidth="68">68</button>
+      <button type="button" data-ARCKHê-set-linewidth="75">75</button>
     </div>
   </div>
-  <div class="ARCKHÉ-pref-group">
-    <span class="ARCKHÉ-pref-group__label">Entrelinha</span>
-    <div class="ARCKHÉ-segment">
-      <button type="button" data-ARCKHÉ-set-leading="1.45">Compacta</button>
-      <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
+  <div class="ARCKHê-pref-group">
+    <span class="ARCKHê-pref-group__label">Entrelinha</span>
+    <div class="ARCKHê-segment">
+      <button type="button" data-ARCKHê-set-leading="1.45">Compacta</button>
+      <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
     </div>
   </div>
-  <div class="ARCKHÉ-pref-group">
-    <span class="ARCKHÉ-pref-group__label">Acento</span>
-    <div class="ARCKHÉ-accent-grid">
-      <button type="button" data-ARCKHÉ-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
-<button type="button" data-ARCKHÉ-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
-<button type="button" data-ARCKHÉ-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
-<button type="button" data-ARCKHÉ-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
-<button type="button" data-ARCKHÉ-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
-<button type="button" data-ARCKHÉ-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
+  <div class="ARCKHê-pref-group">
+    <span class="ARCKHê-pref-group__label">Acento</span>
+    <div class="ARCKHê-accent-grid">
+      <button type="button" data-ARCKHê-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
+<button type="button" data-ARCKHê-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
+<button type="button" data-ARCKHê-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
+<button type="button" data-ARCKHê-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
+<button type="button" data-ARCKHê-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
+<button type="button" data-ARCKHê-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
     </div>
   </div>
 </div>
@@ -387,50 +387,50 @@ html:not(.dark) .tbl th { color: #7c3aed; }
 </nav>
   <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4" aria-label="Breadcrumb">
   <div class="flex items-center space-x-2 text-sm text-neutral-400">
-    <a href="../../index.html" class="hover:text-purple-400">InÃ­cio</a>
+    <a href="../../index.html" class="hover:text-purple-400">InêÂ­cio</a>
     <span>/</span>
     <a href="index.html" class="hover:text-purple-400">Trilha 3</a>
     <span>/</span>
-    <span class="text-purple-400">MÃ³dulo 3.1</span>
+    <span class="text-purple-400">MêÂ³dulo 3.1</span>
   </div>
 </nav>
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-y border-dark-600">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.1</span>
-    <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ’¬ Comandos e conversa</h1>
-    <p class="text-lg text-neutral-400 max-w-3xl">Tudo que o bot entende: os comandos de barra por grupo, a fila que executa os agentes, tarefas com lembrete, o cron que roda sozinho e o jeito certo de pedir trabalho a um agente e acompanhar atÃ© o resultado.</p>
+    <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.1</span>
+    <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ¬ Comandos e conversa</h1>
+    <p class="text-lg text-neutral-400 max-w-3xl">Tudo que o bot entende: os comandos de barra por grupo, a fila que executa os agentes, tarefas com lembrete, o cron que roda sozinho e o jeito certo de pedir trabalho a um agente e acompanhar atêÂ© o resultado.</p>
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-3xl">
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">75</div><div class="text-xs text-neutral-400">Minutos</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrÃ¡tico</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">MÃ£o na massa</div><div class="text-xs text-neutral-400">Tipo</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">MêÂ£o na massa</div><div class="text-xs text-neutral-400">Tipo</div></div>
     </div>
-    <div class="mt-8 max-w-xl"><div data-ARCKHÉ-meter="modulo:3-1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mÃ³dulo 3.1">
+    <div class="mt-8 max-w-xl"><div data-ARCKHê-meter="modulo:3-1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 3.1">
   <div class="flex items-center justify-between gap-4">
-    <span class="text-sm text-neutral-400">Progresso do mÃ³dulo 3.1</span>
-    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
+    <span class="text-sm text-neutral-400">Progresso do mêÂ³dulo 3.1</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHê-meter-pct>0%</span>
   </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHê-meter-frac>0 de 0</span>
   </div>
-  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
+  <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
 </div></div>
   </div>
 </header>
 <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-  <article id="modulo-3-1" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" class="grid grid-cols-1 lg:grid-cols-[1fr_16rem] gap-10">
-    <div class="ARCKHÉ-prose max-w-none min-w-0">
-      <section id="topico-1" data-ARCKHÉ-topic="modulo-3-1#topico-1" class="topic-section mb-16">
+  <article id="modulo-3-1" data-ARCKHê-module="3-1" data-ARCKHê-track="3" class="grid grid-cols-1 lg:grid-cols-[1fr_16rem] gap-10">
+    <div class="ARCKHê-prose max-w-none min-w-0">
+      <section id="topico-1" data-ARCKHê-topic="modulo-3-1#topico-1" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-      <h2 class="text-2xl font-bold">ðŸ—ºï¸ Mapa dos comandos por grupo</h2>
+      <h2 class="text-2xl font-bold">ê°Å¸âÂºê¯Â¸Â Mapa dos comandos por grupo</h2>
     </div>
-    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dÃºvida neste tÃ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p1">Toda mensagem que comeÃ§a com <code>/</code> Ã© comando. O orquestrador responde na hora, sem roteador, sem modelo, sem custo, e o texto nunca vira memÃ³ria. O que nÃ£o comeÃ§a com <code>/</code> Ã© conversa: passa pelo roteador em <code>llama3.2</code> e vira resposta direta no Ollama ou job de agente. Os comandos se organizam em <strong class="text-purple-400">sete grupos</strong>, e Ã© assim que o <code>/ajuda</code> os mostra.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t1-p1">Toda mensagem que comeêÂ§a com <code>/</code> êÂ© comando. O orquestrador responde na hora, sem roteador, sem modelo, sem custo, e o texto nunca vira memêÂ³ria. O que nêÂ£o comeêÂ§a com <code>/</code> êÂ© conversa: passa pelo roteador em <code>llama3.2</code> e vira resposta direta no Ollama ou job de agente. Os comandos se organizam em <strong class="text-purple-400">sete grupos</strong>, e êÂ© assim que o <code>/ajuda</code> os mostra.</p>
   <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="A barra inicial de um comando leva a um de sete grupos: fila, custo, saÃºde, memÃ³ria, tarefas, cron e controle da conversa. Todos respondem na hora, sem passar por modelo de linguagem.">
+<svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="A barra inicial de um comando leva a um de sete grupos: fila, custo, saêÂºde, memêÂ³ria, tarefas, cron e controle da conversa. Todos respondem na hora, sem passar por modelo de linguagem.">
   <defs>
     <linearGradient id="m31a-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
     <filter id="m31a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -445,218 +445,218 @@ html:not(.dark) .tbl th { color: #7c3aed; }
   <text x="143" y="119" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="22">/comando</text>
   <text x="143" y="141" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">responde na hora, custo 0</text>
   <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600" fill="#bfe6ff">
-    <g class="wf-a"><rect x="370" y="18" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="37">fila: /status [id] Â· /cancelar Â· /prioridade</text></g>
+    <g class="wf-a"><rect x="370" y="18" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="37">fila: /status [id] êÂ· /cancelar êÂ· /prioridade</text></g>
     <g class="wf-a"><rect x="370" y="49" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="68">custo: /usage</text></g>
-    <g class="wf-a"><rect x="370" y="80" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="99">saÃºde: /health Â· /ollama status|preflight|descarregar</text></g>
-    <g class="wf-a"><rect x="370" y="111" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="130">memÃ³ria: /memoria â€¦ Â· /consolidar Â· /fontes</text></g>
-    <g><rect x="370" y="142" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="161">tarefas: /tarefa add|lista|feita Â· /daily</text></g>
+    <g class="wf-a"><rect x="370" y="80" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="99">saêÂºde: /health êÂ· /ollama status|preflight|descarregar</text></g>
+    <g class="wf-a"><rect x="370" y="111" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="130">memêÂ³ria: /memoria ê¢â¬Â¦ êÂ· /consolidar êÂ· /fontes</text></g>
+    <g><rect x="370" y="142" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="161">tarefas: /tarefa add|lista|feita êÂ· /daily</text></g>
     <g><rect x="370" y="173" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="192">cron: /cron lista|on|off</text></g>
-    <g><rect x="370" y="204" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="223">controle: /parar Â· /retomar Â· /fila Â· /personality Â· /context Â· /novo Â· /compress</text></g>
+    <g><rect x="370" y="204" width="560" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="382" y="223">controle: /parar êÂ· /retomar êÂ· /fila êÂ· /personality êÂ· /context êÂ· /novo êÂ· /compress</text></g>
   </g>
 </svg>
 </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t1-p3">Legenda: o caminho da esquerda para a direita Ã© sempre o mesmo. O grupo sÃ³ diz o que vocÃª estÃ¡ operando. Controle da conversa Ã© a Trilha 4; os outros seis sÃ£o deste mÃ³dulo e do prÃ³ximo.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t1-p3">Legenda: o caminho da esquerda para a direita êÂ© sempre o mesmo. O grupo sêÂ³ diz o que vocêÂª estêÂ¡ operando. Controle da conversa êÂ© a Trilha 4; os outros seis sêÂ£o deste mêÂ³dulo e do prêÂ³ximo.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-6 overflow-x-auto">
   <table class="tbl"><thead><tr><th>Grupo</th><th>Comandos (sintaxe exata)</th><th>O que devolve</th></tr></thead><tbody>
-    <tr><td>Fila</td><td><code>/status [id]</code> Â· <code>/cancelar &lt;id&gt;</code> Â· <code>/prioridade &lt;id&gt; &lt;n&gt;</code></td><td>rodando/pendente por lane; detalhe de um job com resultado ou erro</td></tr>
-    <tr><td>Custo</td><td><code>/usage</code></td><td>hoje, semana, mÃªs; por tier e por agente (30 dias); orÃ§amento</td></tr>
-    <tr><td>SaÃºde</td><td><code>/health</code> Â· <code>/ollama status|preflight &lt;m&gt;|descarregar &lt;m&gt;</code></td><td>Ollama, RAM/swap, RSS, fila, heartbeat, canais</td></tr>
-    <tr><td>MemÃ³ria</td><td><code>/memoria lista|buscar &lt;t&gt;|salvar &lt;t&gt;|esquecer &lt;id&gt;|propostas|aprovar &lt;id&gt;|descartar &lt;id&gt;</code> Â· <code>/consolidar</code> Â· <code>/fontes</code></td><td>cÃ©rebro, vault e conectores (mÃ³dulo 3.2)</td></tr>
-    <tr><td>Tarefas</td><td><code>/tarefa add [quando] &lt;texto&gt;</code> Â· <code>/tarefa lista</code> Â· <code>/tarefa feita &lt;id&gt;</code> Â· <code>/daily</code></td><td>suas tarefas, lembretes, resumo do dia</td></tr>
-    <tr><td>Cron</td><td><code>/cron lista|on &lt;nome&gt;|off &lt;nome&gt;</code></td><td>tarefas agendadas, ativo/inativo, prÃ³xima execuÃ§Ã£o</td></tr>
-    <tr><td>Controle</td><td><code>/parar</code> Â· <code>/retomar</code> Â· <code>/fila</code> Â· <code>/personality</code> Â· <code>/context</code> Â· <code>/novo</code> Â· <code>/compress</code></td><td>interruptores, modo de fila, persona, custo do prompt, sessÃ£o</td></tr>
-    <tr><td>Utilidade</td><td><code>/chatid</code> Â· <code>/versao</code> Â· <code>/ajuda</code> Â· <code>/ajuda &lt;comando&gt;</code></td><td>id do chat e canal; versÃ£o e instÃ¢ncia; lista e detalhe</td></tr>
+    <tr><td>Fila</td><td><code>/status [id]</code> êÂ· <code>/cancelar &lt;id&gt;</code> êÂ· <code>/prioridade &lt;id&gt; &lt;n&gt;</code></td><td>rodando/pendente por lane; detalhe de um job com resultado ou erro</td></tr>
+    <tr><td>Custo</td><td><code>/usage</code></td><td>hoje, semana, mêÂªs; por tier e por agente (30 dias); orêÂ§amento</td></tr>
+    <tr><td>SaêÂºde</td><td><code>/health</code> êÂ· <code>/ollama status|preflight &lt;m&gt;|descarregar &lt;m&gt;</code></td><td>Ollama, RAM/swap, RSS, fila, heartbeat, canais</td></tr>
+    <tr><td>MemêÂ³ria</td><td><code>/memoria lista|buscar &lt;t&gt;|salvar &lt;t&gt;|esquecer &lt;id&gt;|propostas|aprovar &lt;id&gt;|descartar &lt;id&gt;</code> êÂ· <code>/consolidar</code> êÂ· <code>/fontes</code></td><td>cêÂ©rebro, vault e conectores (mêÂ³dulo 3.2)</td></tr>
+    <tr><td>Tarefas</td><td><code>/tarefa add [quando] &lt;texto&gt;</code> êÂ· <code>/tarefa lista</code> êÂ· <code>/tarefa feita &lt;id&gt;</code> êÂ· <code>/daily</code></td><td>suas tarefas, lembretes, resumo do dia</td></tr>
+    <tr><td>Cron</td><td><code>/cron lista|on &lt;nome&gt;|off &lt;nome&gt;</code></td><td>tarefas agendadas, ativo/inativo, prêÂ³xima execuêÂ§êÂ£o</td></tr>
+    <tr><td>Controle</td><td><code>/parar</code> êÂ· <code>/retomar</code> êÂ· <code>/fila</code> êÂ· <code>/personality</code> êÂ· <code>/context</code> êÂ· <code>/novo</code> êÂ· <code>/compress</code></td><td>interruptores, modo de fila, persona, custo do prompt, sessêÂ£o</td></tr>
+    <tr><td>Utilidade</td><td><code>/chatid</code> êÂ· <code>/versao</code> êÂ· <code>/ajuda</code> êÂ· <code>/ajuda &lt;comando&gt;</code></td><td>id do chat e canal; versêÂ£o e instêÂ¢ncia; lista e detalhe</td></tr>
   </tbody></table>
   </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-  <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">âœ¦</span> Dica prÃ¡tica</h3>
-  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t1-p2">Na dÃºvida de sintaxe, nÃ£o pergunte em prosa (isso vira rota de conversa e gasta o roteador). Mande <code>/ajuda</code>. Para os comandos de controle (<code>/parar</code>, <code>/retomar</code>, <code>/fila</code>, <code>/personality</code>, <code>/context</code>) existe detalhe: <code>/ajuda parar</code>, <code>/ajuda fila</code>. Para os demais, <code>/ajuda &lt;x&gt;</code> responde que nÃ£o hÃ¡ detalhe e lista os que tÃªm.</p>
+  <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
+  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t1-p2">Na dêÂºvida de sintaxe, nêÂ£o pergunte em prosa (isso vira rota de conversa e gasta o roteador). Mande <code>/ajuda</code>. Para os comandos de controle (<code>/parar</code>, <code>/retomar</code>, <code>/fila</code>, <code>/personality</code>, <code>/context</code>) existe detalhe: <code>/ajuda parar</code>, <code>/ajuda fila</code>. Para os demais, <code>/ajuda &lt;x&gt;</code> responde que nêÂ£o hêÂ¡ detalhe e lista os que têÂªm.</p>
 </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-2" data-ARCKHÉ-topic="modulo-3-1#topico-2" class="topic-section mb-16">
+<section id="topico-2" data-ARCKHê-topic="modulo-3-1#topico-2" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-      <h2 class="text-2xl font-bold">ðŸ“‹ Fila na prÃ¡tica</h2>
+      <h2 class="text-2xl font-bold">ê°Å¸ââ¹ Fila na prêÂ¡tica</h2>
     </div>
-    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dÃºvida neste tÃ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t2-p1">Tudo que demora vira <strong class="text-purple-400">job</strong> numa fila em SQLite, separada em cinco <strong class="text-purple-400">lanes</strong> com concorrÃªncia prÃ³pria. Jobs nunca sÃ£o apagados: sÃ£o o histÃ³rico. Quando um pedido "nÃ£o responde", quase sempre ele estÃ¡ enfileirado atrÃ¡s de outro na lane <code>agente</code>, que roda um por vez porque cada <code>claude -p</code> consome cerca de 500 MB de RAM.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t2-p1">Tudo que demora vira <strong class="text-purple-400">job</strong> numa fila em SQLite, separada em cinco <strong class="text-purple-400">lanes</strong> com concorrêÂªncia prêÂ³pria. Jobs nunca sêÂ£o apagados: sêÂ£o o histêÂ³rico. Quando um pedido "nêÂ£o responde", quase sempre ele estêÂ¡ enfileirado atrêÂ¡s de outro na lane <code>agente</code>, que roda um por vez porque cada <code>claude -p</code> consome cerca de 500 MB de RAM.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-3 overflow-x-auto">
-  <table class="tbl"><thead><tr><th>Lane</th><th>ConcorrÃªncia</th><th>O que roda nela</th></tr></thead><tbody>
+  <table class="tbl"><thead><tr><th>Lane</th><th>ConcorrêÂªncia</th><th>O que roda nela</th></tr></thead><tbody>
     <tr><td><code>chat</code></td><td>2</td><td>resposta direta que chegou durante outra em curso</td></tr>
     <tr><td><code>agente</code></td><td>1</td><td><code>claude -p</code> (lead e especialistas)</td></tr>
-    <tr><td><code>ollama</code></td><td>1</td><td>consolidaÃ§Ã£o, ingestÃ£o, embeddings</td></tr>
+    <tr><td><code>ollama</code></td><td>1</td><td>consolidaêÂ§êÂ£o, ingestêÂ£o, embeddings</td></tr>
     <tr><td><code>cron</code></td><td>1</td><td>tarefas agendadas</td></tr>
-    <tr><td><code>io</code></td><td>4</td><td>rede/arquivo, junÃ§Ã£o de especialistas, probe do doctor</td></tr>
+    <tr><td><code>io</code></td><td>4</td><td>rede/arquivo, junêÂ§êÂ£o de especialistas, probe do doctor</td></tr>
   </tbody></table>
   </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t2-p2">Legenda: a coluna do meio Ã© o que explica a espera. Duas respostas diretas em paralelo cabem; dois agentes, nÃ£o.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t2-p2">Legenda: a coluna do meio êÂ© o que explica a espera. Duas respostas diretas em paralelo cabem; dois agentes, nêÂ£o.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-3">
-    <div class="flex items-center gap-2 mb-3"><span class="w-3 h-3 rounded-full bg-red-400/70"></span><span class="w-3 h-3 rounded-full bg-amber-400/70"></span><span class="w-3 h-3 rounded-full bg-emerald-400/70"></span><span class="text-xs text-neutral-500 ml-2">/status (recriaÃ§Ã£o ilustrativa, nÃ£o Ã© captura real)</span></div>
+    <div class="flex items-center gap-2 mb-3"><span class="w-3 h-3 rounded-full bg-red-400/70"></span><span class="w-3 h-3 rounded-full bg-amber-400/70"></span><span class="w-3 h-3 rounded-full bg-emerald-400/70"></span><span class="text-xs text-neutral-500 ml-2">/status (recriaêÂ§êÂ£o ilustrativa, nêÂ£o êÂ© captura real)</span></div>
     <div class="mock text-neutral-300">Fila
-chat: 0 rodando Â· 0 na fila
-agente: 1 rodando Â· 2 na fila
-ollama: 0 rodando Â· 0 na fila
-cron: 0 rodando Â· 0 na fila
-io: 0 rodando Â· 0 na fila
+chat: 0 rodando êÂ· 0 na fila
+agente: 1 rodando êÂ· 2 na fila
+ollama: 0 rodando êÂ· 0 na fila
+cron: 0 rodando êÂ· 0 na fila
+io: 0 rodando êÂ· 0 na fila
 
 Recentes
 #131 agente/agente:lead running
 #130 cron/lembretes done
 #129 agente/agente:research queued</div>
   </div>
-  <p class="text-xs text-neutral-500 mb-6">Legenda: a primeira parte Ã© o retrato por lane; a segunda, os 5 jobs mais recentes com <code>#id lane/tarefa status</code>. O <code>#id</code> Ã© o que vocÃª usa em <code>/status</code>, <code>/cancelar</code> e <code>/prioridade</code>.</p>
+  <p class="text-xs text-neutral-500 mb-6">Legenda: a primeira parte êÂ© o retrato por lane; a segunda, os 5 jobs mais recentes com <code>#id lane/tarefa status</code>. O <code>#id</code> êÂ© o que vocêÂª usa em <code>/status</code>, <code>/cancelar</code> e <code>/prioridade</code>.</p>
   <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-    <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">âœ“ O que FAZER</h4><ul class="space-y-3 text-neutral-300">
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><code>/status</code> antes de mandar o mesmo pedido de novo: ele pode jÃ¡ estar na fila.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><code>/status &lt;id&gt;</code> para ler o resultado (atÃ© 1.500 caracteres) ou o erro (atÃ© 300) de um job.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><code>/prioridade &lt;id&gt; &lt;n&gt;</code> para furar fila em algo que ainda estÃ¡ <code>queued</code>.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><code>/cancelar &lt;id&gt;</code> no que ficou obsoleto; o cancelamento Ã© sem corrida.</span></li>
+    <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ O que FAZER</h4><ul class="space-y-3 text-neutral-300">
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>/status</code> antes de mandar o mesmo pedido de novo: ele pode jêÂ¡ estar na fila.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>/status &lt;id&gt;</code> para ler o resultado (atêÂ© 1.500 caracteres) ou o erro (atêÂ© 300) de um job.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>/prioridade &lt;id&gt; &lt;n&gt;</code> para furar fila em algo que ainda estêÂ¡ <code>queued</code>.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>/cancelar &lt;id&gt;</code> no que ficou obsoleto; o cancelamento êÂ© sem corrida.</span></li>
     </ul></div>
-    <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">âœ— O que NÃƒO fazer</h4><ul class="space-y-3 text-neutral-300">
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Reiniciar o serviÃ§o porque "travou": o drain gracioso espera atÃ© 110 s e o job volta na fila do mesmo jeito.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Tentar <code>/prioridade</code> em job que jÃ¡ estÃ¡ <code>running</code> ou <code>done</code>: sÃ³ <code>queued</code> muda de prioridade.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Esperar que <code>/cancelar</code> mate o processo na hora: um <code>claude -p</code> em execuÃ§Ã£o morre na batida seguinte do worker, atÃ© 30 s.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Procurar o job no dashboard para agir: quem opera a fila sÃ£o os comandos de barra (<code>/status</code>, <code>/cancelar</code>, <code>/prioridade</code>).</span></li>
+    <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">ê¢Åâ O que NêÆO fazer</h4><ul class="space-y-3 text-neutral-300">
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Reiniciar o serviêÂ§o porque "travou": o drain gracioso espera atêÂ© 110 s e o job volta na fila do mesmo jeito.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Tentar <code>/prioridade</code> em job que jêÂ¡ estêÂ¡ <code>running</code> ou <code>done</code>: sêÂ³ <code>queued</code> muda de prioridade.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Esperar que <code>/cancelar</code> mate o processo na hora: um <code>claude -p</code> em execuêÂ§êÂ£o morre na batida seguinte do worker, atêÂ© 30 s.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Procurar o job no dashboard para agir: quem opera a fila sêÂ£o os comandos de barra (<code>/status</code>, <code>/cancelar</code>, <code>/prioridade</code>).</span></li>
     </ul></div>
   </div>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-    <h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">âŒ˜</span> Copiar e rodar: ler a fila e um job</h3>
-    <p class="text-sm text-neutral-400 mb-3"><strong class="text-neutral-300">Objetivo:</strong> ver o que estÃ¡ rodando e abrir o detalhe de um job especÃ­fico, no chat do Telegram com o bot.</p>
+    <h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê¢ÅË</span> Copiar e rodar: ler a fila e um job</h3>
+    <p class="text-sm text-neutral-400 mb-3"><strong class="text-neutral-300">Objetivo:</strong> ver o que estêÂ¡ rodando e abrir o detalhe de um job especêÂ­fico, no chat do Telegram com o bot.</p>
     <pre class="bg-dark-700/50 rounded-lg p-4 overflow-x-auto text-sm font-mono text-neutral-300"><code>/status
 /status &lt;id-do-job&gt;
 /prioridade &lt;id-do-job&gt; 10
 /cancelar &lt;id-do-job&gt;</code></pre>
-    <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a resposta do primeiro comando lista as cinco lanes e os recentes; o segundo devolve <code>status</code>, <code>tentativas x/y</code>, duraÃ§Ã£o e o resultado se estiver <code>done</code>. Se o id nÃ£o existir, o bot responde "Job #N nÃ£o existe.". Troque <code>&lt;id-do-job&gt;</code> por um nÃºmero da lista de recentes.</p>
+    <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a resposta do primeiro comando lista as cinco lanes e os recentes; o segundo devolve <code>status</code>, <code>tentativas x/y</code>, duraêÂ§êÂ£o e o resultado se estiver <code>done</code>. Se o id nêÂ£o existir, o bot responde "Job #N nêÂ£o existe.". Troque <code>&lt;id-do-job&gt;</code> por um nêÂºmero da lista de recentes.</p>
   </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-3" data-ARCKHÉ-topic="modulo-3-1#topico-3" class="topic-section mb-16">
+<section id="topico-3" data-ARCKHê-topic="modulo-3-1#topico-3" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-      <h2 class="text-2xl font-bold">â° Tarefas, lembretes e /daily</h2>
+      <h2 class="text-2xl font-bold">ê¢ÂÂ° Tarefas, lembretes e /daily</h2>
     </div>
-    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dÃºvida neste tÃ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p1">Tarefas aqui sÃ£o <strong class="text-purple-400">suas</strong>, nÃ£o do bot: ficam na tabela <code>tarefas_usuario</code>, por chat. <code>/tarefa add [quando] &lt;texto&gt;</code> cria; se o comeÃ§o do texto for uma data que o bot reconhece, ela vira lembrete e o resto vira o texto da tarefa. Sem data reconhecida, a frase inteira Ã© a tarefa e nÃ£o hÃ¡ lembrete.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t3-p1">Tarefas aqui sêÂ£o <strong class="text-purple-400">suas</strong>, nêÂ£o do bot: ficam na tabela <code>tarefas_usuario</code>, por chat. <code>/tarefa add [quando] &lt;texto&gt;</code> cria; se o comeêÂ§o do texto for uma data que o bot reconhece, ela vira lembrete e o resto vira o texto da tarefa. Sem data reconhecida, a frase inteira êÂ© a tarefa e nêÂ£o hêÂ¡ lembrete.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-3 overflow-x-auto">
   <table class="tbl"><thead><tr><th>Formato de <code>quando</code></th><th>Exemplos aceitos</th><th>Como o bot interpreta</th></tr></thead><tbody>
-    <tr><td>Relativo</td><td><code>em 30 min</code> Â· <code>em 2h</code> Â· <code>em 3 dias</code></td><td>agora + intervalo (min, m, h, hora(s), d, dia(s))</td></tr>
-    <tr><td>Dia + hora</td><td><code>hoje 18:30</code> Â· <code>amanhÃ£ 9h</code> Â· <code>sex 10h</code> Â· <code>seg 8:15</code></td><td>hoje, amanhÃ£ ou o prÃ³ximo dia da semana (dom, seg, ter, qua, qui, sex, sÃ¡b), na hora dada</td></tr>
-    <tr><td>Data + hora</td><td><code>15/09 14:30</code> Â· <code>15/09 14h</code></td><td>dia/mÃªs deste ano; se jÃ¡ passou, ano que vem</td></tr>
-    <tr><td>Nenhum</td><td><code>/tarefa add pagar o domÃ­nio</code></td><td>tarefa sem lembrete; aparece sÃ³ em <code>/tarefa lista</code> e no <code>/daily</code></td></tr>
+    <tr><td>Relativo</td><td><code>em 30 min</code> êÂ· <code>em 2h</code> êÂ· <code>em 3 dias</code></td><td>agora + intervalo (min, m, h, hora(s), d, dia(s))</td></tr>
+    <tr><td>Dia + hora</td><td><code>hoje 18:30</code> êÂ· <code>amanhêÂ£ 9h</code> êÂ· <code>sex 10h</code> êÂ· <code>seg 8:15</code></td><td>hoje, amanhêÂ£ ou o prêÂ³ximo dia da semana (dom, seg, ter, qua, qui, sex, sêÂ¡b), na hora dada</td></tr>
+    <tr><td>Data + hora</td><td><code>15/09 14:30</code> êÂ· <code>15/09 14h</code></td><td>dia/mêÂªs deste ano; se jêÂ¡ passou, ano que vem</td></tr>
+    <tr><td>Nenhum</td><td><code>/tarefa add pagar o domêÂ­nio</code></td><td>tarefa sem lembrete; aparece sêÂ³ em <code>/tarefa lista</code> e no <code>/daily</code></td></tr>
   </tbody></table>
   </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t3-p3">Legenda: a data precisa vir no inÃ­cio, logo depois de <code>add</code>. "pagar o domÃ­nio amanhÃ£ 9h" nÃ£o vira lembrete; "amanhÃ£ 9h pagar o domÃ­nio" vira. O fuso Ã© o do processo (a mÃ¡quina).</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t3-p3">Legenda: a data precisa vir no inêÂ­cio, logo depois de <code>add</code>. "pagar o domêÂ­nio amanhêÂ£ 9h" nêÂ£o vira lembrete; "amanhêÂ£ 9h pagar o domêÂ­nio" vira. O fuso êÂ© o do processo (a mêÂ¡quina).</p>
   <div class="space-y-6 mb-6">
-    <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">VocÃª anota</h4><p class="text-neutral-300 text-sm"><code>/tarefa add amanhÃ£ 9h ligar pro contador</code>. O bot confirma com o id da tarefa e a data do lembrete em pt-BR.</p></div></div>
-    <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">O cron <code>lembretes</code> cobra</h4><p class="text-neutral-300 text-sm">Roda a cada minuto (<code>* * * * *</code>) na lane <code>cron</code>, em sessÃ£o isolada. Quando a hora chega, a mensagem vem no Telegram. Se vocÃª mandar <code>/cron off lembretes</code>, nenhum lembrete dispara.</p></div></div>
-    <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">VocÃª fecha</h4><p class="text-neutral-300 text-sm"><code>/tarefa feita &lt;id&gt;</code> marca concluÃ­da (sÃ³ pendente do seu chat). Ela sai da lista e entra na contagem "feitas nas Ãºltimas 24 h" do <code>/daily</code>.</p></div></div>
-    <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">Ã€s 8h, o resumo</h4><p class="text-neutral-300 text-sm">O cron <code>daily-8h</code> (<code>0 8 * * *</code>, sessÃ£o principal, sÃ³ se houver <code>ALLOWED_CHAT_ID</code>) manda o mesmo que <code>/daily</code>: atÃ© 8 tarefas pendentes, feitas em 24 h, custo do dia, jobs pendentes, resumo do Ollama e os primeiros 500 caracteres do MEMORY.md.</p></div></div>
+    <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">VocêÂª anota</h4><p class="text-neutral-300 text-sm"><code>/tarefa add amanhêÂ£ 9h ligar pro contador</code>. O bot confirma com o id da tarefa e a data do lembrete em pt-BR.</p></div></div>
+    <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">O cron <code>lembretes</code> cobra</h4><p class="text-neutral-300 text-sm">Roda a cada minuto (<code>* * * * *</code>) na lane <code>cron</code>, em sessêÂ£o isolada. Quando a hora chega, a mensagem vem no Telegram. Se vocêÂª mandar <code>/cron off lembretes</code>, nenhum lembrete dispara.</p></div></div>
+    <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">VocêÂª fecha</h4><p class="text-neutral-300 text-sm"><code>/tarefa feita &lt;id&gt;</code> marca concluêÂ­da (sêÂ³ pendente do seu chat). Ela sai da lista e entra na contagem "feitas nas êÂºltimas 24 h" do <code>/daily</code>.</p></div></div>
+    <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">êâ¬s 8h, o resumo</h4><p class="text-neutral-300 text-sm">O cron <code>daily-8h</code> (<code>0 8 * * *</code>, sessêÂ£o principal, sêÂ³ se houver <code>ALLOWED_CHAT_ID</code>) manda o mesmo que <code>/daily</code>: atêÂ© 8 tarefas pendentes, feitas em 24 h, custo do dia, jobs pendentes, resumo do Ollama e os primeiros 500 caracteres do MEMORY.md.</p></div></div>
   </div>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-    <h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">âŒ˜</span> Copiar e rodar: uma tarefa com lembrete</h3>
+    <h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê¢ÅË</span> Copiar e rodar: uma tarefa com lembrete</h3>
     <p class="text-sm text-neutral-400 mb-3"><strong class="text-neutral-300">Objetivo:</strong> criar uma tarefa que o bot cobra daqui a poucos minutos, conferir a lista e fechar.</p>
     <pre class="bg-dark-700/50 rounded-lg p-4 overflow-x-auto text-sm font-mono text-neutral-300"><code>/tarefa add em 2 min &lt;texto-da-sua-tarefa&gt;
 /tarefa lista
 /tarefa feita &lt;id-que-o-bot-devolveu&gt;
 /daily</code></pre>
-    <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a primeira resposta Ã© "Tarefa #N criada Â· lembrete &lt;data&gt;". Em atÃ© 2 minutos (mais o tick do cron) chega a mensagem de lembrete. Depois de <code>feita</code>, ela some de <code>/tarefa lista</code> e "feitas nas Ãºltimas 24 h" sobe 1 no <code>/daily</code>. Se o lembrete nÃ£o vier, <code>/cron lista</code> tem que mostrar <code>lembretes</code> com o cÃ­rculo verde.</p>
+    <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a primeira resposta êÂ© "Tarefa #N criada êÂ· lembrete &lt;data&gt;". Em atêÂ© 2 minutos (mais o tick do cron) chega a mensagem de lembrete. Depois de <code>feita</code>, ela some de <code>/tarefa lista</code> e "feitas nas êÂºltimas 24 h" sobe 1 no <code>/daily</code>. Se o lembrete nêÂ£o vier, <code>/cron lista</code> tem que mostrar <code>lembretes</code> com o cêÂ­rculo verde.</p>
   </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-  <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">âœ¦</span> Dica prÃ¡tica</h3>
-  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t3-p2">Tarefa e memÃ³ria sÃ£o coisas diferentes. "Lembra que eu prefiro reuniÃ£o de manhÃ£" Ã© memÃ³ria (cÃ©rebro, mÃ³dulo 3.2). "Me lembra amanhÃ£ 9h de ligar" Ã© tarefa. Uma frase enviada como conversa pode virar memÃ³ria semÃ¢ntica por causa do "lembra", mas nÃ£o cria lembrete: lembrete sÃ³ com <code>/tarefa add</code>.</p>
+  <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
+  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t3-p2">Tarefa e memêÂ³ria sêÂ£o coisas diferentes. "Lembra que eu prefiro reuniêÂ£o de manhêÂ£" êÂ© memêÂ³ria (cêÂ©rebro, mêÂ³dulo 3.2). "Me lembra amanhêÂ£ 9h de ligar" êÂ© tarefa. Uma frase enviada como conversa pode virar memêÂ³ria semêÂ¢ntica por causa do "lembra", mas nêÂ£o cria lembrete: lembrete sêÂ³ com <code>/tarefa add</code>.</p>
 </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-4" data-ARCKHÉ-topic="modulo-3-1#topico-4" class="topic-section mb-16">
+<section id="topico-4" data-ARCKHê-topic="modulo-3-1#topico-4" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-      <h2 class="text-2xl font-bold">ðŸ” Cron: o que roda sozinho</h2>
+      <h2 class="text-2xl font-bold">ê°Å¸âÂ Cron: o que roda sozinho</h2>
     </div>
-    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dÃºvida neste tÃ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t4-p1">Cron no v3 nÃ£o Ã© um processo Ã  parte: cada ocorrÃªncia vira um <strong class="text-purple-400">job na fila</strong> com <code>idem_key = nome@ocorrÃªncia</code>. Se o serviÃ§o reiniciar no meio, a mesma ocorrÃªncia nÃ£o dispara duas vezes. Cada cron declara a sessÃ£o: <code>isolada</code> (contexto limpo) ou <code>principal</code> (continua a conversa do chat, como o <code>daily-8h</code>). Os padrÃ£o sÃ£o criados no boot, uma vez por nome; o que vocÃª desligar fica desligado.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t4-p1">Cron no v3 nêÂ£o êÂ© um processo êÂ  parte: cada ocorrêÂªncia vira um <strong class="text-purple-400">job na fila</strong> com <code>idem_key = nome@ocorrêÂªncia</code>. Se o serviêÂ§o reiniciar no meio, a mesma ocorrêÂªncia nêÂ£o dispara duas vezes. Cada cron declara a sessêÂ£o: <code>isolada</code> (contexto limpo) ou <code>principal</code> (continua a conversa do chat, como o <code>daily-8h</code>). Os padrêÂ£o sêÂ£o criados no boot, uma vez por nome; o que vocêÂª desligar fica desligado.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-3 overflow-x-auto">
   <table class="tbl"><thead><tr><th>Nome</th><th>Quando</th><th>Faz</th><th>Estado inicial</th></tr></thead><tbody>
     <tr><td><code>lembretes</code></td><td>a cada minuto</td><td>dispara os lembretes vencidos de <code>/tarefa</code></td><td>ligado</td></tr>
-    <tr><td><code>indexar-memoria</code></td><td>a cada 15 min</td><td>gera vetor <code>bge-m3</code> das memÃ³rias sem vetor</td><td>ligado</td></tr>
+    <tr><td><code>indexar-memoria</code></td><td>a cada 15 min</td><td>gera vetor <code>bge-m3</code> das memêÂ³rias sem vetor</td><td>ligado</td></tr>
     <tr><td><code>ingestao-observados</code></td><td>a cada 30 min</td><td>extrai fatos dos chats observados do Telegram</td><td>ligado</td></tr>
-    <tr><td><code>gmail-ingestao</code></td><td>a cada 2 h</td><td>lÃª as Ãºltimas 3 h de e-mail em todas as contas</td><td><strong class="text-red-400">desligado</strong> atÃ© autenticar</td></tr>
-    <tr><td><code>agenda-ingestao</code></td><td>7h05</td><td>prÃ³ximos 14 dias de todas as agendas</td><td><strong class="text-red-400">desligado</strong> atÃ© autenticar</td></tr>
-    <tr><td><code>decaimento</code></td><td>3h30</td><td>reduz salience por dia sem uso; apaga o que ficou abaixo de 0.05 sem acesso hÃ¡ 30 dias</td><td>ligado</td></tr>
-    <tr><td><code>consolidacao-noturna</code></td><td>4h</td><td>duplicatas, contradiÃ§Ãµes, insights (mÃ³dulo 3.2)</td><td>ligado</td></tr>
-    <tr><td><code>backup-noturno</code></td><td>4h15</td><td><code>VACUUM INTO</code> + <code>age</code> ou gzip, retenÃ§Ã£o 14, em <code>store/backups/</code></td><td>ligado</td></tr>
-    <tr><td><code>daily-8h</code></td><td>8h</td><td>manda o <code>/daily</code> no chat permitido (sessÃ£o principal)</td><td>ligado se hÃ¡ <code>ALLOWED_CHAT_ID</code></td></tr>
+    <tr><td><code>gmail-ingestao</code></td><td>a cada 2 h</td><td>lêÂª as êÂºltimas 3 h de e-mail em todas as contas</td><td><strong class="text-red-400">desligado</strong> atêÂ© autenticar</td></tr>
+    <tr><td><code>agenda-ingestao</code></td><td>7h05</td><td>prêÂ³ximos 14 dias de todas as agendas</td><td><strong class="text-red-400">desligado</strong> atêÂ© autenticar</td></tr>
+    <tr><td><code>decaimento</code></td><td>3h30</td><td>reduz salience por dia sem uso; apaga o que ficou abaixo de 0.05 sem acesso hêÂ¡ 30 dias</td><td>ligado</td></tr>
+    <tr><td><code>consolidacao-noturna</code></td><td>4h</td><td>duplicatas, contradiêÂ§êÂµes, insights (mêÂ³dulo 3.2)</td><td>ligado</td></tr>
+    <tr><td><code>backup-noturno</code></td><td>4h15</td><td><code>VACUUM INTO</code> + <code>age</code> ou gzip, retenêÂ§êÂ£o 14, em <code>store/backups/</code></td><td>ligado</td></tr>
+    <tr><td><code>daily-8h</code></td><td>8h</td><td>manda o <code>/daily</code> no chat permitido (sessêÂ£o principal)</td><td>ligado se hêÂ¡ <code>ALLOWED_CHAT_ID</code></td></tr>
   </tbody></table>
   </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t4-p3">Legenda: a ordem da madrugada importa: 3h30 decai, 4h consolida, 4h15 copia. O backup Ã© sempre do estado jÃ¡ consolidado.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t4-p3">Legenda: a ordem da madrugada importa: 3h30 decai, 4h consolida, 4h15 copia. O backup êÂ© sempre do estado jêÂ¡ consolidado.</p>
   <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-    <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">âœ“ O que FAZER</h4><ul class="space-y-3 text-neutral-300">
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><code>/cron lista</code> de vez em quando: cada linha traz ativo (ðŸŸ¢/âšª), nome, expressÃ£o, tarefa e a prÃ³xima execuÃ§Ã£o.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span><code>/cron on gmail-ingestao</code> e <code>/cron on agenda-ingestao</code> sÃ³ depois do <code>auth</code> de cada conta Google.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Se um cron falha 3 vezes em 1 h, o heartbeat alerta no Telegram: leia o <code>/status &lt;id&gt;</code> do job antes de mexer.</span></li>
+    <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ O que FAZER</h4><ul class="space-y-3 text-neutral-300">
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>/cron lista</code> de vez em quando: cada linha traz ativo (ê°Å¸Å¸Â¢/ê¢Å¡Âª), nome, expressêÂ£o, tarefa e a prêÂ³xima execuêÂ§êÂ£o.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>/cron on gmail-ingestao</code> e <code>/cron on agenda-ingestao</code> sêÂ³ depois do <code>auth</code> de cada conta Google.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Se um cron falha 3 vezes em 1 h, o heartbeat alerta no Telegram: leia o <code>/status &lt;id&gt;</code> do job antes de mexer.</span></li>
     </ul></div>
-    <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">âœ— O que NÃƒO fazer</h4><ul class="space-y-3 text-neutral-300">
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Desligar <code>indexar-memoria</code> para "economizar": sem vetor, a busca por significado para de achar o que a palavra-chave nÃ£o pega.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Ligar os crons do Google sem token: cada tick falharia, e o alerta de 3 falhas ia disparar.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Esperar que <code>/cron on</code> crie um cron novo: ele sÃ³ liga um que existe. Cron novo Ã© cÃ³digo, nÃ£o comando.</span></li>
+    <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">ê¢Åâ O que NêÆO fazer</h4><ul class="space-y-3 text-neutral-300">
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Desligar <code>indexar-memoria</code> para "economizar": sem vetor, a busca por significado para de achar o que a palavra-chave nêÂ£o pega.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Ligar os crons do Google sem token: cada tick falharia, e o alerta de 3 falhas ia disparar.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Esperar que <code>/cron on</code> crie um cron novo: ele sêÂ³ liga um que existe. Cron novo êÂ© cêÂ³digo, nêÂ£o comando.</span></li>
     </ul></div>
   </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-  <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">âœ¦</span> Dica prÃ¡tica</h3>
-  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t4-p2">O <strong>heartbeat</strong> (a cada 30 min) Ã© o vigia do cron e da fila: recupera lease vencido, cancela zumbi (job rodando hÃ¡ mais de 2Ã— o timeout de 20 min) e alerta 3 falhas da mesma tarefa em 1 h. Se <code>/health</code> mostrar heartbeat "nunca" ou com mais de 90 min, o <code>GET /health</code> deixa de responder <code>ok</code> e Ã© hora de olhar o <code>journalctl</code> (Trilha 2).</p>
+  <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
+  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t4-p2">O <strong>heartbeat</strong> (a cada 30 min) êÂ© o vigia do cron e da fila: recupera lease vencido, cancela zumbi (job rodando hêÂ¡ mais de 2êâ o timeout de 20 min) e alerta 3 falhas da mesma tarefa em 1 h. Se <code>/health</code> mostrar heartbeat "nunca" ou com mais de 90 min, o <code>GET /health</code> deixa de responder <code>ok</code> e êÂ© hora de olhar o <code>journalctl</code> (Trilha 2).</p>
 </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-5" data-ARCKHÉ-topic="modulo-3-1#topico-5" class="topic-section mb-16">
+<section id="topico-5" data-ARCKHê-topic="modulo-3-1#topico-5" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-      <h2 class="text-2xl font-bold">ðŸ§© Agentes, skills e sessÃ£o</h2>
+      <h2 class="text-2xl font-bold">ê°Å¸Â§Â© Agentes, skills e sessêÂ£o</h2>
     </div>
-    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dÃºvida neste tÃ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p1">Dois comandos mostram o que estÃ¡ instalado e dois controlam o quanto o bot "carrega" da conversa anterior. <code>/agentes</code> lista cada agente de <code>agents/&lt;id&gt;/</code> com o modelo e a marca "sÃ³ leitura" quando for especialista; <code>/skills</code> lista as skills de <code>skills/</code>, e as de <code>skills/_rascunhos/</code> aparecem com ðŸ“ na frente. Skills entram no prompt sÃ³ pela metadata (nome e descriÃ§Ã£o), nÃ£o pelo corpo: Ã© assim que o prompt nÃ£o incha.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t5-p1">Dois comandos mostram o que estêÂ¡ instalado e dois controlam o quanto o bot "carrega" da conversa anterior. <code>/agentes</code> lista cada agente de <code>agents/&lt;id&gt;/</code> com o modelo e a marca "sêÂ³ leitura" quando for especialista; <code>/skills</code> lista as skills de <code>skills/</code>, e as de <code>skills/_rascunhos/</code> aparecem com ê°Å¸âÂ na frente. Skills entram no prompt sêÂ³ pela metadata (nome e descriêÂ§êÂ£o), nêÂ£o pelo corpo: êÂ© assim que o prompt nêÂ£o incha.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-3 overflow-x-auto">
   <table class="tbl"><thead><tr><th></th><th><code>/novo</code></th><th><code>/compress</code></th></tr></thead><tbody>
-    <tr><td>SessÃ£o <code>--resume</code> do CLI (agente)</td><td>apaga</td><td>apaga</td></tr>
-    <tr><td>HistÃ³rico do chat no <code>conversation_log</code></td><td>apaga (o bot diz quantos turnos)</td><td>mantÃ©m</td></tr>
-    <tr><td>MemÃ³rias (<code>memories</code>) e vault</td><td>mantÃ©m</td><td>mantÃ©m</td></tr>
-    <tr><td>PrÃ³ximo turno</td><td>comeÃ§a do zero, sÃ³ com identidade, USER.md e memÃ³ria</td><td>sessÃ£o nova de agente, mas a resposta direta ainda vÃª o histÃ³rico</td></tr>
-    <tr><td>Quando usar</td><td>mudar totalmente de assunto; sessÃ£o contaminada</td><td>o agente ficou lento ou "preso" no contexto antigo; quer poupar tokens</td></tr>
+    <tr><td>SessêÂ£o <code>--resume</code> do CLI (agente)</td><td>apaga</td><td>apaga</td></tr>
+    <tr><td>HistêÂ³rico do chat no <code>conversation_log</code></td><td>apaga (o bot diz quantos turnos)</td><td>mantêÂ©m</td></tr>
+    <tr><td>MemêÂ³rias (<code>memories</code>) e vault</td><td>mantêÂ©m</td><td>mantêÂ©m</td></tr>
+    <tr><td>PrêÂ³ximo turno</td><td>comeêÂ§a do zero, sêÂ³ com identidade, USER.md e memêÂ³ria</td><td>sessêÂ£o nova de agente, mas a resposta direta ainda vêÂª o histêÂ³rico</td></tr>
+    <tr><td>Quando usar</td><td>mudar totalmente de assunto; sessêÂ£o contaminada</td><td>o agente ficou lento ou "preso" no contexto antigo; quer poupar tokens</td></tr>
   </tbody></table>
   </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t5-p3">Legenda: nenhum dos dois toca a memÃ³ria de longo prazo. O que se perde Ã© conversa, nÃ£o fato.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t5-p3">Legenda: nenhum dos dois toca a memêÂ³ria de longo prazo. O que se perde êÂ© conversa, nêÂ£o fato.</p>
   <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-  <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">â–¦</span> Novo aqui? SessÃ£o retomada</h3>
-  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t5-p2">Quando um agente roda, o <code>claude -p</code> abre uma sessÃ£o e o v3 guarda o id dela por chat. No pedido seguinte, o agente Ã© retomado com <code>--resume</code> e "lembra" do que fez. SessÃ£o com mais de 6 h nÃ£o Ã© retomada: o cache do provedor jÃ¡ expirou e nÃ£o compensa. Trocar de personalidade (<code>/personality</code>) tambÃ©m apaga as sessÃµes, senÃ£o o agente voltaria com a voz antiga.</p>
+  <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê¢âÂ¦</span> Novo aqui? SessêÂ£o retomada</h3>
+  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t5-p2">Quando um agente roda, o <code>claude -p</code> abre uma sessêÂ£o e o v3 guarda o id dela por chat. No pedido seguinte, o agente êÂ© retomado com <code>--resume</code> e "lembra" do que fez. SessêÂ£o com mais de 6 h nêÂ£o êÂ© retomada: o cache do provedor jêÂ¡ expirou e nêÂ£o compensa. Trocar de personalidade (<code>/personality</code>) tambêÂ©m apaga as sessêÂµes, senêÂ£o o agente voltaria com a voz antiga.</p>
 </div>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-    <h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">âŒ˜</span> Copiar e rodar: inventÃ¡rio e reset</h3>
-    <p class="text-sm text-neutral-400 mb-3"><strong class="text-neutral-300">Objetivo:</strong> ver quais agentes e skills o seu v3 tem, e limpar a sessÃ£o sem perder o histÃ³rico.</p>
+    <h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê¢ÅË</span> Copiar e rodar: inventêÂ¡rio e reset</h3>
+    <p class="text-sm text-neutral-400 mb-3"><strong class="text-neutral-300">Objetivo:</strong> ver quais agentes e skills o seu v3 tem, e limpar a sessêÂ£o sem perder o histêÂ³rico.</p>
     <pre class="bg-dark-700/50 rounded-lg p-4 overflow-x-auto text-sm font-mono text-neutral-300"><code>/agentes
 /skills
 /compress</code></pre>
-    <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> <code>/agentes</code> devolve uma linha por agente no formato <code>id (modelo, sÃ³ leitura)</code> seguido da descriÃ§Ã£o; no repo de hoje sÃ£o <code>comms</code>, <code>content</code>, <code>ops</code> e <code>research</code>. <code>/skills</code> lista uma por linha, com ðŸ“ nos rascunhos. <code>/compress</code> responde "SessÃµes limpas: N (histÃ³rico mantido; prÃ³ximo turno comeÃ§a sessÃ£o nova)".</p>
+    <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> <code>/agentes</code> devolve uma linha por agente no formato <code>id (modelo, sêÂ³ leitura)</code> seguido da descriêÂ§êÂ£o; no repo de hoje sêÂ£o <code>comms</code>, <code>content</code>, <code>ops</code> e <code>research</code>. <code>/skills</code> lista uma por linha, com ê°Å¸âÂ nos rascunhos. <code>/compress</code> responde "SessêÂµes limpas: N (histêÂ³rico mantido; prêÂ³ximo turno comeêÂ§a sessêÂ£o nova)".</p>
   </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-6" data-ARCKHÉ-topic="modulo-3-1#topico-6" class="topic-section mb-16">
+<section id="topico-6" data-ARCKHê-topic="modulo-3-1#topico-6" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-      <h2 class="text-2xl font-bold">ðŸš€ Pedir trabalho a um agente</h2>
+      <h2 class="text-2xl font-bold">ê°Å¸Å¡â¬ Pedir trabalho a um agente</h2>
     </div>
-    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dÃºvida neste tÃ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t6-p1">VocÃª nÃ£o escolhe a rota: o roteador escolhe. Pedido que precisa de ferramenta (arquivo, shell, repo, web, skill, calendÃ¡rio) vai para a rota <strong class="text-purple-400">agente</strong>. O bot responde na hora com um briefing curto: o nome do agente, o nÃºmero do job, quantos estÃ£o na frente e o lembrete de que <code>/status N</code> acompanha. Depois o worker roda <code>claude -p --output-format json</code> com o prompt em camadas (identidade, agente, memÃ³ria, skills, mensagem), e a resposta volta pelo bus ao mesmo chat, com o custo real registrado.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t6-p1">VocêÂª nêÂ£o escolhe a rota: o roteador escolhe. Pedido que precisa de ferramenta (arquivo, shell, repo, web, skill, calendêÂ¡rio) vai para a rota <strong class="text-purple-400">agente</strong>. O bot responde na hora com um briefing curto: o nome do agente, o nêÂºmero do job, quantos estêÂ£o na frente e o lembrete de que <code>/status N</code> acompanha. Depois o worker roda <code>claude -p --output-format json</code> com o prompt em camadas (identidade, agente, memêÂ³ria, skills, mensagem), e a resposta volta pelo bus ao mesmo chat, com o custo real registrado.</p>
   <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg viewBox="0 0 1000 200" class="w-full h-auto" role="img" aria-label="Linha do tempo de um pedido de agente: sua mensagem, o roteador decide agente, o job entra na fila com um nÃºmero, o worker roda claude -p, e a resposta volta ao chat. Quando hÃ¡ especialistas, eles rodam antes em paralelo e sÃ³ o lead escreve.">
+<svg viewBox="0 0 1000 200" class="w-full h-auto" role="img" aria-label="Linha do tempo de um pedido de agente: sua mensagem, o roteador decide agente, o job entra na fila com um nêÂºmero, o worker roda claude -p, e a resposta volta ao chat. Quando hêÂ¡ especialistas, eles rodam antes em paralelo e sêÂ³ o lead escreve.">
   <defs>
     <linearGradient id="m31b-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
     <filter id="m31b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -675,69 +675,69 @@ Recentes
     <g filter="url(#m31b-glow)"><rect x="822" y="40" width="150" height="60" rx="14" fill="#1a1230" stroke="url(#m31b-grad)" stroke-width="2"/></g><text x="897" y="66" text-anchor="middle" fill="#c084fc" font-size="15">resposta</text><text x="897" y="86" text-anchor="middle" fill="#e5e7eb" font-weight="400" font-size="11">no mesmo chat + custo</text>
     <g class="wf-a"><rect x="560" y="114" width="118" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="619" y="134" text-anchor="middle" fill="#bfe6ff" font-size="12">especialista</text></g>
     <g class="wf-a"><rect x="560" y="150" width="118" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="619" y="170" text-anchor="middle" fill="#bfe6ff" font-size="12">especialista</text></g>
-    <text x="700" y="166" fill="#9ad6ff" font-weight="400" font-size="11">sÃ³ leitura, em paralelo</text><text x="700" y="181" fill="#9ad6ff" font-weight="400" font-size="11">o lead recebe as saÃ­das</text>
+    <text x="700" y="166" fill="#9ad6ff" font-weight="400" font-size="11">sêÂ³ leitura, em paralelo</text><text x="700" y="181" fill="#9ad6ff" font-weight="400" font-size="11">o lead recebe as saêÂ­das</text>
   </g>
 </svg>
 </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t6-p3">Legenda: o caminho de cima Ã© o comum. O ramo ciano acontece quando o roteador marca <code>consultar</code>: atÃ© 2 especialistas sÃ³ leitura (ex.: <code>research</code>) rodam antes e o <code>lead</code> escreve a resposta final. SÃ³ o lead escreve.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t6-p3">Legenda: o caminho de cima êÂ© o comum. O ramo ciano acontece quando o roteador marca <code>consultar</code>: atêÂ© 2 especialistas sêÂ³ leitura (ex.: <code>research</code>) rodam antes e o <code>lead</code> escreve a resposta final. SêÂ³ o lead escreve.</p>
   <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-    <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">âœ“ Pedido que sai certo</h4><ul class="space-y-3 text-neutral-300">
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Diz <strong>o que</strong> quer, <strong>onde</strong> (pasta, repo, arquivo) e <strong>como saber que estÃ¡ pronto</strong>.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Uma tarefa por mensagem. Duas tarefas viram dois jobs em sequÃªncia de qualquer jeito, e a segunda perde o contexto da primeira.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Nomeia a ferramenta quando importa ("usa a skill X", "no repo Y"): o roteador acerta o agente com mais facilidade.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Depois do briefing, espera. <code>/status N</code> quando quiser saber; o resultado chega sozinho.</span></li>
+    <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Pedido que sai certo</h4><ul class="space-y-3 text-neutral-300">
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Diz <strong>o que</strong> quer, <strong>onde</strong> (pasta, repo, arquivo) e <strong>como saber que estêÂ¡ pronto</strong>.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Uma tarefa por mensagem. Duas tarefas viram dois jobs em sequêÂªncia de qualquer jeito, e a segunda perde o contexto da primeira.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Nomeia a ferramenta quando importa ("usa a skill X", "no repo Y"): o roteador acerta o agente com mais facilidade.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Depois do briefing, espera. <code>/status N</code> quando quiser saber; o resultado chega sozinho.</span></li>
     </ul></div>
-    <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">âœ— Pedido que vira job ruim</h4><ul class="space-y-3 text-neutral-300">
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"DÃ¡ uma olhada nisso" sem dizer o quÃª nem onde: o agente gasta tokens descobrindo o que vocÃª quis.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Mandar a mesma coisa de novo porque demorou: no modo <code>collect</code> as duas juntam; nos outros modos vira segundo job.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Pedir mÃ­dia paga (HeyGen, render) esperando que rode: a identidade proÃ­be sem confirmaÃ§Ã£o explÃ­cita no momento.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Esperar resposta de agente com <code>/parar agentes</code> ligado: o bot avisa que o agente estÃ¡ parado e responde sÃ³ pelo modelo local.</span></li>
+    <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">ê¢Åâ Pedido que vira job ruim</h4><ul class="space-y-3 text-neutral-300">
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"DêÂ¡ uma olhada nisso" sem dizer o quêÂª nem onde: o agente gasta tokens descobrindo o que vocêÂª quis.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Mandar a mesma coisa de novo porque demorou: no modo <code>collect</code> as duas juntam; nos outros modos vira segundo job.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Pedir mêÂ­dia paga (HeyGen, render) esperando que rode: a identidade proêÂ­be sem confirmaêÂ§êÂ£o explêÂ­cita no momento.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Esperar resposta de agente com <code>/parar agentes</code> ligado: o bot avisa que o agente estêÂ¡ parado e responde sêÂ³ pelo modelo local.</span></li>
     </ul></div>
   </div>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-    <h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">âŒ˜</span> Copiar e rodar: um pedido de agente de ponta a ponta</h3>
+    <h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê¢ÅË</span> Copiar e rodar: um pedido de agente de ponta a ponta</h3>
     <p class="text-sm text-neutral-400 mb-3"><strong class="text-neutral-300">Objetivo:</strong> disparar um job de agente com um pedido bem formado, acompanhar pela fila e ler o resultado e o custo.</p>
-    <pre class="bg-dark-700/50 rounded-lg p-4 overflow-x-auto text-sm font-mono text-neutral-300"><code>LÃª o README.md do repo ~/projetos/&lt;nome-do-seu-repo&gt; e me devolve, em 5 linhas, o que o projeto faz e como se roda. NÃ£o altera nada.
+    <pre class="bg-dark-700/50 rounded-lg p-4 overflow-x-auto text-sm font-mono text-neutral-300"><code>LêÂª o README.md do repo ~/projetos/&lt;nome-do-seu-repo&gt; e me devolve, em 5 linhas, o que o projeto faz e como se roda. NêÂ£o altera nada.
 /status &lt;numero-do-job-que-veio-no-briefing&gt;
 /usage</code></pre>
-    <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a primeira resposta Ã© o briefing com ðŸ§ , o nome do agente e <code>job #N</code>. Enquanto roda, <code>/status N</code> mostra <code>status: running</code>; ao terminar, o resumo chega no chat e <code>/status N</code> passa a <code>done</code> com o texto. No <code>/usage</code>, o agente aparece em "Por agente (30 d)" com custo em US$. Se a saÃ­da do CLI nÃ£o puder ser interpretada, o erro do job aponta o arquivo bruto em <code>store/saidas/job-N.txt</code>.</p>
+    <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a primeira resposta êÂ© o briefing com ê°Å¸Â§Â , o nome do agente e <code>job #N</code>. Enquanto roda, <code>/status N</code> mostra <code>status: running</code>; ao terminar, o resumo chega no chat e <code>/status N</code> passa a <code>done</code> com o texto. No <code>/usage</code>, o agente aparece em "Por agente (30 d)" com custo em US$. Se a saêÂ­da do CLI nêÂ£o puder ser interpretada, o erro do job aponta o arquivo bruto em <code>store/saidas/job-N.txt</code>.</p>
   </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-  <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">âœ¦</span> Dica prÃ¡tica</h3>
-  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t6-p2">Toda resposta que sai passa pela <strong>guarda de exfiltraÃ§Ã£o</strong>: token, chave de API, JWT e os valores das variÃ¡veis sensÃ­veis do <code>.env</code> viram <code>[REDIGIDO]</code>. Se um agente "devolveu" uma chave e vocÃª vÃª <code>[REDIGIDO]</code>, estÃ¡ funcionando. NÃ£o peÃ§a para o bot imprimir segredos; ele nÃ£o vai, e Ã© assim que deve ser.</p>
+  <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
+  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t6-p2">Toda resposta que sai passa pela <strong>guarda de exfiltraêÂ§êÂ£o</strong>: token, chave de API, JWT e os valores das variêÂ¡veis sensêÂ­veis do <code>.env</code> viram <code>[REDIGIDO]</code>. Se um agente "devolveu" uma chave e vocêÂª vêÂª <code>[REDIGIDO]</code>, estêÂ¡ funcionando. NêÂ£o peêÂ§a para o bot imprimir segredos; ele nêÂ£o vai, e êÂ© assim que deve ser.</p>
 </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
 </section>
       <section class="mb-12">
   <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-    <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">âœ…</span> Resumo do mÃ³dulo</h2>
+    <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê¢Åâ¦</span> Resumo do mêÂ³dulo</h2>
     <div class="space-y-4 mb-8">
-      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Comando comeÃ§a com /</strong><span class="text-neutral-400"> - responde na hora, custo zero, sete grupos; <code>/ajuda</code> e <code>/ajuda &lt;comando&gt;</code></span></div></div>
-      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Fila em cinco lanes</strong><span class="text-neutral-400"> - <code>agente</code> roda 1 por vez; <code>/status</code>, <code>/status &lt;id&gt;</code>, <code>/cancelar</code>, <code>/prioridade</code> sÃ³ em <code>queued</code></span></div></div>
-      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Tarefas suas</strong><span class="text-neutral-400"> - <code>/tarefa add [quando] &lt;texto&gt;</code>, data no inÃ­cio; cron <code>lembretes</code> cobra; <code>/daily</code> Ã s 8h</span></div></div>
-      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Cron Ã© job com idem_key</strong><span class="text-neutral-400"> - nunca dispara duas vezes; <code>/cron lista|on|off</code>; Google desligado atÃ© autenticar</span></div></div>
-      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">/novo vs /compress</strong><span class="text-neutral-400"> - os dois apagam a sessÃ£o; sÃ³ <code>/novo</code> apaga o histÃ³rico; memÃ³ria fica</span></div></div>
-      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Pedido de agente</strong><span class="text-neutral-400"> - o quÃª, onde, critÃ©rio de pronto; briefing com job #N; resultado no chat; custo no <code>/usage</code></span></div></div>
+      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Comando comeêÂ§a com /</strong><span class="text-neutral-400"> - responde na hora, custo zero, sete grupos; <code>/ajuda</code> e <code>/ajuda &lt;comando&gt;</code></span></div></div>
+      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Fila em cinco lanes</strong><span class="text-neutral-400"> - <code>agente</code> roda 1 por vez; <code>/status</code>, <code>/status &lt;id&gt;</code>, <code>/cancelar</code>, <code>/prioridade</code> sêÂ³ em <code>queued</code></span></div></div>
+      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Tarefas suas</strong><span class="text-neutral-400"> - <code>/tarefa add [quando] &lt;texto&gt;</code>, data no inêÂ­cio; cron <code>lembretes</code> cobra; <code>/daily</code> êÂ s 8h</span></div></div>
+      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Cron êÂ© job com idem_key</strong><span class="text-neutral-400"> - nunca dispara duas vezes; <code>/cron lista|on|off</code>; Google desligado atêÂ© autenticar</span></div></div>
+      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">/novo vs /compress</strong><span class="text-neutral-400"> - os dois apagam a sessêÂ£o; sêÂ³ <code>/novo</code> apaga o histêÂ³rico; memêÂ³ria fica</span></div></div>
+      <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Pedido de agente</strong><span class="text-neutral-400"> - o quêÂª, onde, critêÂ©rio de pronto; briefing com job #N; resultado no chat; custo no <code>/usage</code></span></div></div>
     </div>
     <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-      <h3 class="font-semibold text-purple-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
-      <p class="text-neutral-300">3.2 - CÃ©rebro e conectores: o que o bot guarda, como buscar e corrigir, e como ligar Gmail, agendas e grupos do Telegram Ã  memÃ³ria.</p>
+      <h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
+      <p class="text-neutral-300">3.2 - CêÂ©rebro e conectores: o que o bot guarda, como buscar e corrigir, e como ligar Gmail, agendas e grupos do Telegram êÂ  memêÂ³ria.</p>
     </div>
     <div class="flex flex-col sm:flex-row gap-4">
       <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">Voltar para a Trilha 3</a>
-      <a href="modulo-3-2.html" class="flex-1 text-center px-6 py-3 bg-purple-500/20 border border-purple-500/30 text-purple-400 rounded-lg font-semibold hover:bg-purple-500/30 transition-colors">PrÃ³ximo mÃ³dulo: CÃ©rebro e conectores</a>
+      <a href="modulo-3-2.html" class="flex-1 text-center px-6 py-3 bg-purple-500/20 border border-purple-500/30 text-purple-400 rounded-lg font-semibold hover:bg-purple-500/30 transition-colors">PrêÂ³ximo mêÂ³dulo: CêÂ©rebro e conectores</a>
     </div>
   </div>
 </section>
     </div>
-    <nav data-ARCKHÉ-toc aria-label="Ãndice da pÃ¡gina" class="hidden lg:block sticky top-24 self-start">
-  <p class="ARCKHÉ-toc-progress"><span data-ARCKHÉ-section-counter>SeÃ§Ã£o 1 de 6</span></p>
+    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start">
+  <p class="ARCKHê-toc-progress"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
   <ul class="space-y-1">
     <li><a href="#topico-1">1. Mapa dos comandos</a></li>
-<li><a href="#topico-2">2. Fila na prÃ¡tica</a></li>
+<li><a href="#topico-2">2. Fila na prêÂ¡tica</a></li>
 <li><a href="#topico-3">3. Tarefas e /daily</a></li>
 <li><a href="#topico-4">4. Cron</a></li>
-<li><a href="#topico-5">5. Agentes, skills e sessÃ£o</a></li>
+<li><a href="#topico-5">5. Agentes, skills e sessêÂ£o</a></li>
 <li><a href="#topico-6">6. Pedir trabalho a um agente</a></li>
   </ul>
 </nav>
@@ -745,7 +745,7 @@ Recentes
 </main>
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>openpcbot v3: seu Jarvis local Â· ARCKHÉ AI Â· 2026</p>
+      <p>openpcbot v3: seu Jarvis local êÂ· ARCKHê AI êÂ· 2026</p>
     </div>
   </footer>
   <script>
@@ -753,7 +753,7 @@ function toggleTopic(button) {
   var panelId = button.getAttribute('aria-controls');
   var explanation = panelId ? document.getElementById(panelId) : null;
   if (!explanation) return;
-  var moduleCard = button.closest('[data-ARCKHÉ-module]') || button.closest('.module-shell') || document;
+  var moduleCard = button.closest('[data-ARCKHê-module]') || button.closest('.module-shell') || document;
   moduleCard.querySelectorAll('.topic-explanation.active').forEach(function (exp) {
     if (exp !== explanation) {
       exp.classList.remove('active');
@@ -786,24 +786,24 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-  window.ARCKHÉ.init();
+if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
+  window.ARCKHê.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
   var nav = t.closest('nav');
   if (!nav) return;
-  var journey = t.closest('[data-ARCKHÉ-journey-open]');
-  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
+  var journey = t.closest('[data-ARCKHê-journey-open]');
+  if (journey && window.ARCKHê && ARCKHê.openJourney) {
     e.preventDefault();
-    ARCKHÉ.openJourney();
+    ARCKHê.openJourney();
     return;
   }
-  var toggle = t.closest('[data-ARCKHÉ-appearance-toggle]');
+  var toggle = t.closest('[data-ARCKHê-appearance-toggle]');
   if (toggle) {
-    var targetSel = toggle.getAttribute('data-ARCKHÉ-appearance-toggle');
-    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHÉ-appearance]');
+    var targetSel = toggle.getAttribute('data-ARCKHê-appearance-toggle');
+    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHê-appearance]');
     if (panel) {
       var open = panel.getAttribute('data-open') !== 'true';
       panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -812,29 +812,29 @@ document.addEventListener('click', function (e) {
     return;
   }
   var pairs = [
-    ['data-ARCKHÉ-set-theme', 'theme'],
-    ['data-ARCKHÉ-set-font', 'font'],
-    ['data-ARCKHÉ-set-fontscale', 'fontScale'],
-    ['data-ARCKHÉ-set-linewidth', 'lineWidth'],
-    ['data-ARCKHÉ-set-leading', 'leading'],
-    ['data-ARCKHÉ-set-accent', 'accent']
+    ['data-ARCKHê-set-theme', 'theme'],
+    ['data-ARCKHê-set-font', 'font'],
+    ['data-ARCKHê-set-fontscale', 'fontScale'],
+    ['data-ARCKHê-set-linewidth', 'lineWidth'],
+    ['data-ARCKHê-set-leading', 'leading'],
+    ['data-ARCKHê-set-accent', 'accent']
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
+    if (btn && window.ARCKHê && ARCKHê.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
-      ARCKHÉ.setPref(key, value);
+      ARCKHê.setPref(key, value);
       return;
     }
   }
   var theme = t.closest('#theme-toggle');
   if (theme) {
     var html = document.documentElement;
-    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark';
-    if (window.ARCKHÉ && ARCKHÉ.setPref) {
-      ARCKHÉ.setPref('theme', next);
+    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark';
+    if (window.ARCKHê && ARCKHê.setPref) {
+      ARCKHê.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');

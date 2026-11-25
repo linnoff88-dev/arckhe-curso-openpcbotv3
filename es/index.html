@@ -4,16 +4,16 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="curso-openpcbotv3" name="ARCKHÉ-course"/>
+<meta content="curso-openpcbotv3" name="ARCKHê-course"/>
 <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHÉ.prefs');
+      var raw = localStorage.getItem('ARCKHê.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -22,17 +22,17 @@
       } else {
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
       }
     } catch (e) { p = clone(DEF); }
     var THEMES = {
-      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -42,7 +42,7 @@
     html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -80,7 +80,7 @@
       }
     }
   </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-ARCKHê-manifest="" type="application/json">
 {
   "course": "curso-openpcbotv3",
   "tracks": [
@@ -90,7 +90,7 @@
       "modules": [
         {
           "id": "1-1",
-          "title": "O que Ã© o openpcbot v3",
+          "title": "O que êÂ© o openpcbot v3",
           "topics": 6,
           "href": "curso/trilha1/modulo-1-1.html"
         },
@@ -132,7 +132,7 @@
         },
         {
           "id": "3-2",
-          "title": "CÃ©rebro e conectores",
+          "title": "CêÂ©rebro e conectores",
           "topics": 6,
           "href": "curso/trilha3/modulo-3-2.html"
         }
@@ -160,7 +160,7 @@
 }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<title>openpcbot v3: tu Jarvis local | ARCKHÉ AI</title>
+<title>openpcbot v3: tu Jarvis local | ARCKHê AI</title>
 <style>
 body { font-family: 'Inter', sans-serif; }
 .dark body { background-color: #111827; }
@@ -264,24 +264,24 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 }
 .module-shell { scroll-margin-top: 5rem; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .ARCKHÉ-bar { margin-top: .75rem; }
+.course-meter .ARCKHê-bar { margin-top: .75rem; }
   </style>
 <link href="../assets/learn.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex flex-wrap justify-between items-center min-h-14 gap-3 py-2">
 <div class="flex items-center space-x-4 min-w-0">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html">
-<span class="text-2xl">ðŸ§ </span>
+<span class="text-2xl">ê°Å¸Â§Â </span>
 <span class="font-bold text-lg hidden sm:inline">openpcbot v3</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-1 sm:gap-2">
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../curso/trilha1/index.html">
@@ -294,73 +294,73 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 </a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../curso/trilha3/index.html">
 <span class="sm:hidden">T3</span>
-<span class="hidden sm:inline">Usarlo en el dÃ­a a dÃ­a</span>
+<span class="hidden sm:inline">Usarlo en el dêÂ­a a dêÂ­a</span>
 </a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../curso/trilha4/index.html">
 <span class="sm:hidden">T4</span>
 <span class="hidden sm:inline">Configurar y ampliar</span>
 </a>
-<button class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" type="button">
-<span aria-hidden="true">â—·</span>
+<button class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" type="button">
+<span aria-hidden="true">ê¢âÂ·</span>
 <span class="hidden lg:inline">Mi recorrido</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-count="0" data-ARCKHê-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" type="button">
-<span aria-hidden="true">â—‘</span>
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHê-appearance-trigger" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" type="button">
+<span aria-hidden="true">ê¢ââ</span>
 <span class="hidden lg:inline">Apariencia</span>
 </button>
-<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="">
-<div class="ARCKHÉ-pref-group">
-<span class="ARCKHÉ-pref-group__label">Tema</span>
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button>
-<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
-<button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button>
-<button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button>
-<button data-ARCKHÉ-set-theme="contraste" type="button">Contraste</button>
+<div class="ARCKHê-appearance-pop right-0" data-ARCKHê-appearance="">
+<div class="ARCKHê-pref-group">
+<span class="ARCKHê-pref-group__label">Tema</span>
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-theme="ARCKHê-dark" type="button">Oscuro</button>
+<button data-ARCKHê-set-theme="claro" type="button">Claro</button>
+<button data-ARCKHê-set-theme="sepia" type="button">Sepia</button>
+<button data-ARCKHê-set-theme="foco" type="button">Enfoque</button>
+<button data-ARCKHê-set-theme="contraste" type="button">Contraste</button>
 </div>
 </div>
-<div class="ARCKHÉ-pref-group">
-<span class="ARCKHÉ-pref-group__label">Fuente</span>
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
-<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
-<button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button>
+<div class="ARCKHê-pref-group">
+<span class="ARCKHê-pref-group__label">Fuente</span>
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-font="inter" type="button">Inter</button>
+<button data-ARCKHê-set-font="system" type="button">Sistema</button>
+<button data-ARCKHê-set-font="leitura" type="button">Lectura</button>
 </div>
 </div>
-<div class="ARCKHÉ-pref-group">
-<span class="ARCKHÉ-pref-group__label">Texto</span>
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
-<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
-<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
+<div class="ARCKHê-pref-group">
+<span class="ARCKHê-pref-group__label">Texto</span>
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-fontscale="100" type="button">A</button>
+<button data-ARCKHê-set-fontscale="112" type="button">A+</button>
+<button data-ARCKHê-set-fontscale="125" type="button">A++</button>
 </div>
 </div>
-<div class="ARCKHÉ-pref-group">
-<span class="ARCKHÉ-pref-group__label">LÃ­nea</span>
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60" type="button">60</button>
-<button data-ARCKHÉ-set-linewidth="68" type="button">68</button>
-<button data-ARCKHÉ-set-linewidth="75" type="button">75</button>
+<div class="ARCKHê-pref-group">
+<span class="ARCKHê-pref-group__label">LêÂ­nea</span>
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-linewidth="60" type="button">60</button>
+<button data-ARCKHê-set-linewidth="68" type="button">68</button>
+<button data-ARCKHê-set-linewidth="75" type="button">75</button>
 </div>
 </div>
-<div class="ARCKHÉ-pref-group">
-<span class="ARCKHÉ-pref-group__label">Interlineado</span>
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-leading="1.45" type="button">Compacta</button>
-<button data-ARCKHÉ-set-leading="1.7" type="button">CÃ³moda</button>
+<div class="ARCKHê-pref-group">
+<span class="ARCKHê-pref-group__label">Interlineado</span>
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-leading="1.45" type="button">Compacta</button>
+<button data-ARCKHê-set-leading="1.7" type="button">CêÂ³moda</button>
 </div>
 </div>
-<div class="ARCKHÉ-pref-group">
-<span class="ARCKHÉ-pref-group__label">Acento</span>
-<div class="ARCKHÉ-accent-grid">
-<button aria-label="Acento esmeralda" data-accent="emerald" data-ARCKHÉ-set-accent="emerald" type="button"></button>
-<button aria-label="Acento azul" data-accent="blue" data-ARCKHÉ-set-accent="blue" type="button"></button>
-<button aria-label="Acento pÃºrpura" data-accent="purple" data-ARCKHÉ-set-accent="purple" type="button"></button>
-<button aria-label="Acento Ã¡mbar" data-accent="amber" data-ARCKHÉ-set-accent="amber" type="button"></button>
-<button aria-label="Acento turquesa" data-accent="teal" data-ARCKHÉ-set-accent="teal" type="button"></button>
-<button aria-label="Acento rosa" data-accent="rose" data-ARCKHÉ-set-accent="rose" type="button"></button>
+<div class="ARCKHê-pref-group">
+<span class="ARCKHê-pref-group__label">Acento</span>
+<div class="ARCKHê-accent-grid">
+<button aria-label="Acento esmeralda" data-accent="emerald" data-ARCKHê-set-accent="emerald" type="button"></button>
+<button aria-label="Acento azul" data-accent="blue" data-ARCKHê-set-accent="blue" type="button"></button>
+<button aria-label="Acento pêÂºrpura" data-accent="purple" data-ARCKHê-set-accent="purple" type="button"></button>
+<button aria-label="Acento êÂ¡mbar" data-accent="amber" data-ARCKHê-set-accent="amber" type="button"></button>
+<button aria-label="Acento turquesa" data-accent="teal" data-ARCKHê-set-accent="teal" type="button"></button>
+<button aria-label="Acento rosa" data-accent="rose" data-ARCKHê-set-accent="rose" type="button"></button>
 </div>
 </div>
 </div>
@@ -380,27 +380,27 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 <header class="bg-gradient-to-br from-primary/10 via-dark-800 to-dark-900 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
 <span class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-4">CURSO V2</span>
-<h1 class="text-4xl sm:text-5xl font-bold mb-4">ðŸ¤– openpcbot v3: tu Jarvis local</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Curso prÃ¡ctico de <code class="text-primary">openpcbotv3</code>: un asistente personal multicanal (Telegram, CLI, HTTP) con una cola duradera en SQLite, un gestor de Ollama con preflight de RAM, costo por llamada con presupuesto y un cerebro que recuerda lo que dijiste. AprenderÃ¡s quÃ© es, cÃ³mo ponerlo en marcha, cÃ³mo usarlo todos los dÃ­as y cÃ³mo darle tu toque personal.</p>
+<h1 class="text-4xl sm:text-5xl font-bold mb-4">ê°Å¸Â¤â openpcbot v3: tu Jarvis local</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Curso prêÂ¡ctico de <code class="text-primary">openpcbotv3</code>: un asistente personal multicanal (Telegram, CLI, HTTP) con una cola duradera en SQLite, un gestor de Ollama con preflight de RAM, costo por llamada con presupuesto y un cerebro que recuerda lo que dijiste. AprenderêÂ¡s quêÂ© es, cêÂ³mo ponerlo en marcha, cêÂ³mo usarlo todos los dêÂ­as y cêÂ³mo darle tu toque personal.</p>
 <div class="grid grid-cols-1 sm:grid-cols-4 gap-4 mt-8 max-w-4xl">
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">4</div><div class="text-xs text-neutral-400">Rutas</div></div>
-<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">8</div><div class="text-xs text-neutral-400">MÃ³dulos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">8</div><div class="text-xs text-neutral-400">MêÂ³dulos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">48</div><div class="text-xs text-neutral-400">Temas</div></div>
-<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">~6h</div><div class="text-xs text-neutral-400">DuraciÃ³n</div></div>
+<div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600"><div class="text-xl font-bold text-primary">~6h</div><div class="text-xs text-neutral-400">DuraciêÂ³n</div></div>
 </div>
-<div class="mt-8 max-w-xl"><div aria-label="Progreso del curso" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" data-ARCKHÉ-meter="curso">
+<div class="mt-8 max-w-xl"><div aria-label="Progreso del curso" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" data-ARCKHê-meter="curso">
 <div class="flex items-center justify-between gap-4">
 <span class="text-sm text-neutral-400">Progreso del curso</span>
-<span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct="">0%</span>
+<span class="text-sm font-semibold text-primary" data-ARCKHê-meter-pct="">0%</span>
 </div>
 <div class="flex items-center justify-between gap-4 mt-1">
-<span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span class="text-xs text-neutral-500" data-ARCKHê-meter-frac="">0 de 0</span>
 </div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
 </div></div>
 <div class="flex justify-start gap-3 mt-8">
 <a class="px-5 py-3 bg-primary text-dark-900 rounded-lg font-semibold hover:bg-yellow-300 transition-colors" href="../curso/trilha1/index.html">Empezar por la Ruta 1</a>
-<button class="px-5 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" data-ARCKHÉ-journey-open="" type="button">Mi recorrido</button>
+<button class="px-5 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" data-ARCKHê-journey-open="" type="button">Mi recorrido</button>
 </div>
 </div>
 </header>
@@ -410,19 +410,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-6 transition-colors" href="../curso/trilha1/index.html">
 <div class="flex items-center justify-between mb-4">
-<span class="text-3xl">ðŸ§ </span>
+<span class="text-3xl">ê°Å¸Â§Â </span>
 <span class="text-emerald-400 font-bold">T1</span>
 </div>
 <h2 class="text-2xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">Fundamentos</h2>
 <p class="text-neutral-400 mb-4">Terminas entendiendo las seis capas del bot (canales, cola, orquestador, cerebro, Ollama, costo) y el recorrido exacto que sigue un mensaje desde Telegram hasta el resultado.</p>
 <div class="flex items-center justify-between text-sm">
 <span class="text-neutral-500">~80 min</span>
-<span class="text-emerald-400">Entiende quÃ© se ejecuta</span>
+<span class="text-emerald-400">Entiende quêÂ© se ejecuta</span>
 </div>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-6 transition-colors" href="../curso/trilha2/index.html">
 <div class="flex items-center justify-between mb-4">
-<span class="text-3xl">ðŸš€</span>
+<span class="text-3xl">ê°Å¸Å¡â¬</span>
 <span class="text-blue-400 font-bold">T2</span>
 </div>
 <h2 class="text-2xl font-bold mb-2 group-hover:text-blue-400 transition-colors">Instalar y operar</h2>
@@ -434,11 +434,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-6 transition-colors" href="../curso/trilha3/index.html">
 <div class="flex items-center justify-between mb-4">
-<span class="text-3xl">ðŸ’¬</span>
+<span class="text-3xl">ê°Å¸âÂ¬</span>
 <span class="text-purple-400 font-bold">T3</span>
 </div>
-<h2 class="text-2xl font-bold mb-2 group-hover:text-purple-400 transition-colors">Usarlo en el dÃ­a a dÃ­a</h2>
-<p class="text-neutral-400 mb-4">Terminas dominando los comandos, la cola, las tareas y el cron, y sabiendo cÃ³mo el cerebro guarda memoria, propone datos para el vault e ingiere correos electrÃ³nicos, agendas y grupos.</p>
+<h2 class="text-2xl font-bold mb-2 group-hover:text-purple-400 transition-colors">Usarlo en el dêÂ­a a dêÂ­a</h2>
+<p class="text-neutral-400 mb-4">Terminas dominando los comandos, la cola, las tareas y el cron, y sabiendo cêÂ³mo el cerebro guarda memoria, propone datos para el vault e ingiere correos electrêÂ³nicos, agendas y grupos.</p>
 <div class="flex items-center justify-between text-sm">
 <span class="text-neutral-500">~90 min</span>
 <span class="text-purple-400">Conversa, delega, recuerda</span>
@@ -446,11 +446,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-6 transition-colors" href="../curso/trilha4/index.html">
 <div class="flex items-center justify-between mb-4">
-<span class="text-3xl">ðŸŽ›ï¸</span>
+<span class="text-3xl">ê°Å¸Å½âºê¯Â¸Â</span>
 <span class="text-amber-400 font-bold">T4</span>
 </div>
 <h2 class="text-2xl font-bold mb-2 group-hover:text-amber-400 transition-colors">Configurar y ampliar</h2>
-<p class="text-neutral-400 mb-4">Terminas sabiendo detener, priorizar y darle personalidad al bot, medir el costo fijo del prompt, crear agentes y skills, ajustar el presupuesto y Ollama, y quÃ© viene en las fases 8 y 10.</p>
+<p class="text-neutral-400 mb-4">Terminas sabiendo detener, priorizar y darle personalidad al bot, medir el costo fijo del prompt, crear agentes y skills, ajustar el presupuesto y Ollama, y quêÂ© viene en las fases 8 y 10.</p>
 <div class="flex items-center justify-between text-sm">
 <span class="text-neutral-500">~100 min</span>
 <span class="text-amber-400">Dale tu toque personal</span>
@@ -461,32 +461,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h2 class="text-xl font-bold mb-3 text-primary">El problema</h2>
-<p class="text-neutral-300">La v2 se convirtiÃ³ en un monolito de 145 KB, sin medir costos, sin una cola duradera, y se bloqueÃ³ por falta de memoria dos veces en agosto. Un asistente personal que se cae de madrugada no es un asistente.</p>
+<p class="text-neutral-300">La v2 se convirtiêÂ³ en un monolito de 145 KB, sin medir costos, sin una cola duradera, y se bloqueêÂ³ por falta de memoria dos veces en agosto. Un asistente personal que se cae de madrugada no es un asistente.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h2 class="text-xl font-bold mb-3 text-primary">La respuesta</h2>
-<p class="text-neutral-300">La v3 nace junto a la v2 para resolver el cuello de botella: cola SQLite con lease y heartbeat, un solo gateway de costos, Ollama con preflight de RAM y memoria con consolidaciÃ³n nocturna. No se borra nada hasta alcanzar la paridad.</p>
+<p class="text-neutral-300">La v3 nace junto a la v2 para resolver el cuello de botella: cola SQLite con lease y heartbeat, un solo gateway de costos, Ollama con preflight de RAM y memoria con consolidaciêÂ³n nocturna. No se borra nada hasta alcanzar la paridad.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h2 class="text-xl font-bold mb-3 text-primary">El resultado</h2>
-<p class="text-neutral-300">Un Jarvis local que responde en Telegram, delega trabajo a agentes, recuerda lo importante, avisa cuando algo falla y muestra cuÃ¡nto costÃ³. Todo en unas 8 mil lÃ­neas de TypeScript con 187 pruebas.</p>
+<p class="text-neutral-300">Un Jarvis local que responde en Telegram, delega trabajo a agentes, recuerda lo importante, avisa cuando algo falla y muestra cuêÂ¡nto costêÂ³. Todo en unas 8 mil lêÂ­neas de TypeScript con 187 pruebas.</p>
 </div>
 </section>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>openpcbot v3: tu Jarvis local Â· ARCKHÉ AI Â· 2026</p>
+<p>openpcbot v3: tu Jarvis local êÂ· ARCKHê AI êÂ· 2026</p>
 </div>
-<!-- ARCKHÉ-backlink:v1 -->
-<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.ARCKHÉ AI/cursos/274-openpcbot-v3-seu-jarvis-local-instalar-usar-e-configurar/" style="color:inherit;text-decoration:underline">Ficha completa de este curso en ARCKHÉ AI</a> Â· <a href="https://www.ARCKHÉ AI/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">GuÃ­a: cÃ³mo aprender inteligencia artificial</a></p>
-<!-- /ARCKHÉ-backlink:v1 -->
+<!-- ARCKHê-backlink:v1 -->
+<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.ARCKHê AI/cursos/274-openpcbot-v3-seu-jarvis-local-instalar-usar-e-configurar/" style="color:inherit;text-decoration:underline">Ficha completa de este curso en ARCKHê AI</a> êÂ· <a href="https://www.ARCKHê AI/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">GuêÂ­a: cêÂ³mo aprender inteligencia artificial</a></p>
+<!-- /ARCKHê-backlink:v1 -->
 </footer>
 <script>
 function toggleTopic(button) {
   var panelId = button.getAttribute('aria-controls');
   var explanation = panelId ? document.getElementById(panelId) : null;
   if (!explanation) return;
-  var moduleCard = button.closest('[data-ARCKHÉ-module]') || button.closest('.module-shell') || document;
+  var moduleCard = button.closest('[data-ARCKHê-module]') || button.closest('.module-shell') || document;
   moduleCard.querySelectorAll('.topic-explanation.active').forEach(function (exp) {
     if (exp !== explanation) {
       exp.classList.remove('active');
@@ -519,24 +519,24 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="../assets/learn.js"></script>
 <script>
-if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-  window.ARCKHÉ.init();
+if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
+  window.ARCKHê.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
   var nav = t.closest('nav');
   if (!nav) return;
-  var journey = t.closest('[data-ARCKHÉ-journey-open]');
-  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
+  var journey = t.closest('[data-ARCKHê-journey-open]');
+  if (journey && window.ARCKHê && ARCKHê.openJourney) {
     e.preventDefault();
-    ARCKHÉ.openJourney();
+    ARCKHê.openJourney();
     return;
   }
-  var toggle = t.closest('[data-ARCKHÉ-appearance-toggle]');
+  var toggle = t.closest('[data-ARCKHê-appearance-toggle]');
   if (toggle) {
-    var targetSel = toggle.getAttribute('data-ARCKHÉ-appearance-toggle');
-    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHÉ-appearance]');
+    var targetSel = toggle.getAttribute('data-ARCKHê-appearance-toggle');
+    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHê-appearance]');
     if (panel) {
       var open = panel.getAttribute('data-open') !== 'true';
       panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -545,29 +545,29 @@ document.addEventListener('click', function (e) {
     return;
   }
   var pairs = [
-    ['data-ARCKHÉ-set-theme', 'theme'],
-    ['data-ARCKHÉ-set-font', 'font'],
-    ['data-ARCKHÉ-set-fontscale', 'fontScale'],
-    ['data-ARCKHÉ-set-linewidth', 'lineWidth'],
-    ['data-ARCKHÉ-set-leading', 'leading'],
-    ['data-ARCKHÉ-set-accent', 'accent']
+    ['data-ARCKHê-set-theme', 'theme'],
+    ['data-ARCKHê-set-font', 'font'],
+    ['data-ARCKHê-set-fontscale', 'fontScale'],
+    ['data-ARCKHê-set-linewidth', 'lineWidth'],
+    ['data-ARCKHê-set-leading', 'leading'],
+    ['data-ARCKHê-set-accent', 'accent']
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
+    if (btn && window.ARCKHê && ARCKHê.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
-      ARCKHÉ.setPref(key, value);
+      ARCKHê.setPref(key, value);
       return;
     }
   }
   var theme = t.closest('#theme-toggle');
   if (theme) {
     var html = document.documentElement;
-    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark';
-    if (window.ARCKHÉ && ARCKHÉ.setPref) {
-      ARCKHÉ.setPref('theme', next);
+    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark';
+    if (window.ARCKHê && ARCKHê.setPref) {
+      ARCKHê.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
