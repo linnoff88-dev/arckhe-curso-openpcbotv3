@@ -40,7 +40,7 @@ abre em `file://`, publica no GitHub Pages da raiz (`linnoff88-dev/curso-openpcb
 
 - Sem travessêÂ£o em nenhum texto (regra da identidade do projeto). Sem clichêÂª.
 - Todo comando, flag, arquivo e nêÂºmero vem da fonte de verdade. Marcar variêÂ¡vel com `<isto-voce-troca>`.
-- Cada mêÂ³dulo: 6 têÂ³picos, 500 a 800 linhas, ê¢â°Â¥2 SVG futuristas inline (cor da trilha + ciano `#38bdf8`, `role="img"` + `aria-label` que ensina), ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ, ê¢â°Â¥1 timeline, ê¢â°Â¥2 tip boxes, ê¢â°Â¥1 code box copy-run com objetivo + bloco + como verificar (mêÂ³dulos prêÂ¡ticos: todos exceto 1.1, que ainda tem ê¢â°Â¥1 code box de `/versao`).
+- Cada mêÂ³dulo: 6 têÂ³picos, 500 a 800 linhas, ê¢â°Â¥2 SVG futuristas inline (cor da trilha + ciano `#697B93`, `role="img"` + `aria-label` que ensina), ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ, ê¢â°Â¥1 timeline, ê¢â°Â¥2 tip boxes, ê¢â°Â¥1 code box copy-run com objetivo + bloco + como verificar (mêÂ³dulos prêÂ¡ticos: todos exceto 1.1, que ainda tem ê¢â°Â¥1 code box de `/versao`).
 - MêÂ³dulos de fundamento (1.1, 1.2) definem cada termo na primeira vez ("Novo aqui?").
 - IDs: `data-ARCKHê-topic="modulo-N-M#topico-K"`, `data-ARCKHê-module="N-M"`, `data-ARCKHê-block="mN-M-tK-pJ"`.
 - Manifesto idêÂªntico em todas as pêÂ¡ginas (o `index.html` da raiz êÂ© a referêÂªncia; um script confere).
