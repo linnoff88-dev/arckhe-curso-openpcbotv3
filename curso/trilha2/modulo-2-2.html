@@ -4,16 +4,16 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="curso-openpcbotv3">
+  <meta name="ARCKHÉ-course" content="curso-openpcbotv3">
   <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHê.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -22,17 +22,17 @@
       } else {
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
     var THEMES = {
-      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -42,7 +42,7 @@
     html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -71,7 +71,7 @@
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
       primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
 {
   "course": "curso-openpcbotv3",
   "tracks": [
@@ -207,10 +207,10 @@ html:not(.dark) .border-red-500\/30 { border-color: rgba(220, 38, 38, 0.24); } h
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
 .module-shell { scroll-margin-top: 5rem; }
-.ARCKHê-prose pre, .ARCKHê-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
-article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
+.ARCKHÉ-prose pre, .ARCKHÉ-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+article[data-ARCKHÉ-module] > .ARCKHÉ-prose { width: 100%; min-width: 0; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .ARCKHê-bar { margin-top: .75rem; }
+.course-meter .ARCKHÉ-bar { margin-top: .75rem; }
 table.tabela-ops { width: 100%; border-collapse: collapse; font-size: .875rem; }
 table.tabela-ops th, table.tabela-ops td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid #374151; vertical-align: top; }
 html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { border-bottom-color: #d1d5db; }
@@ -229,9 +229,9 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
           <span class="font-bold text-lg hidden sm:inline">openpcbot v3</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         <span class="text-neutral-600">-</span>
-        <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
 </div>
       <div class="flex items-center gap-1 sm:gap-2">
         <a href="../trilha1/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -250,62 +250,62 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
         <span class="sm:hidden">T4</span>
         <span class="hidden sm:inline">Configurar e estender</span>
       </a>
-        <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
+        <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
           <span aria-hidden="true">ê¢âÂ·</span>
           <span class="hidden lg:inline">Minha jornada</span>
-          <span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0" aria-hidden="true"></span>
+          <span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0" aria-hidden="true"></span>
 </button>
         <div class="relative">
-          <button type="button" class="ARCKHê-appearance-trigger" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" aria-label="AparêÂªncia">
+          <button type="button" class="ARCKHÉ-appearance-trigger" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" aria-label="AparêÂªncia">
             <span aria-hidden="true">ê¢ââ</span>
             <span class="hidden lg:inline">AparêÂªncia</span>
 </button>
-          <div data-ARCKHê-appearance class="ARCKHê-appearance-pop right-0">
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Tema</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
-      <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
-      <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
-      <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
-      <button type="button" data-ARCKHê-set-theme="contraste">Contraste</button>
+          <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop right-0">
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Tema</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+      <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+      <button type="button" data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
+      <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+      <button type="button" data-ARCKHÉ-set-theme="contraste">Contraste</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Fonte</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-font="inter">Inter</button>
-      <button type="button" data-ARCKHê-set-font="system">Sistema</button>
-      <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Fonte</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+      <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+      <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Texto</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-fontscale="100">A</button>
-      <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
-      <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Texto</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Linha</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-linewidth="60">60</button>
-      <button type="button" data-ARCKHê-set-linewidth="68">68</button>
-      <button type="button" data-ARCKHê-set-linewidth="75">75</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Linha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-linewidth="60">60</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="68">68</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="75">75</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Entrelinha</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-leading="1.45">Compacta</button>
-      <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Entrelinha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+      <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Acento</span>
-    <div class="ARCKHê-accent-grid">
-      <button type="button" data-ARCKHê-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
-<button type="button" data-ARCKHê-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
-<button type="button" data-ARCKHê-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
-<button type="button" data-ARCKHê-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
-<button type="button" data-ARCKHê-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
-<button type="button" data-ARCKHê-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Acento</span>
+    <div class="ARCKHÉ-accent-grid">
+      <button type="button" data-ARCKHÉ-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
+<button type="button" data-ARCKHÉ-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
+<button type="button" data-ARCKHÉ-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
+<button type="button" data-ARCKHÉ-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
+<button type="button" data-ARCKHÉ-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
+<button type="button" data-ARCKHÉ-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
 </div></div></div></div>
         <button id="theme-toggle" type="button" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" aria-label="Alternar tema claro e escuro">
           <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20">
@@ -335,32 +335,32 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">TêÂ©cnico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-    <div class="mt-8 max-w-xl"><div data-ARCKHê-meter="modulo:2-2" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 2.2">
+    <div class="mt-8 max-w-xl"><div data-ARCKHÉ-meter="modulo:2-2" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 2.2">
   <div class="flex items-center justify-between gap-4">
     <span class="text-sm text-neutral-400">Progresso do mêÂ³dulo 2.2</span>
-    <span class="text-sm font-semibold text-primary" data-ARCKHê-meter-pct>0%</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
 </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-ARCKHê-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
 </div>
-  <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
 </div>
 </header>
 <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-  <article id="modulo-2-2" data-ARCKHê-module="2-2" data-ARCKHê-track="2" class="grid grid-cols-1 lg:grid-cols-[1fr_16rem] gap-10">
-    <div class="ARCKHê-prose max-w-none min-w-0">
-      <section id="topico-1" data-ARCKHê-topic="modulo-2-2#topico-1" class="topic-section mb-16">
+  <article id="modulo-2-2" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2" class="grid grid-cols-1 lg:grid-cols-[1fr_16rem] gap-10">
+    <div class="ARCKHÉ-prose max-w-none min-w-0">
+      <section id="topico-1" data-ARCKHÉ-topic="modulo-2-2#topico-1" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
       <h2 class="text-2xl font-bold">ê°Å¸âÅ½ doctor e doctor --deep: config contra realidade</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t1-p1">SêÂ£o dois diagnêÂ³sticos diferentes com o mesmo comando. O <code>npm run doctor</code> lêÂª configuraêÂ§êÂ£o e ambiente: arquivos, variêÂ¡veis, RAM, modelos do Ollama, CLIs, units do systemd, banco, conectores. Ele nêÂ£o muda nada e nêÂ£o chama o LLM. JêÂ¡ o <code>npm run doctor -- --deep</code> acrescenta quatro probes que exercitam o sistema de verdade, cada um marcado como probe para vocêÂª reconhecer que o efeito colateral foi seu.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">SêÂ£o dois diagnêÂ³sticos diferentes com o mesmo comando. O <code>npm run doctor</code> lêÂª configuraêÂ§êÂ£o e ambiente: arquivos, variêÂ¡veis, RAM, modelos do Ollama, CLIs, units do systemd, banco, conectores. Ele nêÂ£o muda nada e nêÂ£o chama o LLM. JêÂ¡ o <code>npm run doctor -- --deep</code> acrescenta quatro probes que exercitam o sistema de verdade, cada um marcado como probe para vocêÂª reconhecer que o efeito colateral foi seu.</p>
   <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
 <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Duas faixas de diagnêÂ³stico. Em cima, doctor lêÂª arquivos, variêÂ¡veis, RAM, modelos do Ollama, CLIs e units sem tocar em nada. Embaixo, doctor --deep dispara quatro probes que atravessam o sistema: GET /health do serviêÂ§o, sendMessage no Telegram, uma chamada ao modelo roteador pelo gateway de custo e um job doctor-probe na lane io que o worker precisa concluir em 30 segundos">
   <defs>
@@ -417,31 +417,31 @@ npm run doctor -- --deep</code></pre>
 </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p data-ARCKHê-block="m2-2-t1-p2" class="text-neutral-300">O <code>--deep</code> precisa do serviêÂ§o no ar: sem ele, a linha da fila sai como "pulado: serviêÂ§o fora do ar" e conta como falha crêÂ­tica. A ordem que economiza tempo êÂ© sempre a mesma: <code>doctor</code> primeiro, resolver o que estiver ê¢ÂÅ, e sêÂ³ entêÂ£o <code>--deep</code>. O probe do Ollama grava em banco de memêÂ³ria e nêÂ£o entra em <code>chamadas_llm</code>, entêÂ£o diagnosticar nêÂ£o suja o seu relatêÂ³rio de custo.</p>
+  <p data-ARCKHÉ-block="m2-2-t1-p2" class="text-neutral-300">O <code>--deep</code> precisa do serviêÂ§o no ar: sem ele, a linha da fila sai como "pulado: serviêÂ§o fora do ar" e conta como falha crêÂ­tica. A ordem que economiza tempo êÂ© sempre a mesma: <code>doctor</code> primeiro, resolver o que estiver ê¢ÂÅ, e sêÂ³ entêÂ£o <code>--deep</code>. O probe do Ollama grava em banco de memêÂ³ria e nêÂ£o entra em <code>chamadas_llm</code>, entêÂ£o diagnosticar nêÂ£o suja o seu relatêÂ³rio de custo.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-2" data-ARCKHê-topic="modulo-2-2#topico-2" class="topic-section mb-16">
+<section id="topico-2" data-ARCKHÉ-topic="modulo-2-2#topico-2" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
       <h2 class="text-2xl font-bold">ê°Å¸âÅ Journal e dashboard: as duas janelas do serviêÂ§o</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t2-p1">O v3 registra em log estruturado (pino, JSON) e tudo vai para o journal do systemd do usuêÂ¡rio. Para leitura humana, o <code>-o cat</code> tira o carimbo do systemd e deixa sêÂ³ a linha do processo. A segunda janela êÂ© o dashboard em <code>http://127.0.0.1:3142/</code>, que mostra health, Ollama e RAM, fila por lane, custo dos êÂºltimos 14 dias com sparkline, custo por tier e por agente, memêÂ³ria e jobs recentes, atualizando a cada 10 s.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">O v3 registra em log estruturado (pino, JSON) e tudo vai para o journal do systemd do usuêÂ¡rio. Para leitura humana, o <code>-o cat</code> tira o carimbo do systemd e deixa sêÂ³ a linha do processo. A segunda janela êÂ© o dashboard em <code>http://127.0.0.1:3142/</code>, que mostra health, Ollama e RAM, fila por lane, custo dos êÂºltimos 14 dias com sparkline, custo por tier e por agente, memêÂ³ria e jobs recentes, atualizando a cada 10 s.</p>
   <div class="space-y-6 mb-6">
   <div class="flex items-start space-x-4">
     <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 grid place-items-center"><span class="text-blue-400 font-bold">1</span></div>
     <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
       <h4 class="font-semibold text-white mb-2">Acompanhe ao vivo</h4>
       <p class="text-sm text-neutral-400 mb-3">Enquanto manda uma mensagem</p>
-      <p data-ARCKHê-block="m2-2-t2-p2" class="text-neutral-300 text-sm"><code>journalctl --user -u openpcbotv3 -f -o cat</code> segue o log. êâ° a forma de ver o caminho da mensagem acontecendo: canal, roteador, fila, resposta.</p>
+      <p data-ARCKHÉ-block="m2-2-t2-p2" class="text-neutral-300 text-sm"><code>journalctl --user -u openpcbotv3 -f -o cat</code> segue o log. êâ° a forma de ver o caminho da mensagem acontecendo: canal, roteador, fila, resposta.</p>
 </div></div>
 <div class="flex items-start space-x-4">
     <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 grid place-items-center"><span class="text-blue-400 font-bold">2</span></div>
@@ -468,24 +468,24 @@ journalctl --user -u openpcbotv3 -n 50 --no-pager -o cat</code></pre>
 </div>
   <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Escutar sêÂ³ em casa êÂ© o padrêÂ£o</h3>
-  <p data-ARCKHê-block="m2-2-t2-p3" class="text-neutral-300">O HTTP escuta em <code>127.0.0.1</code> por padrêÂ£o porque <code>POST /mensagem</code> dispara agente com as permissêÂµes da sua mêÂ¡quina. Expor na rede local sêÂ³ faz sentido com os dois juntos: <code>HTTP_BIND_V3=0.0.0.0</code> e <code>DASHBOARD_TOKEN_V3</code> preenchido. Um sem o outro êÂ© dashboard aberto para quem estiver no mesmo Wi-Fi.</p>
+  <p data-ARCKHÉ-block="m2-2-t2-p3" class="text-neutral-300">O HTTP escuta em <code>127.0.0.1</code> por padrêÂ£o porque <code>POST /mensagem</code> dispara agente com as permissêÂµes da sua mêÂ¡quina. Expor na rede local sêÂ³ faz sentido com os dois juntos: <code>HTTP_BIND_V3=0.0.0.0</code> e <code>DASHBOARD_TOKEN_V3</code> preenchido. Um sem o outro êÂ© dashboard aberto para quem estiver no mesmo Wi-Fi.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-3" data-ARCKHê-topic="modulo-2-2#topico-3" class="topic-section mb-16">
+<section id="topico-3" data-ARCKHÉ-topic="modulo-2-2#topico-3" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
       <h2 class="text-2xl font-bold">ê°Å¸âÅ  /health, /status e /usage: ler fila, Ollama, RAM e custo</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t3-p1">TrêÂªs comandos no chat cobrem a operaêÂ§êÂ£o inteira sem sair do Telegram. O <code>/health</code> responde saêÂºde, o <code>/status</code> responde trabalho e o <code>/usage</code> responde dinheiro. Vale saber o que êÂ© "saudêÂ¡vel" para o v3: o <code>GET /health</code> devolve <code>ok</code> quando o Ollama estêÂ¡ online, a RAM livre estêÂ¡ em 10 GB ou mais e o heartbeat rodou hêÂ¡ menos de 90 minutos.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1">TrêÂªs comandos no chat cobrem a operaêÂ§êÂ£o inteira sem sair do Telegram. O <code>/health</code> responde saêÂºde, o <code>/status</code> responde trabalho e o <code>/usage</code> responde dinheiro. Vale saber o que êÂ© "saudêÂ¡vel" para o v3: o <code>GET /health</code> devolve <code>ok</code> quando o Ollama estêÂ¡ online, a RAM livre estêÂ¡ em 10 GB ou mais e o heartbeat rodou hêÂ¡ menos de 90 minutos.</p>
   <div class="overflow-x-auto mb-6">
   <table class="tabela-ops">
     <thead><tr><th>Comando</th><th>O que devolve</th><th>Quando usar</th></tr></thead>
@@ -511,24 +511,24 @@ npm run cli -- "/usage"</code></pre>
 </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p data-ARCKHê-block="m2-2-t3-p2" class="text-neutral-300">Quando o <code>/status</code> mostrar algo preso, prefira operar a fila a reiniciar o serviêÂ§o: <code>/cancelar &lt;id-do-job&gt;</code> tira o job sem corrida e <code>/prioridade &lt;id-do-job&gt; &lt;nêÂºmero&gt;</code> reordena o que ainda nêÂ£o comeêÂ§ou. Restart êÂ© remêÂ©dio de êÂºltimo caso, porque o drain gracioso espera atêÂ© 110 s antes de abortar o que estêÂ¡ em curso.</p>
+  <p data-ARCKHÉ-block="m2-2-t3-p2" class="text-neutral-300">Quando o <code>/status</code> mostrar algo preso, prefira operar a fila a reiniciar o serviêÂ§o: <code>/cancelar &lt;id-do-job&gt;</code> tira o job sem corrida e <code>/prioridade &lt;id-do-job&gt; &lt;nêÂºmero&gt;</code> reordena o que ainda nêÂ£o comeêÂ§ou. Restart êÂ© remêÂ©dio de êÂºltimo caso, porque o drain gracioso espera atêÂ© 110 s antes de abortar o que estêÂ¡ em curso.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-4" data-ARCKHê-topic="modulo-2-2#topico-4" class="topic-section mb-16">
+<section id="topico-4" data-ARCKHÉ-topic="modulo-2-2#topico-4" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
       <h2 class="text-2xl font-bold">ê°Å¸ââ Alertas no Telegram e o dedupe de 30 minutos</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t4-p1">O v3 avisa sozinho no chat permitido quando algo sai do lugar, e cada alerta tem uma chave prêÂ³pria com dedupe de 30 minutos: a mesma condiêÂ§êÂ£o nêÂ£o vira dez mensagens seguidas. SêÂ£o sete gatilhos, e cada um tem uma resposta esperada de vocêÂª.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">O v3 avisa sozinho no chat permitido quando algo sai do lugar, e cada alerta tem uma chave prêÂ³pria com dedupe de 30 minutos: a mesma condiêÂ§êÂ£o nêÂ£o vira dez mensagens seguidas. SêÂ£o sete gatilhos, e cada um tem uma resposta esperada de vocêÂª.</p>
   <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
 <svg viewBox="0 0 1000 280" class="w-full h-auto" role="img" aria-label="Sete gatilhos de alerta (Ollama fora, RAM baixa, lease morto, job zumbi, trêÂªs falhas da mesma tarefa em uma hora, orêÂ§amento em setenta por cento e orêÂ§amento em cem por cento) passam por um filtro de dedupe com janela de trinta minutos por chave antes de virar uma mensagem no chat permitido do Telegram">
   <defs>
@@ -587,28 +587,28 @@ journalctl --user -u openpcbotv3 --since today -o cat | grep -i "&lt;palavra-do-
   <p class="text-sm text-neutral-300 mt-4"><strong class="text-blue-400">Como verificar:</strong> as linhas do log sêÂ£o JSON do pino, entêÂ£o cada uma traz o contexto completo do evento. Se o <code>grep</code> nêÂ£o achar nada e o alerta chegou, amplie a janela: o dedupe de 30 min pode ter suprimido as repetiêÂ§êÂµes, mas a primeira ocorrêÂªncia estêÂ¡ lêÂ¡.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-5" data-ARCKHê-topic="modulo-2-2#topico-5" class="topic-section mb-16">
+<section id="topico-5" data-ARCKHÉ-topic="modulo-2-2#topico-5" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
       <h2 class="text-2xl font-bold">ê°Å¸âÂ¾ Backup noturno: VACUUM INTO, cifra e retenêÂ§êÂ£o 14</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t5-p1">Todo o estado do v3 mora num arquivo SQLite: fila, memêÂ³rias, custo, preferêÂªncias. O cron <code>backup-noturno</code> roda êÂ s 4h15 e usa <code>VACUUM INTO</code>, que produz uma cêÂ³pia consistente mesmo com o banco em uso (WAL). Depois cifra com <code>age</code> se <code>AGE_RECIPIENT</code> estiver definido, ou comprime com <code>gzip</code> quando nêÂ£o estiver, e mantêÂ©m os 14 arquivos mais recentes em <code>store/backups/</code>.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">Todo o estado do v3 mora num arquivo SQLite: fila, memêÂ³rias, custo, preferêÂªncias. O cron <code>backup-noturno</code> roda êÂ s 4h15 e usa <code>VACUUM INTO</code>, que produz uma cêÂ³pia consistente mesmo com o banco em uso (WAL). Depois cifra com <code>age</code> se <code>AGE_RECIPIENT</code> estiver definido, ou comprime com <code>gzip</code> quando nêÂ£o estiver, e mantêÂ©m os 14 arquivos mais recentes em <code>store/backups/</code>.</p>
   <div class="space-y-6 mb-6">
   <div class="flex items-start space-x-4">
     <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 grid place-items-center"><span class="text-blue-400 font-bold">1</span></div>
     <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
       <h4 class="font-semibold text-white mb-2">CêÂ³pia consistente</h4>
       <p class="text-sm text-neutral-400 mb-3">4h15, lane cron</p>
-      <p data-ARCKHê-block="m2-2-t5-p2" class="text-neutral-300 text-sm">O arquivo sai com carimbo de data e hora no nome, no formato <code>openpcbotv3-&lt;data-e-hora&gt;.db</code>. Nada êÂ© parado para isso: <code>VACUUM INTO</code> escreve um banco novo enquanto o atual segue recebendo escrita.</p>
+      <p data-ARCKHÉ-block="m2-2-t5-p2" class="text-neutral-300 text-sm">O arquivo sai com carimbo de data e hora no nome, no formato <code>openpcbotv3-&lt;data-e-hora&gt;.db</code>. Nada êÂ© parado para isso: <code>VACUUM INTO</code> escreve um banco novo enquanto o atual segue recebendo escrita.</p>
 </div></div>
 <div class="flex items-start space-x-4">
     <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 grid place-items-center"><span class="text-blue-400 font-bold">2</span></div>
@@ -634,24 +634,24 @@ npm run cli -- "/cron lista"</code></pre>
 </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Restaurar êÂ© trocar o arquivo, com o serviêÂ§o parado</h3>
-  <p data-ARCKHê-block="m2-2-t5-p3" class="text-neutral-300">Restaurar quer dizer decifrar ou descomprimir o arquivo escolhido e pêÂ´r o banco de volta no lugar apontado por <code>store/</code>, com o serviêÂ§o parado (<code>systemctl --user stop openpcbotv3</code>) para ninguêÂ©m escrever no meio. O repo documenta a geraêÂ§êÂ£o do backup, nêÂ£o uma receita de restauraêÂ§êÂ£o passo a passo; guarde uma cêÂ³pia do banco atual antes de sobrescrever qualquer coisa.</p>
+  <p data-ARCKHÉ-block="m2-2-t5-p3" class="text-neutral-300">Restaurar quer dizer decifrar ou descomprimir o arquivo escolhido e pêÂ´r o banco de volta no lugar apontado por <code>store/</code>, com o serviêÂ§o parado (<code>systemctl --user stop openpcbotv3</code>) para ninguêÂ©m escrever no meio. O repo documenta a geraêÂ§êÂ£o do backup, nêÂ£o uma receita de restauraêÂ§êÂ£o passo a passo; guarde uma cêÂ³pia do banco atual antes de sobrescrever qualquer coisa.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-6" data-ARCKHê-topic="modulo-2-2#topico-6" class="topic-section mb-16">
+<section id="topico-6" data-ARCKHÉ-topic="modulo-2-2#topico-6" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
       <h2 class="text-2xl font-bold">ê°Å¸Å¡Â¨ Quando quebra: parar, reinstalar, registrar</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t6-p1">A ordem importa. Primeiro conter: <code>/parar tudo &lt;motivo&gt;</code> no chat bloqueia novos trabalhos na hora e <code>/retomar</code> libera; o interruptor fica gravado na tabela <code>prefs</code>, entêÂ£o sobrevive a restart. Depois diagnosticar com <code>doctor</code> e journal. SêÂ³ entêÂ£o reinstalar com <code>bash scripts/instalar-servico.sh</code>, que êÂ© build mais restart. E, antes da prêÂ³xima tarefa, registrar uma linha no <code>FALHAS.md</code>.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">A ordem importa. Primeiro conter: <code>/parar tudo &lt;motivo&gt;</code> no chat bloqueia novos trabalhos na hora e <code>/retomar</code> libera; o interruptor fica gravado na tabela <code>prefs</code>, entêÂ£o sobrevive a restart. Depois diagnosticar com <code>doctor</code> e journal. SêÂ³ entêÂ£o reinstalar com <code>bash scripts/instalar-servico.sh</code>, que êÂ© build mais restart. E, antes da prêÂ³xima tarefa, registrar uma linha no <code>FALHAS.md</code>.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-copy-box>
   <h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ê¢ÅË</span> Copie e rode: o ciclo de recuperaêÂ§êÂ£o</h3>
   <p class="text-sm text-neutral-400 mb-3"><strong class="text-neutral-200">Objetivo:</strong> voltar de um serviêÂ§o quebrado para um serviêÂ§o saudêÂ¡vel, na ordem que nêÂ£o perde informaêÂ§êÂ£o.</p>
@@ -680,25 +680,25 @@ npm run doctor -- --deep</code></pre>
 </ul></div></div>
   <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Uma linha por falha, antes da prêÂ³xima tarefa</h3>
-  <p data-ARCKHê-block="m2-2-t6-p2" class="text-neutral-300">O <code>FALHAS.md</code> na raiz do repo êÂ© uma tabela: data, o que quebrou, a menor correêÂ§êÂ£o possêÂ­vel e se era problema de prompt ou de infraestrutura. Mais recente no topo, uma linha sêÂ³, sem narrativa. A coluna que mais ensina êÂ© a da menor correêÂ§êÂ£o: se a resposta foi reescrever um mêÂ³dulo, provavelmente faltava sêÂ³ uma proteêÂ§êÂ£o, um teto ou uma validaêÂ§êÂ£o.</p>
+  <p data-ARCKHÉ-block="m2-2-t6-p2" class="text-neutral-300">O <code>FALHAS.md</code> na raiz do repo êÂ© uma tabela: data, o que quebrou, a menor correêÂ§êÂ£o possêÂ­vel e se era problema de prompt ou de infraestrutura. Mais recente no topo, uma linha sêÂ³, sem narrativa. A coluna que mais ensina êÂ© a da menor correêÂ§êÂ£o: se a resposta foi reescrever um mêÂ³dulo, provavelmente faltava sêÂ³ uma proteêÂ§êÂ£o, um teto ou uma validaêÂ§êÂ£o.</p>
 </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Duas linhas reais do FALHAS.md</h3>
-  <p data-ARCKHê-block="m2-2-t6-p3" class="text-neutral-300">A primeira conversa do v3 falhou com <code>Ollama error 400</code> porque <code>keep_alive</code> estava como string <code>"-1"</code> no YAML; a correêÂ§êÂ£o foi uma sêÂ³, deixar o nêÂºmero. E o doctor acusava dois <code>ollama serve</code> e porta ocupada com o serviêÂ§o parado, porque <code>pgrep -f</code> contava o prêÂ³prio <code>sh -c</code> e um <code>grep -c</code> sem resultado sai com cêÂ³digo 1; a correêÂ§êÂ£o foi <code>pgrep -c -x</code> e um <code>|| true</code>. Duas linhas, dois consertos pequenos, nenhuma reescrita.</p>
+  <p data-ARCKHÉ-block="m2-2-t6-p3" class="text-neutral-300">A primeira conversa do v3 falhou com <code>Ollama error 400</code> porque <code>keep_alive</code> estava como string <code>"-1"</code> no YAML; a correêÂ§êÂ£o foi uma sêÂ³, deixar o nêÂºmero. E o doctor acusava dois <code>ollama serve</code> e porta ocupada com o serviêÂ§o parado, porque <code>pgrep -f</code> contava o prêÂ³prio <code>sh -c</code> e um <code>grep -c</code> sem resultado sai com cêÂ³digo 1; a correêÂ§êÂ£o foi <code>pgrep -c -x</code> e um <code>|| true</code>. Duas linhas, dois consertos pequenos, nenhuma reescrita.</p>
 </div>
-  <div data-ARCKHê-check="modulo-2-2#q1" class="ARCKHê-check">
-  <p class="ARCKHê-check__q">Chegou o alerta de RAM baixa e o modelo grande residente êÂ© o mesmo que o v2 usa. O que fazer?</p>
-  <div class="ARCKHê-check__options space-y-2">
-    <button type="button" class="ARCKHê-check__option" data-ARCKHê-check-option="0">Descarregar o modelo pelo Ollama na mêÂ£o, para liberar RAM imediatamente.</button>
-    <button type="button" class="ARCKHê-check__option" data-ARCKHê-check-option="1">Olhar o que estêÂ¡ residente com /ollama status e nunca descarregar modelo que o v3 nêÂ£o carregou.</button>
-    <button type="button" class="ARCKHê-check__option" data-ARCKHê-check-option="2">Reiniciar o serviêÂ§o do v3 atêÂ© a RAM baixar.</button>
+  <div data-ARCKHÉ-check="modulo-2-2#q1" class="ARCKHÉ-check">
+  <p class="ARCKHÉ-check__q">Chegou o alerta de RAM baixa e o modelo grande residente êÂ© o mesmo que o v2 usa. O que fazer?</p>
+  <div class="ARCKHÉ-check__options space-y-2">
+    <button type="button" class="ARCKHÉ-check__option" data-ARCKHÉ-check-option="0">Descarregar o modelo pelo Ollama na mêÂ£o, para liberar RAM imediatamente.</button>
+    <button type="button" class="ARCKHÉ-check__option" data-ARCKHÉ-check-option="1">Olhar o que estêÂ¡ residente com /ollama status e nunca descarregar modelo que o v3 nêÂ£o carregou.</button>
+    <button type="button" class="ARCKHÉ-check__option" data-ARCKHÉ-check-option="2">Reiniciar o serviêÂ§o do v3 atêÂ© a RAM baixar.</button>
 </div>
-  <p class="ARCKHê-check-feedback mt-4 text-sm" role="status" aria-live="polite"></p>
+  <p class="ARCKHÉ-check-feedback mt-4 text-sm" role="status" aria-live="polite"></p>
 </div>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  if (window.ARCKHê && typeof window.ARCKHê.check === 'function') {
-    window.ARCKHê.check('modulo-2-2#q1', {
+  if (window.ARCKHÉ && typeof window.ARCKHÉ.check === 'function') {
+    window.ARCKHÉ.check('modulo-2-2#q1', {
       correta: 1,
       feedback: {
         '0': 'Esse êÂ© justamente o movimento que o v3 evita: um modelo residente serve os dois bots, e tirar o do vizinho derruba o vizinho.',
@@ -710,9 +710,9 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 </script>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
       <section class="mb-12">
   <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
@@ -733,8 +733,8 @@ document.addEventListener('DOMContentLoaded', function () {
       <a href="modulo-2-1.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">MêÂ³dulo anterior: Subir o v3</a>
       <a href="index.html" class="flex-1 text-center px-6 py-3 bg-blue-500/20 border border-blue-500/30 text-blue-400 rounded-lg font-semibold hover:bg-blue-500/30 transition-colors">Voltar para a trilha</a>
 </div></div></section></div>
-    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start">
-  <p class="ARCKHê-toc-progress"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
+    <nav data-ARCKHÉ-toc aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start">
+  <p class="ARCKHÉ-toc-progress"><span data-ARCKHÉ-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
   <ul class="space-y-1">
     <li><a href="#topico-1">1. doctor e doctor --deep</a></li>
 <li><a href="#topico-2">2. Journal e dashboard</a></li>
@@ -748,7 +748,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </main>
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>openpcbot v3: seu Jarvis local - ARCKHê AI - 2026</p>
+      <p>openpcbot v3: seu Jarvis local - ARCKHÉ AI - 2026</p>
 </div>
   </footer>
   <script>
@@ -756,7 +756,7 @@ function toggleTopic(button) {
   var panelId = button.getAttribute('aria-controls');
   var explanation = panelId ? document.getElementById(panelId) : null;
   if (!explanation) return;
-  var moduleCard = button.closest('[data-ARCKHê-module]') || button.closest('.module-shell') || document;
+  var moduleCard = button.closest('[data-ARCKHÉ-module]') || button.closest('.module-shell') || document;
   moduleCard.querySelectorAll('.topic-explanation.active').forEach(function (exp) {
     if (exp !== explanation) {
       exp.classList.remove('active');
@@ -801,24 +801,24 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-  window.ARCKHê.init();
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+  window.ARCKHÉ.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
   var nav = t.closest('nav');
   if (!nav) return;
-  var journey = t.closest('[data-ARCKHê-journey-open]');
-  if (journey && window.ARCKHê && ARCKHê.openJourney) {
+  var journey = t.closest('[data-ARCKHÉ-journey-open]');
+  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
     e.preventDefault();
-    ARCKHê.openJourney();
+    ARCKHÉ.openJourney();
     return;
   }
-  var toggle = t.closest('[data-ARCKHê-appearance-toggle]');
+  var toggle = t.closest('[data-ARCKHÉ-appearance-toggle]');
   if (toggle) {
-    var targetSel = toggle.getAttribute('data-ARCKHê-appearance-toggle');
-    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHê-appearance]');
+    var targetSel = toggle.getAttribute('data-ARCKHÉ-appearance-toggle');
+    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHÉ-appearance]');
     if (panel) {
       var open = panel.getAttribute('data-open') !== 'true';
       panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -827,29 +827,29 @@ document.addEventListener('click', function (e) {
     return;
   }
   var pairs = [
-    ['data-ARCKHê-set-theme', 'theme'],
-    ['data-ARCKHê-set-font', 'font'],
-    ['data-ARCKHê-set-fontscale', 'fontScale'],
-    ['data-ARCKHê-set-linewidth', 'lineWidth'],
-    ['data-ARCKHê-set-leading', 'leading'],
-    ['data-ARCKHê-set-accent', 'accent']
+    ['data-ARCKHÉ-set-theme', 'theme'],
+    ['data-ARCKHÉ-set-font', 'font'],
+    ['data-ARCKHÉ-set-fontscale', 'fontScale'],
+    ['data-ARCKHÉ-set-linewidth', 'lineWidth'],
+    ['data-ARCKHÉ-set-leading', 'leading'],
+    ['data-ARCKHÉ-set-accent', 'accent']
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.ARCKHê && ARCKHê.setPref) {
+    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
-      ARCKHê.setPref(key, value);
+      ARCKHÉ.setPref(key, value);
       return;
     }
   }
   var theme = t.closest('#theme-toggle');
   if (theme) {
     var html = document.documentElement;
-    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark';
-    if (window.ARCKHê && ARCKHê.setPref) {
-      ARCKHê.setPref('theme', next);
+    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark';
+    if (window.ARCKHÉ && ARCKHÉ.setPref) {
+      ARCKHÉ.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');

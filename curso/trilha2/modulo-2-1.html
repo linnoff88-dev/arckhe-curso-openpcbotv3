@@ -4,16 +4,16 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="curso-openpcbotv3">
+  <meta name="ARCKHÉ-course" content="curso-openpcbotv3">
   <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHê.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -22,17 +22,17 @@
       } else {
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
     var THEMES = {
-      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -42,7 +42,7 @@
     html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -71,7 +71,7 @@
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
       primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
 {
   "course": "curso-openpcbotv3",
   "tracks": [
@@ -207,10 +207,10 @@ html:not(.dark) .border-red-500\/30 { border-color: rgba(220, 38, 38, 0.24); } h
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
 .module-shell { scroll-margin-top: 5rem; }
-.ARCKHê-prose pre, .ARCKHê-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
-article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
+.ARCKHÉ-prose pre, .ARCKHÉ-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+article[data-ARCKHÉ-module] > .ARCKHÉ-prose { width: 100%; min-width: 0; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .ARCKHê-bar { margin-top: .75rem; }
+.course-meter .ARCKHÉ-bar { margin-top: .75rem; }
 table.tabela-ops { width: 100%; border-collapse: collapse; font-size: .875rem; }
 table.tabela-ops th, table.tabela-ops td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid #374151; vertical-align: top; }
 html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { border-bottom-color: #d1d5db; }
@@ -229,9 +229,9 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
           <span class="font-bold text-lg hidden sm:inline">openpcbot v3</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         <span class="text-neutral-600">-</span>
-        <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
 </div>
       <div class="flex items-center gap-1 sm:gap-2">
         <a href="../trilha1/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -250,62 +250,62 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
         <span class="sm:hidden">T4</span>
         <span class="hidden sm:inline">Configurar e estender</span>
       </a>
-        <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
+        <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
           <span aria-hidden="true">ê¢âÂ·</span>
           <span class="hidden lg:inline">Minha jornada</span>
-          <span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0" aria-hidden="true"></span>
+          <span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0" aria-hidden="true"></span>
 </button>
         <div class="relative">
-          <button type="button" class="ARCKHê-appearance-trigger" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" aria-label="AparêÂªncia">
+          <button type="button" class="ARCKHÉ-appearance-trigger" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" aria-label="AparêÂªncia">
             <span aria-hidden="true">ê¢ââ</span>
             <span class="hidden lg:inline">AparêÂªncia</span>
 </button>
-          <div data-ARCKHê-appearance class="ARCKHê-appearance-pop right-0">
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Tema</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
-      <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
-      <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
-      <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
-      <button type="button" data-ARCKHê-set-theme="contraste">Contraste</button>
+          <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop right-0">
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Tema</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+      <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+      <button type="button" data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
+      <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+      <button type="button" data-ARCKHÉ-set-theme="contraste">Contraste</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Fonte</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-font="inter">Inter</button>
-      <button type="button" data-ARCKHê-set-font="system">Sistema</button>
-      <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Fonte</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+      <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+      <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Texto</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-fontscale="100">A</button>
-      <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
-      <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Texto</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Linha</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-linewidth="60">60</button>
-      <button type="button" data-ARCKHê-set-linewidth="68">68</button>
-      <button type="button" data-ARCKHê-set-linewidth="75">75</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Linha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-linewidth="60">60</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="68">68</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="75">75</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Entrelinha</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-leading="1.45">Compacta</button>
-      <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Entrelinha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+      <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
 </div></div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Acento</span>
-    <div class="ARCKHê-accent-grid">
-      <button type="button" data-ARCKHê-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
-<button type="button" data-ARCKHê-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
-<button type="button" data-ARCKHê-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
-<button type="button" data-ARCKHê-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
-<button type="button" data-ARCKHê-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
-<button type="button" data-ARCKHê-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Acento</span>
+    <div class="ARCKHÉ-accent-grid">
+      <button type="button" data-ARCKHÉ-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
+<button type="button" data-ARCKHÉ-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
+<button type="button" data-ARCKHÉ-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
+<button type="button" data-ARCKHÉ-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
+<button type="button" data-ARCKHÉ-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
+<button type="button" data-ARCKHÉ-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
 </div></div></div></div>
         <button id="theme-toggle" type="button" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" aria-label="Alternar tema claro e escuro">
           <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20">
@@ -335,32 +335,32 @@ html:not(.dark) table.tabela-ops th, html:not(.dark) table.tabela-ops td { borde
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">TêÂ©cnico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-    <div class="mt-8 max-w-xl"><div data-ARCKHê-meter="modulo:2-1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 2.1">
+    <div class="mt-8 max-w-xl"><div data-ARCKHÉ-meter="modulo:2-1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 2.1">
   <div class="flex items-center justify-between gap-4">
     <span class="text-sm text-neutral-400">Progresso do mêÂ³dulo 2.1</span>
-    <span class="text-sm font-semibold text-primary" data-ARCKHê-meter-pct>0%</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
 </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-ARCKHê-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
 </div>
-  <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
 </div>
 </header>
 <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-  <article id="modulo-2-1" data-ARCKHê-module="2-1" data-ARCKHê-track="2" class="grid grid-cols-1 lg:grid-cols-[1fr_16rem] gap-10">
-    <div class="ARCKHê-prose max-w-none min-w-0">
-      <section id="topico-1" data-ARCKHê-topic="modulo-2-1#topico-1" class="topic-section mb-16">
+  <article id="modulo-2-1" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" class="grid grid-cols-1 lg:grid-cols-[1fr_16rem] gap-10">
+    <div class="ARCKHÉ-prose max-w-none min-w-0">
+      <section id="topico-1" data-ARCKHÉ-topic="modulo-2-1#topico-1" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
       <h2 class="text-2xl font-bold">ê°Å¸ââ¹ PrêÂ©-requisitos: o que jêÂ¡ precisa estar na mêÂ¡quina</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t1-p1">O v3 nêÂ£o instala nada alêÂ©m dos pacotes do <code>npm install</code>. Ele assume quatro coisas prontas na mêÂ¡quina: Node, o Ollama rodando como serviêÂ§o do systemd na porta 11434, o CLI <code>claude</code> no PATH e o <code>.env</code> do v2 em <code>~/projetos/openpcbotv2/.env</code>, de onde vêÂªm as API keys compartilhadas (OpenRouter, Anthropic e as demais). Se um desses faltar, o <code>npm run doctor</code> mostra exatamente qual.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p1">O v3 nêÂ£o instala nada alêÂ©m dos pacotes do <code>npm install</code>. Ele assume quatro coisas prontas na mêÂ¡quina: Node, o Ollama rodando como serviêÂ§o do systemd na porta 11434, o CLI <code>claude</code> no PATH e o <code>.env</code> do v2 em <code>~/projetos/openpcbotv2/.env</code>, de onde vêÂªm as API keys compartilhadas (OpenRouter, Anthropic e as demais). Se um desses faltar, o <code>npm run doctor</code> mostra exatamente qual.</p>
   <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
 <svg viewBox="0 0 1000 260" class="w-full h-auto" role="img" aria-label="Quatro prêÂ©-requisitos (Node 20 ou mais, Ollama via systemd na porta 11434, CLI claude, .env do v2 com as keys) convergem para o processo openpcbotv3; o doctor fica entre eles e o serviêÂ§o checando cada um">
   <defs>
@@ -418,31 +418,31 @@ npm run doctor</code></pre>
 </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p data-ARCKHê-block="m2-1-t1-p2" class="text-neutral-300">A versêÂ£o mêÂ­nima de Node vem do <code>package.json</code> (<code>engines: node &gt;=20</code>). O README nêÂ£o repete esse nêÂºmero; se o seu Node for mais antigo, o <code>npm install</code> avisa antes de qualquer outra coisa.</p>
+  <p data-ARCKHÉ-block="m2-1-t1-p2" class="text-neutral-300">A versêÂ£o mêÂ­nima de Node vem do <code>package.json</code> (<code>engines: node &gt;=20</code>). O README nêÂ£o repete esse nêÂºmero; se o seu Node for mais antigo, o <code>npm install</code> avisa antes de qualquer outra coisa.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-2" data-ARCKHê-topic="modulo-2-1#topico-2" class="topic-section mb-16">
+<section id="topico-2" data-ARCKHÉ-topic="modulo-2-1#topico-2" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
       <h2 class="text-2xl font-bold">ê°Å¸Â¤â Bot prêÂ³prio no BotFather e o TELEGRAM_BOT_TOKEN_V3</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t2-p1">O v3 fala no Telegram como <strong>@ARCKHêv3bot</strong>; o v2 continua no @ARCKHêclaudebot. Cada bot tem um token, e o v3 exige o dele em <code>TELEGRAM_BOT_TOKEN_V3</code>. Isso nêÂ£o êÂ© preferêÂªncia: dois processos chamando <code>getUpdates</code> com o mesmo token recebem 409 do Telegram e os dois bots ficam surdos. Por isso o boot do v3 reconhece o prefixo do token do v2 e recusa subir com ele.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p1">O v3 fala no Telegram como <strong>@ARCKHÉv3bot</strong>; o v2 continua no @ARCKHÉclaudebot. Cada bot tem um token, e o v3 exige o dele em <code>TELEGRAM_BOT_TOKEN_V3</code>. Isso nêÂ£o êÂ© preferêÂªncia: dois processos chamando <code>getUpdates</code> com o mesmo token recebem 409 do Telegram e os dois bots ficam surdos. Por isso o boot do v3 reconhece o prefixo do token do v2 e recusa subir com ele.</p>
   <div class="space-y-6 mb-6">
   <div class="flex items-start space-x-4">
     <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 grid place-items-center"><span class="text-blue-400 font-bold">1</span></div>
     <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
       <h4 class="font-semibold text-white mb-2">Crie o bot no BotFather</h4>
       <p class="text-sm text-neutral-400 mb-3">No Telegram</p>
-      <p data-ARCKHê-block="m2-1-t2-p2" class="text-neutral-300 text-sm">Abra o @BotFather, peêÂ§a um bot novo e guarde o token que ele devolve. O formato êÂ© <code>&lt;nêÂºmero&gt;:&lt;letras-e-nêÂºmeros&gt;</code>; o nêÂºmero antes dos dois-pontos êÂ© o id do bot, e êÂ© por ele que o doctor identifica de qual bot êÂ© o token.</p>
+      <p data-ARCKHÉ-block="m2-1-t2-p2" class="text-neutral-300 text-sm">Abra o @BotFather, peêÂ§a um bot novo e guarde o token que ele devolve. O formato êÂ© <code>&lt;nêÂºmero&gt;:&lt;letras-e-nêÂºmeros&gt;</code>; o nêÂºmero antes dos dois-pontos êÂ© o id do bot, e êÂ© por ele que o doctor identifica de qual bot êÂ© o token.</p>
 </div></div>
 <div class="flex items-start space-x-4">
     <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 grid place-items-center"><span class="text-blue-400 font-bold">2</span></div>
@@ -470,24 +470,24 @@ npm run doctor</code></pre>
 </div>
   <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â </span> Sem token o serviêÂ§o sobe mesmo assim</h3>
-  <p data-ARCKHê-block="m2-1-t2-p3" class="text-neutral-300">Sem <code>TELEGRAM_BOT_TOKEN_V3</code> o v3 sobe sêÂ³ com HTTP em <code>127.0.0.1:3142</code> e CLI. Isso êÂ© êÂºtil para testar sem bot, mas alertas e conversa pelo Telegram ficam desligados. Nunca "resolva" pegando o token do v2 emprestado: alêÂ©m de ser recusado no boot, um 409 derruba o bot que jêÂ¡ estêÂ¡ em produêÂ§êÂ£o.</p>
+  <p data-ARCKHÉ-block="m2-1-t2-p3" class="text-neutral-300">Sem <code>TELEGRAM_BOT_TOKEN_V3</code> o v3 sobe sêÂ³ com HTTP em <code>127.0.0.1:3142</code> e CLI. Isso êÂ© êÂºtil para testar sem bot, mas alertas e conversa pelo Telegram ficam desligados. Nunca "resolva" pegando o token do v2 emprestado: alêÂ©m de ser recusado no boot, um 409 derruba o bot que jêÂ¡ estêÂ¡ em produêÂ§êÂ£o.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-3" data-ARCKHê-topic="modulo-2-1#topico-3" class="topic-section mb-16">
+<section id="topico-3" data-ARCKHÉ-topic="modulo-2-1#topico-3" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
       <h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â O .env do v3: sêÂ³ o que êÂ© especêÂ­fico deste bot</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t3-p1">O <code>.env</code> do v3 êÂ© curto de propêÂ³sito. A regra êÂ©: keys compartilhadas vivem no <code>.env</code> do v2 e sêÂ£o carregadas em runtime; o arquivo do v3 vem por cima e sêÂ³ traz o que êÂ© deste bot (token, porta, piso de RAM, orêÂ§amento, token do dashboard). A precedêÂªncia êÂ© fixa: variêÂ¡vel jêÂ¡ presente no processo (systemd ou shell) ganha do <code>.env</code> do v3, que ganha do <code>.env</code> do v2.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t3-p1">O <code>.env</code> do v3 êÂ© curto de propêÂ³sito. A regra êÂ©: keys compartilhadas vivem no <code>.env</code> do v2 e sêÂ£o carregadas em runtime; o arquivo do v3 vem por cima e sêÂ³ traz o que êÂ© deste bot (token, porta, piso de RAM, orêÂ§amento, token do dashboard). A precedêÂªncia êÂ© fixa: variêÂ¡vel jêÂ¡ presente no processo (systemd ou shell) ganha do <code>.env</code> do v3, que ganha do <code>.env</code> do v2.</p>
   <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
 <svg viewBox="0 0 1000 220" class="w-full h-auto" role="img" aria-label="TrêÂªs camadas de configuraêÂ§êÂ£o empilhadas por precedêÂªncia: no topo, variêÂ¡veis jêÂ¡ presentes no processo (systemd EnvironmentFile ou shell); no meio, o .env do openpcbotv3 com o que êÂ© especêÂ­fico; na base, o .env do openpcbotv2 com as keys compartilhadas. A camada de cima sêÂ³ preenche o que ainda nêÂ£o existe embaixo">
   <defs>
@@ -536,24 +536,24 @@ cat .env.exemplo</code></pre>
 </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p data-ARCKHê-block="m2-1-t3-p2" class="text-neutral-300">Mudou o <code>.env</code>? O serviêÂ§o sêÂ³ relêÂª no restart: <code>bash scripts/instalar-servico.sh</code> (têÂ³pico 5). A unit carrega o arquivo com <code>EnvironmentFile=-</code>, entêÂ£o a ausêÂªncia dele nêÂ£o impede o boot; o que impede êÂ© faltar coisa crêÂ­tica dentro dele.</p>
+  <p data-ARCKHÉ-block="m2-1-t3-p2" class="text-neutral-300">Mudou o <code>.env</code>? O serviêÂ§o sêÂ³ relêÂª no restart: <code>bash scripts/instalar-servico.sh</code> (têÂ³pico 5). A unit carrega o arquivo com <code>EnvironmentFile=-</code>, entêÂ£o a ausêÂªncia dele nêÂ£o impede o boot; o que impede êÂ© faltar coisa crêÂ­tica dentro dele.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-4" data-ARCKHê-topic="modulo-2-1#topico-4" class="topic-section mb-16">
+<section id="topico-4" data-ARCKHÉ-topic="modulo-2-1#topico-4" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
       <h2 class="text-2xl font-bold">ê°Å¸Â§Â© config/*.yaml: papêÂ©is do Ollama, preêÂ§os e orêÂ§amento</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t4-p1">TrêÂªs arquivos YAML em <code>config/</code> definem o comportamento que nêÂ£o muda por chat: <code>ollama.yaml</code> (que modelo faz cada papel), <code>precos.yaml</code> (USD por milhêÂ£o de tokens e o modelo de cada tier) e <code>orcamento.yaml</code> (teto mensal, aviso e trava). Os trêÂªs jêÂ¡ vêÂªm prontos; o doctor confere que existem e, se faltarem, o cêÂ³digo usa defaults embutidos.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t4-p1">TrêÂªs arquivos YAML em <code>config/</code> definem o comportamento que nêÂ£o muda por chat: <code>ollama.yaml</code> (que modelo faz cada papel), <code>precos.yaml</code> (USD por milhêÂ£o de tokens e o modelo de cada tier) e <code>orcamento.yaml</code> (teto mensal, aviso e trava). Os trêÂªs jêÂ¡ vêÂªm prontos; o doctor confere que existem e, se faltarem, o cêÂ³digo usa defaults embutidos.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6 overflow-x-auto">
   <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê¢âÂ¦</span> <code>ollama.yaml</code>: os papêÂ©is (README, seêÂ§êÂ£o 7)</h3>
   <table class="tabela-ops text-neutral-300">
@@ -592,31 +592,31 @@ npm run doctor</code></pre>
 </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p data-ARCKHê-block="m2-1-t4-p2" class="text-neutral-300">LiêÂ§êÂ£o registrada no <code>FALHAS.md</code> do repo: <code>keep_alive: -1</code> êÂ© nêÂºmero, nêÂ£o a string <code>"-1"</code>. Com aspas, o Ollama responde 400 ("missing unit in duration") na primeira conversa. DuraêÂ§êÂµes, sim, vêÂ£o entre aspas: <code>"10m"</code>.</p>
+  <p data-ARCKHÉ-block="m2-1-t4-p2" class="text-neutral-300">LiêÂ§êÂ£o registrada no <code>FALHAS.md</code> do repo: <code>keep_alive: -1</code> êÂ© nêÂºmero, nêÂ£o a string <code>"-1"</code>. Com aspas, o Ollama responde 400 ("missing unit in duration") na primeira conversa. DuraêÂ§êÂµes, sim, vêÂ£o entre aspas: <code>"10m"</code>.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-5" data-ARCKHê-topic="modulo-2-1#topico-5" class="topic-section mb-16">
+<section id="topico-5" data-ARCKHÉ-topic="modulo-2-1#topico-5" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
       <h2 class="text-2xl font-bold">ê°Å¸âºÂ  instalar-servico.sh: build, unit de usuêÂ¡rio e teto de memêÂ³ria</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t5-p1">Um êÂºnico script sobe e atualiza o v3: <code>bash scripts/instalar-servico.sh</code>. Ele copia a unit para <code>~/.config/systemd/user/</code>, compila (<code>npm run build</code>), recarrega o systemd do usuêÂ¡rio, habilita e reinicia o serviêÂ§o, mostra o status e o <code>MemoryMax</code>. Tudo com <code>systemctl --user</code>: sem sudo, sem tocar no v2. êâ° o mesmo comando para o primeiro boot e para qualquer restart depois de mudar <code>src/</code> ou <code>.env</code>.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t5-p1">Um êÂºnico script sobe e atualiza o v3: <code>bash scripts/instalar-servico.sh</code>. Ele copia a unit para <code>~/.config/systemd/user/</code>, compila (<code>npm run build</code>), recarrega o systemd do usuêÂ¡rio, habilita e reinicia o serviêÂ§o, mostra o status e o <code>MemoryMax</code>. Tudo com <code>systemctl --user</code>: sem sudo, sem tocar no v2. êâ° o mesmo comando para o primeiro boot e para qualquer restart depois de mudar <code>src/</code> ou <code>.env</code>.</p>
   <div class="space-y-6 mb-6">
   <div class="flex items-start space-x-4">
     <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 grid place-items-center"><span class="text-blue-400 font-bold">1</span></div>
     <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
       <h4 class="font-semibold text-white mb-2">Copia a unit</h4>
       <p class="text-sm text-neutral-400 mb-3"><code>cp systemd/openpcbotv3.service ~/.config/systemd/user/</code></p>
-      <p data-ARCKHê-block="m2-1-t5-p2" class="text-neutral-300 text-sm">A unit êÂ© de usuêÂ¡rio. Antes disso o script garante <code>XDG_RUNTIME_DIR</code>, que o <code>systemctl --user</code> precisa quando roda fora de uma sessêÂ£o grêÂ¡fica.</p>
+      <p data-ARCKHÉ-block="m2-1-t5-p2" class="text-neutral-300 text-sm">A unit êÂ© de usuêÂ¡rio. Antes disso o script garante <code>XDG_RUNTIME_DIR</code>, que o <code>systemctl --user</code> precisa quando roda fora de uma sessêÂ£o grêÂ¡fica.</p>
 </div></div>
 <div class="flex items-start space-x-4">
     <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 grid place-items-center"><span class="text-blue-400 font-bold">2</span></div>
@@ -666,24 +666,24 @@ curl -s localhost:3142/health</code></pre>
 </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p data-ARCKHê-block="m2-1-t5-p3" class="text-neutral-300">A unit pêÂµe <code>~/.local/bin</code> e <code>~/.npm-global/bin</code> no PATH de propêÂ³sito: para o <code>systemd --user</code>, o <code>claude</code> e o <code>yt-dlp</code> instalados pelo usuêÂ¡rio nêÂ£o existem sem isso. Se um agente falhar com "comando nêÂ£o encontrado" sêÂ³ quando roda pelo serviêÂ§o, olhe primeiro essa linha <code>Environment=PATH=</code>.</p>
+  <p data-ARCKHÉ-block="m2-1-t5-p3" class="text-neutral-300">A unit pêÂµe <code>~/.local/bin</code> e <code>~/.npm-global/bin</code> no PATH de propêÂ³sito: para o <code>systemd --user</code>, o <code>claude</code> e o <code>yt-dlp</code> instalados pelo usuêÂ¡rio nêÂ£o existem sem isso. Se um agente falhar com "comando nêÂ£o encontrado" sêÂ³ quando roda pelo serviêÂ§o, olhe primeiro essa linha <code>Environment=PATH=</code>.</p>
 </div>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
-<section id="topico-6" data-ARCKHê-topic="modulo-2-1#topico-6" class="topic-section mb-16">
+<section id="topico-6" data-ARCKHÉ-topic="modulo-2-1#topico-6" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="inline-grid place-items-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
       <h2 class="text-2xl font-bold">ê°Å¸âÂ¬ Primeira conversa: /versao, /health, /chatid e o CLI</h2>
 </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm">
       <span aria-hidden="true">?</span>
       <span>Tenho dêÂºvida</span>
 </button></div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t6-p1">Com o serviêÂ§o <code>active</code>, a primeira conversa serve para provar trêÂªs coisas: que o processo que responde êÂ© o que vocêÂª acabou de compilar (<code>/versao</code>), que ele enxerga Ollama, RAM e fila (<code>/health</code>) e que o seu chat êÂ© o permitido (<code>/chatid</code>). Se o Telegram ainda nêÂ£o estiver configurado, o mesmo teste sai pelo CLI, sem bot.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t6-p1">Com o serviêÂ§o <code>active</code>, a primeira conversa serve para provar trêÂªs coisas: que o processo que responde êÂ© o que vocêÂª acabou de compilar (<code>/versao</code>), que ele enxerga Ollama, RAM e fila (<code>/health</code>) e que o seu chat êÂ© o permitido (<code>/chatid</code>). Se o Telegram ainda nêÂ£o estiver configurado, o mesmo teste sai pelo CLI, sem bot.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6 overflow-x-auto">
   <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê¢âÂ¦</span> Os trêÂªs comandos da primeira conversa</h3>
   <table class="tabela-ops text-neutral-300">
@@ -695,13 +695,13 @@ curl -s localhost:3142/health</code></pre>
 </tbody></table></div>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-copy-box>
   <h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ê¢ÅË</span> Copie e rode: falar com o bot sem Telegram</h3>
-  <p data-ARCKHê-block="m2-1-t6-p2" class="text-sm text-neutral-400 mb-3"><strong class="text-neutral-200">Objetivo:</strong> mandar uma mensagem pelo CLI e pelo HTTP local. Os dois passam pelo mesmo orquestrador que o Telegram; a resposta direta sai do Ollama residente, custo zero.</p>
+  <p data-ARCKHÉ-block="m2-1-t6-p2" class="text-sm text-neutral-400 mb-3"><strong class="text-neutral-200">Objetivo:</strong> mandar uma mensagem pelo CLI e pelo HTTP local. Os dois passam pelo mesmo orquestrador que o Telegram; a resposta direta sai do Ollama residente, custo zero.</p>
   <pre class="bg-dark-700/50 rounded-lg p-4 overflow-x-auto text-sm font-mono text-neutral-300"><code>cd ~/projetos/openpcbotv3
 npm run cli -- "/versao"
 npm run cli -- "&lt;uma-pergunta-curta-sua&gt;"
 curl -s -X POST http://127.0.0.1:3142/mensagem -H 'content-type: application/json' -d '{"texto":"/health"}'</code></pre>
   <div class="flex justify-start mt-3"><button type="button" onclick="copiarBloco(this)" aria-label="Copiar o bloco de comandos" class="px-3 py-1.5 text-sm bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 rounded-lg transition-colors">Copiar</button></div>
-  <p data-ARCKHê-block="m2-1-t6-p3" class="text-sm text-neutral-300 mt-4"><strong class="text-blue-400">Como verificar:</strong> a primeira linha devolve <code>openpcbot v3.2.3</code>. A pergunta curta volta como resposta direta em segundos (se demorar, o <code>qwen3.8:27b</code> estava sendo carregado). O <code>POST /mensagem</code> sêÂ³ êÂ© aceito em <code>127.0.0.1</code>; se vocêÂª definiu <code>DASHBOARD_TOKEN_V3</code>, ele protege <code>/</code> e <code>/api/*</code>, nêÂ£o o <code>/health</code>.</p>
+  <p data-ARCKHÉ-block="m2-1-t6-p3" class="text-sm text-neutral-300 mt-4"><strong class="text-blue-400">Como verificar:</strong> a primeira linha devolve <code>openpcbot v3.2.3</code>. A pergunta curta volta como resposta direta em segundos (se demorar, o <code>qwen3.8:27b</code> estava sendo carregado). O <code>POST /mensagem</code> sêÂ³ êÂ© aceito em <code>127.0.0.1</code>; se vocêÂª definiu <code>DASHBOARD_TOKEN_V3</code>, ele protege <code>/</code> e <code>/api/*</code>, nêÂ£o o <code>/health</code>.</p>
 </div>
   <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
   <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
@@ -709,7 +709,7 @@ curl -s -X POST http://127.0.0.1:3142/mensagem -H 'content-type: application/jso
     <ul class="space-y-3 text-neutral-300">
       <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>/health</code> lista <code>telegram</code> em canais e o heartbeat nêÂ£o diz <code>nunca</code> depois da primeira meia hora.</span></li>
       <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>/status</code> mostra as cinco lanes (<code>chat</code>, <code>agente</code>, <code>ollama</code>, <code>cron</code>, <code>io</code>) com 0 rodando.</span></li>
-      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>O v2 continua respondendo no @ARCKHêclaudebot: nada do que vocêÂª fez o tocou.</span></li>
+      <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>O v2 continua respondendo no @ARCKHÉclaudebot: nada do que vocêÂª fez o tocou.</span></li>
 </ul></div>
   <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
     <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Sinais de problema</h4>
@@ -718,19 +718,19 @@ curl -s -X POST http://127.0.0.1:3142/mensagem -H 'content-type: application/jso
       <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><code>/versao</code> devolve uma versêÂ£o antiga: vocêÂª editou <code>src/</code> mas nêÂ£o rodou o script de instalaêÂ§êÂ£o (sem <code>npm run build</code> o <code>dist/</code> êÂ© o velho).</span></li>
       <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span><code>/health</code> com aviso de Ollama fora: confira o serviêÂ§o do Ollama antes de mexer no bot.</span></li>
 </ul></div></div>
-  <div data-ARCKHê-check="modulo-2-1#q1" class="ARCKHê-check">
-  <p class="ARCKHê-check__q">O v3 recusa subir com o token do v2. Qual êÂ© o motivo têÂ©cnico?</p>
-  <div class="ARCKHê-check__options space-y-2">
-    <button type="button" class="ARCKHê-check__option" data-ARCKHê-check-option="0">O token do v2 tem formato diferente e o grammy nêÂ£o aceita.</button>
-    <button type="button" class="ARCKHê-check__option" data-ARCKHê-check-option="1">Dois processos chamando getUpdates com o mesmo token recebem 409 e os dois bots ficam surdos.</button>
-    <button type="button" class="ARCKHê-check__option" data-ARCKHê-check-option="2">O Telegram limita cada token a uma porta HTTP.</button>
+  <div data-ARCKHÉ-check="modulo-2-1#q1" class="ARCKHÉ-check">
+  <p class="ARCKHÉ-check__q">O v3 recusa subir com o token do v2. Qual êÂ© o motivo têÂ©cnico?</p>
+  <div class="ARCKHÉ-check__options space-y-2">
+    <button type="button" class="ARCKHÉ-check__option" data-ARCKHÉ-check-option="0">O token do v2 tem formato diferente e o grammy nêÂ£o aceita.</button>
+    <button type="button" class="ARCKHÉ-check__option" data-ARCKHÉ-check-option="1">Dois processos chamando getUpdates com o mesmo token recebem 409 e os dois bots ficam surdos.</button>
+    <button type="button" class="ARCKHÉ-check__option" data-ARCKHÉ-check-option="2">O Telegram limita cada token a uma porta HTTP.</button>
 </div>
-  <p class="ARCKHê-check-feedback mt-4 text-sm" role="status" aria-live="polite"></p>
+  <p class="ARCKHÉ-check-feedback mt-4 text-sm" role="status" aria-live="polite"></p>
 </div>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  if (window.ARCKHê && ARCKHê.registerCheck) {
-    ARCKHê.registerCheck('modulo-2-1#q1', {
+  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+    ARCKHÉ.registerCheck('modulo-2-1#q1', {
       q: 'O v3 recusa subir com o token do v2. Qual êÂ© o motivo têÂ©cnico?',
       options: ['Formato diferente.', 'Dois getUpdates no mesmo token = 409 e bot surdo.', 'Limite de porta por token.'],
       answer: '1',
@@ -744,9 +744,9 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 </script>
   <div class="flex justify-start mt-6">
-    <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-      <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span>
-      <span data-ARCKHê-read-label>Marcar como lido</span>
+    <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+      <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span>
+      <span data-ARCKHÉ-read-label>Marcar como lido</span>
 </button></div></section>
       <section class="mb-12">
   <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
@@ -767,8 +767,8 @@ document.addEventListener('DOMContentLoaded', function () {
       <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">Voltar para a trilha</a>
       <a href="modulo-2-2.html" class="flex-1 text-center px-6 py-3 bg-blue-500/20 border border-blue-500/30 text-blue-400 rounded-lg font-semibold hover:bg-blue-500/30 transition-colors">PrêÂ³ximo mêÂ³dulo: Operar no dia a dia</a>
 </div></div></section></div>
-    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start">
-  <p class="ARCKHê-toc-progress"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
+    <nav data-ARCKHÉ-toc aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start">
+  <p class="ARCKHÉ-toc-progress"><span data-ARCKHÉ-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
   <ul class="space-y-1">
     <li><a href="#topico-1">1. PrêÂ©-requisitos</a></li>
 <li><a href="#topico-2">2. Bot prêÂ³prio e o token</a></li>
@@ -782,7 +782,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </main>
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>openpcbot v3: seu Jarvis local - ARCKHê AI - 2026</p>
+      <p>openpcbot v3: seu Jarvis local - ARCKHÉ AI - 2026</p>
 </div>
   </footer>
   <script>
@@ -790,7 +790,7 @@ function toggleTopic(button) {
   var panelId = button.getAttribute('aria-controls');
   var explanation = panelId ? document.getElementById(panelId) : null;
   if (!explanation) return;
-  var moduleCard = button.closest('[data-ARCKHê-module]') || button.closest('.module-shell') || document;
+  var moduleCard = button.closest('[data-ARCKHÉ-module]') || button.closest('.module-shell') || document;
   moduleCard.querySelectorAll('.topic-explanation.active').forEach(function (exp) {
     if (exp !== explanation) {
       exp.classList.remove('active');
@@ -835,24 +835,24 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-  window.ARCKHê.init();
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+  window.ARCKHÉ.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
   var nav = t.closest('nav');
   if (!nav) return;
-  var journey = t.closest('[data-ARCKHê-journey-open]');
-  if (journey && window.ARCKHê && ARCKHê.openJourney) {
+  var journey = t.closest('[data-ARCKHÉ-journey-open]');
+  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
     e.preventDefault();
-    ARCKHê.openJourney();
+    ARCKHÉ.openJourney();
     return;
   }
-  var toggle = t.closest('[data-ARCKHê-appearance-toggle]');
+  var toggle = t.closest('[data-ARCKHÉ-appearance-toggle]');
   if (toggle) {
-    var targetSel = toggle.getAttribute('data-ARCKHê-appearance-toggle');
-    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHê-appearance]');
+    var targetSel = toggle.getAttribute('data-ARCKHÉ-appearance-toggle');
+    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHÉ-appearance]');
     if (panel) {
       var open = panel.getAttribute('data-open') !== 'true';
       panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -861,29 +861,29 @@ document.addEventListener('click', function (e) {
     return;
   }
   var pairs = [
-    ['data-ARCKHê-set-theme', 'theme'],
-    ['data-ARCKHê-set-font', 'font'],
-    ['data-ARCKHê-set-fontscale', 'fontScale'],
-    ['data-ARCKHê-set-linewidth', 'lineWidth'],
-    ['data-ARCKHê-set-leading', 'leading'],
-    ['data-ARCKHê-set-accent', 'accent']
+    ['data-ARCKHÉ-set-theme', 'theme'],
+    ['data-ARCKHÉ-set-font', 'font'],
+    ['data-ARCKHÉ-set-fontscale', 'fontScale'],
+    ['data-ARCKHÉ-set-linewidth', 'lineWidth'],
+    ['data-ARCKHÉ-set-leading', 'leading'],
+    ['data-ARCKHÉ-set-accent', 'accent']
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.ARCKHê && ARCKHê.setPref) {
+    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
-      ARCKHê.setPref(key, value);
+      ARCKHÉ.setPref(key, value);
       return;
     }
   }
   var theme = t.closest('#theme-toggle');
   if (theme) {
     var html = document.documentElement;
-    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark';
-    if (window.ARCKHê && ARCKHê.setPref) {
-      ARCKHê.setPref('theme', next);
+    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark';
+    if (window.ARCKHÉ && ARCKHÉ.setPref) {
+      ARCKHÉ.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');

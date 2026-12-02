@@ -1,20 +1,20 @@
 # Plano do curso ê¢â¬â openpcbot v3: seu Jarvis local
 
-Formato: `formato-curso-v2` (ARCKHê AI, dark êÂ¢mbar + camada de aprendizagem). Self-contained,
+Formato: `formato-curso-v2` (ARCKHÉ AI, dark êÂ¢mbar + camada de aprendizagem). Self-contained,
 abre em `file://`, publica no GitHub Pages da raiz (`linnoff88-dev/curso-openpcbotv3`).
 
-- **courseId** (`<meta name="ARCKHê-course">` e `manifest.course`): `curso-openpcbotv3`
+- **courseId** (`<meta name="ARCKHÉ-course">` e `manifest.course`): `curso-openpcbotv3`
 - **TêÂ­tulo:** openpcbot v3: seu Jarvis local
 - **SubtêÂ­tulo:** assistente pessoal multicanal com fila durêÂ¡vel, cêÂ©rebro com memêÂ³ria e custo por chamada, rodando na sua mêÂ¡quina
 - **PêÂºblico:** quem vai instalar, usar e configurar o v3 (o Nei hoje; qualquer pessoa têÂ©cnica que clone o repo). Define termos na primeira apariêÂ§êÂ£o (erro #31).
 - **Fonte de verdade do conteêÂºdo:** `~/projetos/openpcbotv3/README.md` (seêÂ§êÂµes 1 a 15, incluindo 9b), `CHANGELOG.md` (3.0.0 a 3.2.3), `CLAUDE.md`, `docs/CONECTORES.md`, `docs/INCORPORAR-V3.md`, `PLANO-MIGRACAO-V3.md`. Nada inventado: comando, flag, arquivo e nêÂºmero saem desses arquivos. Se nêÂ£o estiver lêÂ¡, nêÂ£o entra.
-- **Template de estrutura:** os arquivos jêÂ¡ em `curso/trilhaN/index.html` e `modulo-N-1.html` (copiados de `curso-open-source-ai-v2`). Manter nav, CSS, snippets, medidores, `data-ARCKHê-*`, TOC. Trocar TODO o conteêÂºdo.
+- **Template de estrutura:** os arquivos jêÂ¡ em `curso/trilhaN/index.html` e `modulo-N-1.html` (copiados de `curso-open-source-ai-v2`). Manter nav, CSS, snippets, medidores, `data-ARCKHÉ-*`, TOC. Trocar TODO o conteêÂºdo.
 
 ## Trilhas e mêÂ³dulos (4 trilhas êâ 2 mêÂ³dulos, 6 têÂ³picos cada = 48 têÂ³picos)
 
 ### Trilha 1 êÂ· Fundamentos (emerald) ê¢â¬â "Entenda o que roda"
 - **1.1 O que êÂ© o openpcbot v3** êÂ· ê°Å¸Â§Â  êÂ· "Um Jarvis que cabe na sua mêÂ¡quina"
-  TêÂ³picos: (1) assistente pessoal multicanal: Telegram, CLI, HTTP; (2) as seis camadas: canais, bus, fila, orquestrador, cêÂ©rebro, gestor do Ollama, custo; (3) de onde veio: v1 ê¢â â v2 (`openpcbot`, `@ARCKHêclaudebot`) ê¢â â v3 ao lado (`@ARCKHêv3bot`, porta 3142), estrangulamento, nêÂ£o corte; (4) o que roda local e o que vai pra nuvem: Ollama (custo zero) vs OpenRouter/Claude por tier; (5) regras de ouro (mêÂ³dulo ê¢â°Â¤500 linhas, toda chamada de LLM pelo gateway, Ollama sêÂ³ via systemd, sem mêÂ­dia paga sem confirmaêÂ§êÂ£o); (6) o que ele jêÂ¡ faz hoje (3.2.3) e o que ainda nêÂ£o (fase 8, fase 10).
+  TêÂ³picos: (1) assistente pessoal multicanal: Telegram, CLI, HTTP; (2) as seis camadas: canais, bus, fila, orquestrador, cêÂ©rebro, gestor do Ollama, custo; (3) de onde veio: v1 ê¢â â v2 (`openpcbot`, `@ARCKHÉclaudebot`) ê¢â â v3 ao lado (`@ARCKHÉv3bot`, porta 3142), estrangulamento, nêÂ£o corte; (4) o que roda local e o que vai pra nuvem: Ollama (custo zero) vs OpenRouter/Claude por tier; (5) regras de ouro (mêÂ³dulo ê¢â°Â¤500 linhas, toda chamada de LLM pelo gateway, Ollama sêÂ³ via systemd, sem mêÂ­dia paga sem confirmaêÂ§êÂ£o); (6) o que ele jêÂ¡ faz hoje (3.2.3) e o que ainda nêÂ£o (fase 8, fase 10).
 - **1.2 O caminho de uma mensagem** êÂ· ê°Å¸ââ¬ êÂ· "Do Telegram ao resultado, passo a passo"
   TêÂ³picos: (1) adaptador de canal publica no bus; chats que respondem vs chats observados; (2) janela `collect` de 2 s e os outros modos; (3) roteador em Ollama pequeno decide direto vs agente e o tier; (4) resposta direta: identidade + persona + USER.md + memêÂ³ria em 3 camadas + histêÂ³rico; (5) agente: job na lane `agente`, `claude -p`, especialistas read-only em paralelo + lead, sessêÂ£o retomada; (6) depois da resposta: turno logado, memêÂ³ria com regex PT-BR, proposta pro vault, custo em `chamadas_llm`.
 
@@ -34,7 +34,7 @@ abre em `file://`, publica no GitHub Pages da raiz (`linnoff88-dev/curso-openpcb
 - **4.1 Controle da conversa** êÂ· ê°Å¸Å½âºê¯Â¸Â êÂ· "Parar, priorizar, dar voz"
   TêÂ³picos: (1) interruptores `/parar tudo|agentes|<agente> [motivo]` e `/retomar`: o que bloqueia, o que continua, persistêÂªncia em `prefs`, o limite de 30 s; (2) modos de fila `/fila collect|followup|steer|interrupt` com a diferenêÂ§a honesta pro OpenClaw (steer nêÂ£o injeta no agente; interrupt descarta resposta em voo por geraêÂ§êÂ£o); (3) persona em 3 camadas: `IDENTIDADE.md`, `agents/<id>/SOUL.md`, `personalidades/<nome>.md` + `/personality`; (4) `/context [detail]`: ler o custo fixo do prompt e cortar overhead; (5) `mcp_config` por agente com `--strict-mcp-config`; (6) `/ajuda <comando>` e o CHANGELOG 3.2.x como fonte.
 - **4.2 Agentes, skills, custo e o que vem** êÂ· ê°Å¸Â§Â© êÂ· "Estenda sem quebrar"
-  TêÂ³picos: (1) `agents/<id>/agent.yaml` + `CLAUDE.md`: modelo (alias opus/sonnet/haiku/fable), effort, `read_only`, `cwd`; especialistas vs lead; (2) `skills/<id>/SKILL.md`: sêÂ³ metadata entra no prompt, rascunhos em `skills/_rascunhos/`, as 15 skills herdadas do v2; (3) custo: tiers localê¢â âbaratoê¢â âpremium, `precos.yaml`, orêÂ§amento com aviso 70 % e trava 100 %, `/usage` por tier e agente; (4) gestor do Ollama: papêÂ©is, 1 modelo grande residente, preflight de RAM, `descarregar_alheios: false`, `/ollama preflight <m>`; (5) canais extras: Slack (probe OAuth, desligado atêÂ© o corte), WhatsApp (recusa enquanto o v2 êÂ© dono), HTTP `POST /mensagem`; (6) roadmap: fase 8 (corte, sêÂ³ com ordem), fase 10 (cliente MCP no caminho Ollama, servidor MCP do ARCKHêvox, voz no Telegram), `docs/INCORPORAR-V3.md` e o que Hermes/OpenClaw ensinaram.
+  TêÂ³picos: (1) `agents/<id>/agent.yaml` + `CLAUDE.md`: modelo (alias opus/sonnet/haiku/fable), effort, `read_only`, `cwd`; especialistas vs lead; (2) `skills/<id>/SKILL.md`: sêÂ³ metadata entra no prompt, rascunhos em `skills/_rascunhos/`, as 15 skills herdadas do v2; (3) custo: tiers localê¢â âbaratoê¢â âpremium, `precos.yaml`, orêÂ§amento com aviso 70 % e trava 100 %, `/usage` por tier e agente; (4) gestor do Ollama: papêÂ©is, 1 modelo grande residente, preflight de RAM, `descarregar_alheios: false`, `/ollama preflight <m>`; (5) canais extras: Slack (probe OAuth, desligado atêÂ© o corte), WhatsApp (recusa enquanto o v2 êÂ© dono), HTTP `POST /mensagem`; (6) roadmap: fase 8 (corte, sêÂ³ com ordem), fase 10 (cliente MCP no caminho Ollama, servidor MCP do ARCKHÉvox, voz no Telegram), `docs/INCORPORAR-V3.md` e o que Hermes/OpenClaw ensinaram.
 
 ## Regras de conteêÂºdo (alêÂ©m dos erros crêÂ­ticos da skill)
 
@@ -42,5 +42,5 @@ abre em `file://`, publica no GitHub Pages da raiz (`linnoff88-dev/curso-openpcb
 - Todo comando, flag, arquivo e nêÂºmero vem da fonte de verdade. Marcar variêÂ¡vel com `<isto-voce-troca>`.
 - Cada mêÂ³dulo: 6 têÂ³picos, 500 a 800 linhas, ê¢â°Â¥2 SVG futuristas inline (cor da trilha + ciano `#697B93`, `role="img"` + `aria-label` que ensina), ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ, ê¢â°Â¥1 timeline, ê¢â°Â¥2 tip boxes, ê¢â°Â¥1 code box copy-run com objetivo + bloco + como verificar (mêÂ³dulos prêÂ¡ticos: todos exceto 1.1, que ainda tem ê¢â°Â¥1 code box de `/versao`).
 - MêÂ³dulos de fundamento (1.1, 1.2) definem cada termo na primeira vez ("Novo aqui?").
-- IDs: `data-ARCKHê-topic="modulo-N-M#topico-K"`, `data-ARCKHê-module="N-M"`, `data-ARCKHê-block="mN-M-tK-pJ"`.
+- IDs: `data-ARCKHÉ-topic="modulo-N-M#topico-K"`, `data-ARCKHÉ-module="N-M"`, `data-ARCKHÉ-block="mN-M-tK-pJ"`.
 - Manifesto idêÂªntico em todas as pêÂ¡ginas (o `index.html` da raiz êÂ© a referêÂªncia; um script confere).

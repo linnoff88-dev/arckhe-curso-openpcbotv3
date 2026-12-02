@@ -4,16 +4,16 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="curso-openpcbotv3">
+  <meta name="ARCKHÉ-course" content="curso-openpcbotv3">
   <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHê.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -22,17 +22,17 @@
       } else {
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
     var THEMES = {
-      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -42,7 +42,7 @@
     html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -80,7 +80,7 @@
       }
     }
   </script>
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
 {
   "course": "curso-openpcbotv3",
   "tracks": [
@@ -263,10 +263,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
 .module-shell { scroll-margin-top: 5rem; }
-.ARCKHê-prose pre, .ARCKHê-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
-article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
+.ARCKHÉ-prose pre, .ARCKHÉ-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+article[data-ARCKHÉ-module] > .ARCKHÉ-prose { width: 100%; min-width: 0; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .ARCKHê-bar { margin-top: .75rem; }
+.course-meter .ARCKHÉ-bar { margin-top: .75rem; }
   </style>
   <link rel="stylesheet" href="../../assets/learn.css">
   
@@ -282,9 +282,9 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
           <span class="font-bold text-lg hidden sm:inline">openpcbot v3</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         <span class="text-neutral-600">-</span>
-        <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium">PRO</a>
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium">PRO</a>
       </div>
       <div class="flex items-center gap-1 sm:gap-2">
         <a href="index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10">
@@ -303,67 +303,67 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
         <span class="sm:hidden">T4</span>
         <span class="hidden sm:inline">Configurar e estender</span>
       </a>
-        <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
+        <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
           <span aria-hidden="true">ê¢âÂ·</span>
           <span class="hidden lg:inline">Minha jornada</span>
-          <span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0" aria-hidden="true"></span>
+          <span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0" aria-hidden="true"></span>
         </button>
         <div class="relative">
-          <button type="button" class="ARCKHê-appearance-trigger" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" aria-label="AparêÂªncia">
+          <button type="button" class="ARCKHÉ-appearance-trigger" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" aria-label="AparêÂªncia">
             <span aria-hidden="true">ê¢ââ</span>
             <span class="hidden lg:inline">AparêÂªncia</span>
           </button>
-          <div data-ARCKHê-appearance class="ARCKHê-appearance-pop right-0">
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Tema</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
-      <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
-      <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
-      <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
-      <button type="button" data-ARCKHê-set-theme="contraste">Contraste</button>
+          <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop right-0">
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Tema</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+      <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+      <button type="button" data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
+      <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+      <button type="button" data-ARCKHÉ-set-theme="contraste">Contraste</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Fonte</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-font="inter">Inter</button>
-      <button type="button" data-ARCKHê-set-font="system">Sistema</button>
-      <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Fonte</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+      <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+      <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Texto</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-fontscale="100">A</button>
-      <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
-      <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Texto</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Linha</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-linewidth="60">60</button>
-      <button type="button" data-ARCKHê-set-linewidth="68">68</button>
-      <button type="button" data-ARCKHê-set-linewidth="75">75</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Linha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-linewidth="60">60</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="68">68</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="75">75</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Entrelinha</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-leading="1.45">Compacta</button>
-      <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Entrelinha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+      <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Acento</span>
-    <div class="ARCKHê-accent-grid">
-      <button type="button" data-ARCKHê-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
-<button type="button" data-ARCKHê-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
-<button type="button" data-ARCKHê-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
-<button type="button" data-ARCKHê-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
-<button type="button" data-ARCKHê-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
-<button type="button" data-ARCKHê-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Acento</span>
+    <div class="ARCKHÉ-accent-grid">
+      <button type="button" data-ARCKHÉ-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
+<button type="button" data-ARCKHÉ-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
+<button type="button" data-ARCKHÉ-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
+<button type="button" data-ARCKHÉ-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
+<button type="button" data-ARCKHÉ-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
+<button type="button" data-ARCKHÉ-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
     </div>
   </div>
 </div>
@@ -380,7 +380,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </nav>
-  <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="1">
+  <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="1">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">TRILHA 1</span>
     <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â­ Fundamentos</h1>
@@ -391,15 +391,15 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">105 min</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div></div>
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Essencial</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
     </div>
-    <div class="mt-8 max-w-xl"><div data-ARCKHê-meter="trilha:1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso da trilha 1">
+    <div class="mt-8 max-w-xl"><div data-ARCKHÉ-meter="trilha:1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso da trilha 1">
   <div class="flex items-center justify-between gap-4">
     <span class="text-sm text-neutral-400">Progresso da trilha 1</span>
-    <span class="text-sm font-semibold text-primary" data-ARCKHê-meter-pct>0%</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
   </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-ARCKHê-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
   </div>
-  <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
   </div>
 </header>
@@ -456,7 +456,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
   </div>
 </section>
   <h2 class="text-2xl font-bold mb-6">ConteêÂºdo detalhado</h2>
-  <article id="modulo-1-1" data-ARCKHê-module="1-1" data-ARCKHê-track="1" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
+  <article id="modulo-1-1" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
   <div class="p-6 border-b border-dark-600">
     <div class="flex items-center justify-between mb-2">
       <span class="text-emerald-400 font-bold">1.1</span>
@@ -464,19 +464,19 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
     <h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Â  O que êÂ© o openpcbot v3</h3>
     <p class="text-neutral-400 text-sm">Um Jarvis que cabe na sua mêÂ¡quina: as peêÂ§as do assistente, de onde ele veio e o que ele jêÂ¡ faz na versêÂ£o 3.2.3.</p>
-    <div class="mt-5 max-w-md"><div data-ARCKHê-meter="modulo:1-1" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 1.1">
+    <div class="mt-5 max-w-md"><div data-ARCKHÉ-meter="modulo:1-1" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 1.1">
   <div class="flex items-center justify-between gap-4">
     <span class="text-sm text-neutral-400">Progresso do mêÂ³dulo 1.1</span>
-    <span class="text-sm font-semibold text-primary" data-ARCKHê-meter-pct>0%</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
   </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-ARCKHê-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
   </div>
-  <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
   </div>
   <div class="divide-y divide-dark-600">
-    <div class="topic-item" data-ARCKHê-topic="modulo-1-1#topico-1">
+    <div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-1">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">1</span>
     <span class="text-lg">ê°Å¸âÂ¡</span>
@@ -484,13 +484,13 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
   </button>
   <div id="painel-1-1-1" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A mesma cabeêÂ§a atende por trêÂªs canais: o bot @ARCKHêv3bot no Telegram, o terminal com <code>npm run cli</code> e a porta HTTP local em 127.0.0.1:3142.</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A mesma cabeêÂ§a atende por trêÂªs canais: o bot @ARCKHÉv3bot no Telegram, o terminal com <code>npm run cli</code> e a porta HTTP local em 127.0.0.1:3142.</p></div>
       <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Saber que os canais sêÂ£o sêÂ³ adaptadores explica por que o assistente continua êÂºtil mesmo sem token do Telegram configurado.</p></div>
       <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Canal êÂ· Adaptador êÂ· ALLOWED_CHAT_ID êÂ· HTTP_BIND_V3</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-1#topico-2">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-2">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">2</span>
     <span class="text-lg">ê°Å¸Â§Â±</span>
@@ -504,7 +504,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-1#topico-3">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-3">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">3</span>
     <span class="text-lg">ê°Å¸â¢Â°ê¯Â¸Â</span>
@@ -512,13 +512,13 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
   </button>
   <div id="painel-1-1-3" class="topic-explanation px-6 pb-4">
     <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-      <div><span class="text-emerald-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O v2 segue em produêÂ§êÂ£o no @ARCKHêclaudebot. O v3 tem bot, porta 3142 e banco prêÂ³prios, e sêÂ³ lêÂª o banco do v2 por snapshot.</p></div>
+      <div><span class="text-emerald-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O v2 segue em produêÂ§êÂ£o no @ARCKHÉclaudebot. O v3 tem bot, porta 3142 e banco prêÂ³prios, e sêÂ³ lêÂª o banco do v2 por snapshot.</p></div>
       <div><span class="text-emerald-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">As regras de coexistêÂªncia explicam decisêÂµes que de fora parecem arbitrêÂ¡rias, como recusar o token do v2 no boot.</p></div>
       <div><span class="text-emerald-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Estrangulamento êÂ· Erro 409 êÂ· Banco prêÂ³prio êÂ· Fases 0 a 9</p></div>
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-1#topico-4">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-4">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">4</span>
     <span class="text-lg">ê°Å¸ÂÂ </span>
@@ -532,7 +532,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-1#topico-5">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-5">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">5</span>
     <span class="text-lg">ê°Å¸âÂ</span>
@@ -546,7 +546,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-1#topico-6">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-1#topico-6">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-1-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">6</span>
     <span class="text-lg">ê¢Åâ¦</span>
@@ -566,7 +566,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     <a href="modulo-1-1.html" class="px-4 py-2 text-sm bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 rounded-lg transition-colors">Ver Completo</a>
   </div>
 </article>
-  <article id="modulo-1-2" data-ARCKHê-module="1-2" data-ARCKHê-track="1" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
+  <article id="modulo-1-2" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1" class="module-shell bg-dark-800 rounded-xl border border-dark-600 mb-6">
   <div class="p-6 border-b border-dark-600">
     <div class="flex items-center justify-between mb-2">
       <span class="text-emerald-400 font-bold">1.2</span>
@@ -574,19 +574,19 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
     <h3 class="text-2xl font-bold mb-2">ê°Å¸ââ¬ O caminho de uma mensagem</h3>
     <p class="text-neutral-400 text-sm">Do Telegram ao resultado, passo a passo: quem recebe, quem decide, quem responde e o que fica gravado no fim.</p>
-    <div class="mt-5 max-w-md"><div data-ARCKHê-meter="modulo:1-2" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 1.2">
+    <div class="mt-5 max-w-md"><div data-ARCKHÉ-meter="modulo:1-2" class="course-meter p-4 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 1.2">
   <div class="flex items-center justify-between gap-4">
     <span class="text-sm text-neutral-400">Progresso do mêÂ³dulo 1.2</span>
-    <span class="text-sm font-semibold text-primary" data-ARCKHê-meter-pct>0%</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
   </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-ARCKHê-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
   </div>
-  <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
   </div>
   <div class="divide-y divide-dark-600">
-    <div class="topic-item" data-ARCKHê-topic="modulo-1-2#topico-1">
+    <div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-1">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">1</span>
     <span class="text-lg">ê°Å¸âÂ¥</span>
@@ -600,7 +600,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-2#topico-2">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-2">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">2</span>
     <span class="text-lg">ê¢ÂÂ±ê¯Â¸Â</span>
@@ -614,7 +614,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-2#topico-3">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-3">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">3</span>
     <span class="text-lg">ê°Å¸Â§Â­</span>
@@ -628,7 +628,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-2#topico-4">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-4">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">4</span>
     <span class="text-lg">ê°Å¸âÂ¬</span>
@@ -642,7 +642,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-2#topico-5">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-5">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">5</span>
     <span class="text-lg">ê°Å¸Â¤â</span>
@@ -656,7 +656,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
     </div>
   </div>
 </div>
-<div class="topic-item" data-ARCKHê-topic="modulo-1-2#topico-6">
+<div class="topic-item" data-ARCKHÉ-topic="modulo-1-2#topico-6">
   <button type="button" onclick="toggleTopic(this)" aria-expanded="false" aria-controls="painel-1-2-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
     <span class="inline-block w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold text-center leading-6 flex-shrink-0">6</span>
     <span class="text-lg">ê°Å¸Â§Â¾</span>
@@ -707,7 +707,7 @@ article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
 </div>
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>openpcbot v3: seu Jarvis local êÂ· ARCKHê AI êÂ· 2026</p>
+      <p>openpcbot v3: seu Jarvis local êÂ· ARCKHÉ AI êÂ· 2026</p>
     </div>
   </footer>
   <script>
@@ -715,7 +715,7 @@ function toggleTopic(button) {
   var panelId = button.getAttribute('aria-controls');
   var explanation = panelId ? document.getElementById(panelId) : null;
   if (!explanation) return;
-  var moduleCard = button.closest('[data-ARCKHê-module]') || button.closest('.module-shell') || document;
+  var moduleCard = button.closest('[data-ARCKHÉ-module]') || button.closest('.module-shell') || document;
   moduleCard.querySelectorAll('.topic-explanation.active').forEach(function (exp) {
     if (exp !== explanation) {
       exp.classList.remove('active');
@@ -748,24 +748,24 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-  window.ARCKHê.init();
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+  window.ARCKHÉ.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
   var nav = t.closest('nav');
   if (!nav) return;
-  var journey = t.closest('[data-ARCKHê-journey-open]');
-  if (journey && window.ARCKHê && ARCKHê.openJourney) {
+  var journey = t.closest('[data-ARCKHÉ-journey-open]');
+  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
     e.preventDefault();
-    ARCKHê.openJourney();
+    ARCKHÉ.openJourney();
     return;
   }
-  var toggle = t.closest('[data-ARCKHê-appearance-toggle]');
+  var toggle = t.closest('[data-ARCKHÉ-appearance-toggle]');
   if (toggle) {
-    var targetSel = toggle.getAttribute('data-ARCKHê-appearance-toggle');
-    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHê-appearance]');
+    var targetSel = toggle.getAttribute('data-ARCKHÉ-appearance-toggle');
+    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHÉ-appearance]');
     if (panel) {
       var open = panel.getAttribute('data-open') !== 'true';
       panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -774,29 +774,29 @@ document.addEventListener('click', function (e) {
     return;
   }
   var pairs = [
-    ['data-ARCKHê-set-theme', 'theme'],
-    ['data-ARCKHê-set-font', 'font'],
-    ['data-ARCKHê-set-fontscale', 'fontScale'],
-    ['data-ARCKHê-set-linewidth', 'lineWidth'],
-    ['data-ARCKHê-set-leading', 'leading'],
-    ['data-ARCKHê-set-accent', 'accent']
+    ['data-ARCKHÉ-set-theme', 'theme'],
+    ['data-ARCKHÉ-set-font', 'font'],
+    ['data-ARCKHÉ-set-fontscale', 'fontScale'],
+    ['data-ARCKHÉ-set-linewidth', 'lineWidth'],
+    ['data-ARCKHÉ-set-leading', 'leading'],
+    ['data-ARCKHÉ-set-accent', 'accent']
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.ARCKHê && ARCKHê.setPref) {
+    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
-      ARCKHê.setPref(key, value);
+      ARCKHÉ.setPref(key, value);
       return;
     }
   }
   var theme = t.closest('#theme-toggle');
   if (theme) {
     var html = document.documentElement;
-    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark';
-    if (window.ARCKHê && ARCKHê.setPref) {
-      ARCKHê.setPref('theme', next);
+    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark';
+    if (window.ARCKHÉ && ARCKHÉ.setPref) {
+      ARCKHÉ.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');

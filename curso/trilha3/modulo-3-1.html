@@ -4,16 +4,16 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="curso-openpcbotv3">
+  <meta name="ARCKHÉ-course" content="curso-openpcbotv3">
   <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHê.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -22,17 +22,17 @@
       } else {
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
     var THEMES = {
-      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -42,7 +42,7 @@
     html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -80,7 +80,7 @@
       }
     }
   </script>
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
 {
   "course": "curso-openpcbotv3",
   "tracks": [
@@ -263,10 +263,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
 .module-shell { scroll-margin-top: 5rem; }
-.ARCKHê-prose pre, .ARCKHê-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
-article[data-ARCKHê-module] > .ARCKHê-prose { width: 100%; min-width: 0; }
+.ARCKHÉ-prose pre, .ARCKHÉ-prose .mock { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+article[data-ARCKHÉ-module] > .ARCKHÉ-prose { width: 100%; min-width: 0; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .ARCKHê-bar { margin-top: .75rem; }
+.course-meter .ARCKHÉ-bar { margin-top: .75rem; }
 .tbl { width: 100%; border-collapse: collapse; font-size: .875rem; }
 .tbl th, .tbl td { text-align: left; vertical-align: top; padding: .5rem .75rem; border-bottom: 1px solid #374151; }
 html:not(.dark) .tbl th, html:not(.dark) .tbl td { border-bottom-color: #e5e7eb; }
@@ -288,9 +288,9 @@ html:not(.dark) .tbl th { color: #7c3aed; }
           <span class="font-bold text-lg hidden sm:inline">openpcbot v3</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         <span class="text-neutral-600">-</span>
-        <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium">PRO</a>
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium">PRO</a>
       </div>
       <div class="flex items-center gap-1 sm:gap-2">
         <a href="../trilha1/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -309,67 +309,67 @@ html:not(.dark) .tbl th { color: #7c3aed; }
         <span class="sm:hidden">T4</span>
         <span class="hidden sm:inline">Configurar e estender</span>
       </a>
-        <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
+        <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
           <span aria-hidden="true">ê¢âÂ·</span>
           <span class="hidden lg:inline">Minha jornada</span>
-          <span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0" aria-hidden="true"></span>
+          <span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0" aria-hidden="true"></span>
         </button>
         <div class="relative">
-          <button type="button" class="ARCKHê-appearance-trigger" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" aria-label="AparêÂªncia">
+          <button type="button" class="ARCKHÉ-appearance-trigger" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" aria-label="AparêÂªncia">
             <span aria-hidden="true">ê¢ââ</span>
             <span class="hidden lg:inline">AparêÂªncia</span>
           </button>
-          <div data-ARCKHê-appearance class="ARCKHê-appearance-pop right-0">
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Tema</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
-      <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
-      <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
-      <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
-      <button type="button" data-ARCKHê-set-theme="contraste">Contraste</button>
+          <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop right-0">
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Tema</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+      <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+      <button type="button" data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
+      <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+      <button type="button" data-ARCKHÉ-set-theme="contraste">Contraste</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Fonte</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-font="inter">Inter</button>
-      <button type="button" data-ARCKHê-set-font="system">Sistema</button>
-      <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Fonte</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+      <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+      <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Texto</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-fontscale="100">A</button>
-      <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
-      <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Texto</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+      <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Linha</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-linewidth="60">60</button>
-      <button type="button" data-ARCKHê-set-linewidth="68">68</button>
-      <button type="button" data-ARCKHê-set-linewidth="75">75</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Linha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-linewidth="60">60</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="68">68</button>
+      <button type="button" data-ARCKHÉ-set-linewidth="75">75</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Entrelinha</span>
-    <div class="ARCKHê-segment">
-      <button type="button" data-ARCKHê-set-leading="1.45">Compacta</button>
-      <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Entrelinha</span>
+    <div class="ARCKHÉ-segment">
+      <button type="button" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+      <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
     </div>
   </div>
-  <div class="ARCKHê-pref-group">
-    <span class="ARCKHê-pref-group__label">Acento</span>
-    <div class="ARCKHê-accent-grid">
-      <button type="button" data-ARCKHê-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
-<button type="button" data-ARCKHê-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
-<button type="button" data-ARCKHê-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
-<button type="button" data-ARCKHê-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
-<button type="button" data-ARCKHê-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
-<button type="button" data-ARCKHê-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
+  <div class="ARCKHÉ-pref-group">
+    <span class="ARCKHÉ-pref-group__label">Acento</span>
+    <div class="ARCKHÉ-accent-grid">
+      <button type="button" data-ARCKHÉ-set-accent="emerald" data-accent="emerald" aria-label="Acento emerald"></button>
+<button type="button" data-ARCKHÉ-set-accent="blue" data-accent="blue" aria-label="Acento blue"></button>
+<button type="button" data-ARCKHÉ-set-accent="purple" data-accent="purple" aria-label="Acento purple"></button>
+<button type="button" data-ARCKHÉ-set-accent="amber" data-accent="amber" aria-label="Acento amber"></button>
+<button type="button" data-ARCKHÉ-set-accent="teal" data-accent="teal" aria-label="Acento teal"></button>
+<button type="button" data-ARCKHÉ-set-accent="rose" data-accent="rose" aria-label="Acento rose"></button>
     </div>
   </div>
 </div>
@@ -406,30 +406,30 @@ html:not(.dark) .tbl th { color: #7c3aed; }
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">MêÂ£o na massa</div><div class="text-xs text-neutral-400">Tipo</div></div>
     </div>
-    <div class="mt-8 max-w-xl"><div data-ARCKHê-meter="modulo:3-1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 3.1">
+    <div class="mt-8 max-w-xl"><div data-ARCKHÉ-meter="modulo:3-1" class="course-meter p-5 rounded-xl bg-dark-800/70 border border-dark-600" aria-label="Progresso do mêÂ³dulo 3.1">
   <div class="flex items-center justify-between gap-4">
     <span class="text-sm text-neutral-400">Progresso do mêÂ³dulo 3.1</span>
-    <span class="text-sm font-semibold text-primary" data-ARCKHê-meter-pct>0%</span>
+    <span class="text-sm font-semibold text-primary" data-ARCKHÉ-meter-pct>0%</span>
   </div>
   <div class="flex items-center justify-between gap-4 mt-1">
-    <span class="text-xs text-neutral-500" data-ARCKHê-meter-frac>0 de 0</span>
+    <span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac>0 de 0</span>
   </div>
-  <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+  <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
 </div></div>
   </div>
 </header>
 <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-  <article id="modulo-3-1" data-ARCKHê-module="3-1" data-ARCKHê-track="3" class="grid grid-cols-1 lg:grid-cols-[1fr_16rem] gap-10">
-    <div class="ARCKHê-prose max-w-none min-w-0">
-      <section id="topico-1" data-ARCKHê-topic="modulo-3-1#topico-1" class="topic-section mb-16">
+  <article id="modulo-3-1" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" class="grid grid-cols-1 lg:grid-cols-[1fr_16rem] gap-10">
+    <div class="ARCKHÉ-prose max-w-none min-w-0">
+      <section id="topico-1" data-ARCKHÉ-topic="modulo-3-1#topico-1" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
       <h2 class="text-2xl font-bold">ê°Å¸âÂºê¯Â¸Â Mapa dos comandos por grupo</h2>
     </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t1-p1">Toda mensagem que comeêÂ§a com <code>/</code> êÂ© comando. O orquestrador responde na hora, sem roteador, sem modelo, sem custo, e o texto nunca vira memêÂ³ria. O que nêÂ£o comeêÂ§a com <code>/</code> êÂ© conversa: passa pelo roteador em <code>llama3.2</code> e vira resposta direta no Ollama ou job de agente. Os comandos se organizam em <strong class="text-purple-400">sete grupos</strong>, e êÂ© assim que o <code>/ajuda</code> os mostra.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p1">Toda mensagem que comeêÂ§a com <code>/</code> êÂ© comando. O orquestrador responde na hora, sem roteador, sem modelo, sem custo, e o texto nunca vira memêÂ³ria. O que nêÂ£o comeêÂ§a com <code>/</code> êÂ© conversa: passa pelo roteador em <code>llama3.2</code> e vira resposta direta no Ollama ou job de agente. Os comandos se organizam em <strong class="text-purple-400">sete grupos</strong>, e êÂ© assim que o <code>/ajuda</code> os mostra.</p>
   <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
 <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="A barra inicial de um comando leva a um de sete grupos: fila, custo, saêÂºde, memêÂ³ria, tarefas, cron e controle da conversa. Todos respondem na hora, sem passar por modelo de linguagem.">
   <defs>
@@ -456,7 +456,7 @@ html:not(.dark) .tbl th { color: #7c3aed; }
   </g>
 </svg>
 </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t1-p3">Legenda: o caminho da esquerda para a direita êÂ© sempre o mesmo. O grupo sêÂ³ diz o que vocêÂª estêÂ¡ operando. Controle da conversa êÂ© a Trilha 4; os outros seis sêÂ£o deste mêÂ³dulo e do prêÂ³ximo.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t1-p3">Legenda: o caminho da esquerda para a direita êÂ© sempre o mesmo. O grupo sêÂ³ diz o que vocêÂª estêÂ¡ operando. Controle da conversa êÂ© a Trilha 4; os outros seis sêÂ£o deste mêÂ³dulo e do prêÂ³ximo.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-6 overflow-x-auto">
   <table class="tbl"><thead><tr><th>Grupo</th><th>Comandos (sintaxe exata)</th><th>O que devolve</th></tr></thead><tbody>
     <tr><td>Fila</td><td><code>/status [id]</code> êÂ· <code>/cancelar &lt;id&gt;</code> êÂ· <code>/prioridade &lt;id&gt; &lt;n&gt;</code></td><td>rodando/pendente por lane; detalhe de um job com resultado ou erro</td></tr>
@@ -471,19 +471,19 @@ html:not(.dark) .tbl th { color: #7c3aed; }
   </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t1-p2">Na dêÂºvida de sintaxe, nêÂ£o pergunte em prosa (isso vira rota de conversa e gasta o roteador). Mande <code>/ajuda</code>. Para os comandos de controle (<code>/parar</code>, <code>/retomar</code>, <code>/fila</code>, <code>/personality</code>, <code>/context</code>) existe detalhe: <code>/ajuda parar</code>, <code>/ajuda fila</code>. Para os demais, <code>/ajuda &lt;x&gt;</code> responde que nêÂ£o hêÂ¡ detalhe e lista os que têÂªm.</p>
+  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t1-p2">Na dêÂºvida de sintaxe, nêÂ£o pergunte em prosa (isso vira rota de conversa e gasta o roteador). Mande <code>/ajuda</code>. Para os comandos de controle (<code>/parar</code>, <code>/retomar</code>, <code>/fila</code>, <code>/personality</code>, <code>/context</code>) existe detalhe: <code>/ajuda parar</code>, <code>/ajuda fila</code>. Para os demais, <code>/ajuda &lt;x&gt;</code> responde que nêÂ£o hêÂ¡ detalhe e lista os que têÂªm.</p>
 </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-2" data-ARCKHê-topic="modulo-3-1#topico-2" class="topic-section mb-16">
+<section id="topico-2" data-ARCKHÉ-topic="modulo-3-1#topico-2" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
       <h2 class="text-2xl font-bold">ê°Å¸ââ¹ Fila na prêÂ¡tica</h2>
     </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t2-p1">Tudo que demora vira <strong class="text-purple-400">job</strong> numa fila em SQLite, separada em cinco <strong class="text-purple-400">lanes</strong> com concorrêÂªncia prêÂ³pria. Jobs nunca sêÂ£o apagados: sêÂ£o o histêÂ³rico. Quando um pedido "nêÂ£o responde", quase sempre ele estêÂ¡ enfileirado atrêÂ¡s de outro na lane <code>agente</code>, que roda um por vez porque cada <code>claude -p</code> consome cerca de 500 MB de RAM.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t2-p1">Tudo que demora vira <strong class="text-purple-400">job</strong> numa fila em SQLite, separada em cinco <strong class="text-purple-400">lanes</strong> com concorrêÂªncia prêÂ³pria. Jobs nunca sêÂ£o apagados: sêÂ£o o histêÂ³rico. Quando um pedido "nêÂ£o responde", quase sempre ele estêÂ¡ enfileirado atrêÂ¡s de outro na lane <code>agente</code>, que roda um por vez porque cada <code>claude -p</code> consome cerca de 500 MB de RAM.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-3 overflow-x-auto">
   <table class="tbl"><thead><tr><th>Lane</th><th>ConcorrêÂªncia</th><th>O que roda nela</th></tr></thead><tbody>
     <tr><td><code>chat</code></td><td>2</td><td>resposta direta que chegou durante outra em curso</td></tr>
@@ -493,7 +493,7 @@ html:not(.dark) .tbl th { color: #7c3aed; }
     <tr><td><code>io</code></td><td>4</td><td>rede/arquivo, junêÂ§êÂ£o de especialistas, probe do doctor</td></tr>
   </tbody></table>
   </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t2-p2">Legenda: a coluna do meio êÂ© o que explica a espera. Duas respostas diretas em paralelo cabem; dois agentes, nêÂ£o.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t2-p2">Legenda: a coluna do meio êÂ© o que explica a espera. Duas respostas diretas em paralelo cabem; dois agentes, nêÂ£o.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-3">
     <div class="flex items-center gap-2 mb-3"><span class="w-3 h-3 rounded-full bg-red-400/70"></span><span class="w-3 h-3 rounded-full bg-amber-400/70"></span><span class="w-3 h-3 rounded-full bg-emerald-400/70"></span><span class="text-xs text-neutral-500 ml-2">/status (recriaêÂ§êÂ£o ilustrativa, nêÂ£o êÂ© captura real)</span></div>
     <div class="mock text-neutral-300">Fila
@@ -532,17 +532,17 @@ Recentes
 /cancelar &lt;id-do-job&gt;</code></pre>
     <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a resposta do primeiro comando lista as cinco lanes e os recentes; o segundo devolve <code>status</code>, <code>tentativas x/y</code>, duraêÂ§êÂ£o e o resultado se estiver <code>done</code>. Se o id nêÂ£o existir, o bot responde "Job #N nêÂ£o existe.". Troque <code>&lt;id-do-job&gt;</code> por um nêÂºmero da lista de recentes.</p>
   </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-3" data-ARCKHê-topic="modulo-3-1#topico-3" class="topic-section mb-16">
+<section id="topico-3" data-ARCKHÉ-topic="modulo-3-1#topico-3" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
       <h2 class="text-2xl font-bold">ê¢ÂÂ° Tarefas, lembretes e /daily</h2>
     </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t3-p1">Tarefas aqui sêÂ£o <strong class="text-purple-400">suas</strong>, nêÂ£o do bot: ficam na tabela <code>tarefas_usuario</code>, por chat. <code>/tarefa add [quando] &lt;texto&gt;</code> cria; se o comeêÂ§o do texto for uma data que o bot reconhece, ela vira lembrete e o resto vira o texto da tarefa. Sem data reconhecida, a frase inteira êÂ© a tarefa e nêÂ£o hêÂ¡ lembrete.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p1">Tarefas aqui sêÂ£o <strong class="text-purple-400">suas</strong>, nêÂ£o do bot: ficam na tabela <code>tarefas_usuario</code>, por chat. <code>/tarefa add [quando] &lt;texto&gt;</code> cria; se o comeêÂ§o do texto for uma data que o bot reconhece, ela vira lembrete e o resto vira o texto da tarefa. Sem data reconhecida, a frase inteira êÂ© a tarefa e nêÂ£o hêÂ¡ lembrete.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-3 overflow-x-auto">
   <table class="tbl"><thead><tr><th>Formato de <code>quando</code></th><th>Exemplos aceitos</th><th>Como o bot interpreta</th></tr></thead><tbody>
     <tr><td>Relativo</td><td><code>em 30 min</code> êÂ· <code>em 2h</code> êÂ· <code>em 3 dias</code></td><td>agora + intervalo (min, m, h, hora(s), d, dia(s))</td></tr>
@@ -551,7 +551,7 @@ Recentes
     <tr><td>Nenhum</td><td><code>/tarefa add pagar o domêÂ­nio</code></td><td>tarefa sem lembrete; aparece sêÂ³ em <code>/tarefa lista</code> e no <code>/daily</code></td></tr>
   </tbody></table>
   </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t3-p3">Legenda: a data precisa vir no inêÂ­cio, logo depois de <code>add</code>. "pagar o domêÂ­nio amanhêÂ£ 9h" nêÂ£o vira lembrete; "amanhêÂ£ 9h pagar o domêÂ­nio" vira. O fuso êÂ© o do processo (a mêÂ¡quina).</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t3-p3">Legenda: a data precisa vir no inêÂ­cio, logo depois de <code>add</code>. "pagar o domêÂ­nio amanhêÂ£ 9h" nêÂ£o vira lembrete; "amanhêÂ£ 9h pagar o domêÂ­nio" vira. O fuso êÂ© o do processo (a mêÂ¡quina).</p>
   <div class="space-y-6 mb-6">
     <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">VocêÂª anota</h4><p class="text-neutral-300 text-sm"><code>/tarefa add amanhêÂ£ 9h ligar pro contador</code>. O bot confirma com o id da tarefa e a data do lembrete em pt-BR.</p></div></div>
     <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 grid place-items-center"><span class="text-purple-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold text-white mb-2">O cron <code>lembretes</code> cobra</h4><p class="text-neutral-300 text-sm">Roda a cada minuto (<code>* * * * *</code>) na lane <code>cron</code>, em sessêÂ£o isolada. Quando a hora chega, a mensagem vem no Telegram. Se vocêÂª mandar <code>/cron off lembretes</code>, nenhum lembrete dispara.</p></div></div>
@@ -569,19 +569,19 @@ Recentes
   </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t3-p2">Tarefa e memêÂ³ria sêÂ£o coisas diferentes. "Lembra que eu prefiro reuniêÂ£o de manhêÂ£" êÂ© memêÂ³ria (cêÂ©rebro, mêÂ³dulo 3.2). "Me lembra amanhêÂ£ 9h de ligar" êÂ© tarefa. Uma frase enviada como conversa pode virar memêÂ³ria semêÂ¢ntica por causa do "lembra", mas nêÂ£o cria lembrete: lembrete sêÂ³ com <code>/tarefa add</code>.</p>
+  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t3-p2">Tarefa e memêÂ³ria sêÂ£o coisas diferentes. "Lembra que eu prefiro reuniêÂ£o de manhêÂ£" êÂ© memêÂ³ria (cêÂ©rebro, mêÂ³dulo 3.2). "Me lembra amanhêÂ£ 9h de ligar" êÂ© tarefa. Uma frase enviada como conversa pode virar memêÂ³ria semêÂ¢ntica por causa do "lembra", mas nêÂ£o cria lembrete: lembrete sêÂ³ com <code>/tarefa add</code>.</p>
 </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-4" data-ARCKHê-topic="modulo-3-1#topico-4" class="topic-section mb-16">
+<section id="topico-4" data-ARCKHÉ-topic="modulo-3-1#topico-4" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
       <h2 class="text-2xl font-bold">ê°Å¸âÂ Cron: o que roda sozinho</h2>
     </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t4-p1">Cron no v3 nêÂ£o êÂ© um processo êÂ  parte: cada ocorrêÂªncia vira um <strong class="text-purple-400">job na fila</strong> com <code>idem_key = nome@ocorrêÂªncia</code>. Se o serviêÂ§o reiniciar no meio, a mesma ocorrêÂªncia nêÂ£o dispara duas vezes. Cada cron declara a sessêÂ£o: <code>isolada</code> (contexto limpo) ou <code>principal</code> (continua a conversa do chat, como o <code>daily-8h</code>). Os padrêÂ£o sêÂ£o criados no boot, uma vez por nome; o que vocêÂª desligar fica desligado.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t4-p1">Cron no v3 nêÂ£o êÂ© um processo êÂ  parte: cada ocorrêÂªncia vira um <strong class="text-purple-400">job na fila</strong> com <code>idem_key = nome@ocorrêÂªncia</code>. Se o serviêÂ§o reiniciar no meio, a mesma ocorrêÂªncia nêÂ£o dispara duas vezes. Cada cron declara a sessêÂ£o: <code>isolada</code> (contexto limpo) ou <code>principal</code> (continua a conversa do chat, como o <code>daily-8h</code>). Os padrêÂ£o sêÂ£o criados no boot, uma vez por nome; o que vocêÂª desligar fica desligado.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-3 overflow-x-auto">
   <table class="tbl"><thead><tr><th>Nome</th><th>Quando</th><th>Faz</th><th>Estado inicial</th></tr></thead><tbody>
     <tr><td><code>lembretes</code></td><td>a cada minuto</td><td>dispara os lembretes vencidos de <code>/tarefa</code></td><td>ligado</td></tr>
@@ -595,7 +595,7 @@ Recentes
     <tr><td><code>daily-8h</code></td><td>8h</td><td>manda o <code>/daily</code> no chat permitido (sessêÂ£o principal)</td><td>ligado se hêÂ¡ <code>ALLOWED_CHAT_ID</code></td></tr>
   </tbody></table>
   </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t4-p3">Legenda: a ordem da madrugada importa: 3h30 decai, 4h consolida, 4h15 copia. O backup êÂ© sempre do estado jêÂ¡ consolidado.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t4-p3">Legenda: a ordem da madrugada importa: 3h30 decai, 4h consolida, 4h15 copia. O backup êÂ© sempre do estado jêÂ¡ consolidado.</p>
   <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
     <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ O que FAZER</h4><ul class="space-y-3 text-neutral-300">
       <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>/cron lista</code> de vez em quando: cada linha traz ativo (ê°Å¸Å¸Â¢/ê¢Å¡Âª), nome, expressêÂ£o, tarefa e a prêÂ³xima execuêÂ§êÂ£o.</span></li>
@@ -610,19 +610,19 @@ Recentes
   </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t4-p2">O <strong>heartbeat</strong> (a cada 30 min) êÂ© o vigia do cron e da fila: recupera lease vencido, cancela zumbi (job rodando hêÂ¡ mais de 2êâ o timeout de 20 min) e alerta 3 falhas da mesma tarefa em 1 h. Se <code>/health</code> mostrar heartbeat "nunca" ou com mais de 90 min, o <code>GET /health</code> deixa de responder <code>ok</code> e êÂ© hora de olhar o <code>journalctl</code> (Trilha 2).</p>
+  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t4-p2">O <strong>heartbeat</strong> (a cada 30 min) êÂ© o vigia do cron e da fila: recupera lease vencido, cancela zumbi (job rodando hêÂ¡ mais de 2êâ o timeout de 20 min) e alerta 3 falhas da mesma tarefa em 1 h. Se <code>/health</code> mostrar heartbeat "nunca" ou com mais de 90 min, o <code>GET /health</code> deixa de responder <code>ok</code> e êÂ© hora de olhar o <code>journalctl</code> (Trilha 2).</p>
 </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-5" data-ARCKHê-topic="modulo-3-1#topico-5" class="topic-section mb-16">
+<section id="topico-5" data-ARCKHÉ-topic="modulo-3-1#topico-5" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
       <h2 class="text-2xl font-bold">ê°Å¸Â§Â© Agentes, skills e sessêÂ£o</h2>
     </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t5-p1">Dois comandos mostram o que estêÂ¡ instalado e dois controlam o quanto o bot "carrega" da conversa anterior. <code>/agentes</code> lista cada agente de <code>agents/&lt;id&gt;/</code> com o modelo e a marca "sêÂ³ leitura" quando for especialista; <code>/skills</code> lista as skills de <code>skills/</code>, e as de <code>skills/_rascunhos/</code> aparecem com ê°Å¸âÂ na frente. Skills entram no prompt sêÂ³ pela metadata (nome e descriêÂ§êÂ£o), nêÂ£o pelo corpo: êÂ© assim que o prompt nêÂ£o incha.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p1">Dois comandos mostram o que estêÂ¡ instalado e dois controlam o quanto o bot "carrega" da conversa anterior. <code>/agentes</code> lista cada agente de <code>agents/&lt;id&gt;/</code> com o modelo e a marca "sêÂ³ leitura" quando for especialista; <code>/skills</code> lista as skills de <code>skills/</code>, e as de <code>skills/_rascunhos/</code> aparecem com ê°Å¸âÂ na frente. Skills entram no prompt sêÂ³ pela metadata (nome e descriêÂ§êÂ£o), nêÂ£o pelo corpo: êÂ© assim que o prompt nêÂ£o incha.</p>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-4 mb-3 overflow-x-auto">
   <table class="tbl"><thead><tr><th></th><th><code>/novo</code></th><th><code>/compress</code></th></tr></thead><tbody>
     <tr><td>SessêÂ£o <code>--resume</code> do CLI (agente)</td><td>apaga</td><td>apaga</td></tr>
@@ -632,10 +632,10 @@ Recentes
     <tr><td>Quando usar</td><td>mudar totalmente de assunto; sessêÂ£o contaminada</td><td>o agente ficou lento ou "preso" no contexto antigo; quer poupar tokens</td></tr>
   </tbody></table>
   </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t5-p3">Legenda: nenhum dos dois toca a memêÂ³ria de longo prazo. O que se perde êÂ© conversa, nêÂ£o fato.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t5-p3">Legenda: nenhum dos dois toca a memêÂ³ria de longo prazo. O que se perde êÂ© conversa, nêÂ£o fato.</p>
   <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê¢âÂ¦</span> Novo aqui? SessêÂ£o retomada</h3>
-  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t5-p2">Quando um agente roda, o <code>claude -p</code> abre uma sessêÂ£o e o v3 guarda o id dela por chat. No pedido seguinte, o agente êÂ© retomado com <code>--resume</code> e "lembra" do que fez. SessêÂ£o com mais de 6 h nêÂ£o êÂ© retomada: o cache do provedor jêÂ¡ expirou e nêÂ£o compensa. Trocar de personalidade (<code>/personality</code>) tambêÂ©m apaga as sessêÂµes, senêÂ£o o agente voltaria com a voz antiga.</p>
+  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t5-p2">Quando um agente roda, o <code>claude -p</code> abre uma sessêÂ£o e o v3 guarda o id dela por chat. No pedido seguinte, o agente êÂ© retomado com <code>--resume</code> e "lembra" do que fez. SessêÂ£o com mais de 6 h nêÂ£o êÂ© retomada: o cache do provedor jêÂ¡ expirou e nêÂ£o compensa. Trocar de personalidade (<code>/personality</code>) tambêÂ©m apaga as sessêÂµes, senêÂ£o o agente voltaria com a voz antiga.</p>
 </div>
   <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
     <h3 class="text-lg font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê¢ÅË</span> Copiar e rodar: inventêÂ¡rio e reset</h3>
@@ -645,17 +645,17 @@ Recentes
 /compress</code></pre>
     <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> <code>/agentes</code> devolve uma linha por agente no formato <code>id (modelo, sêÂ³ leitura)</code> seguido da descriêÂ§êÂ£o; no repo de hoje sêÂ£o <code>comms</code>, <code>content</code>, <code>ops</code> e <code>research</code>. <code>/skills</code> lista uma por linha, com ê°Å¸âÂ nos rascunhos. <code>/compress</code> responde "SessêÂµes limpas: N (histêÂ³rico mantido; prêÂ³ximo turno comeêÂ§a sessêÂ£o nova)".</p>
   </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
 </section>
-<section id="topico-6" data-ARCKHê-topic="modulo-3-1#topico-6" class="topic-section mb-16">
+<section id="topico-6" data-ARCKHÉ-topic="modulo-3-1#topico-6" class="topic-section mb-16">
   <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div class="flex items-center space-x-4">
       <span class="grid place-items-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
       <h2 class="text-2xl font-bold">ê°Å¸Å¡â¬ Pedir trabalho a um agente</h2>
     </div>
-    <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+    <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" title="Marcar dêÂºvida neste têÂ³pico" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
   </div>
-  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t6-p1">VocêÂª nêÂ£o escolhe a rota: o roteador escolhe. Pedido que precisa de ferramenta (arquivo, shell, repo, web, skill, calendêÂ¡rio) vai para a rota <strong class="text-purple-400">agente</strong>. O bot responde na hora com um briefing curto: o nome do agente, o nêÂºmero do job, quantos estêÂ£o na frente e o lembrete de que <code>/status N</code> acompanha. Depois o worker roda <code>claude -p --output-format json</code> com o prompt em camadas (identidade, agente, memêÂ³ria, skills, mensagem), e a resposta volta pelo bus ao mesmo chat, com o custo real registrado.</p>
+  <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t6-p1">VocêÂª nêÂ£o escolhe a rota: o roteador escolhe. Pedido que precisa de ferramenta (arquivo, shell, repo, web, skill, calendêÂ¡rio) vai para a rota <strong class="text-purple-400">agente</strong>. O bot responde na hora com um briefing curto: o nome do agente, o nêÂºmero do job, quantos estêÂ£o na frente e o lembrete de que <code>/status N</code> acompanha. Depois o worker roda <code>claude -p --output-format json</code> com o prompt em camadas (identidade, agente, memêÂ³ria, skills, mensagem), e a resposta volta pelo bus ao mesmo chat, com o custo real registrado.</p>
   <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
 <svg viewBox="0 0 1000 200" class="w-full h-auto" role="img" aria-label="Linha do tempo de um pedido de agente: sua mensagem, o roteador decide agente, o job entra na fila com um nêÂºmero, o worker roda claude -p, e a resposta volta ao chat. Quando hêÂ¡ especialistas, eles rodam antes em paralelo e sêÂ³ o lead escreve.">
   <defs>
@@ -680,7 +680,7 @@ Recentes
   </g>
 </svg>
 </div>
-  <p class="text-xs text-neutral-500 mb-6" data-ARCKHê-block="m3-1-t6-p3">Legenda: o caminho de cima êÂ© o comum. O ramo ciano acontece quando o roteador marca <code>consultar</code>: atêÂ© 2 especialistas sêÂ³ leitura (ex.: <code>research</code>) rodam antes e o <code>lead</code> escreve a resposta final. SêÂ³ o lead escreve.</p>
+  <p class="text-xs text-neutral-500 mb-6" data-ARCKHÉ-block="m3-1-t6-p3">Legenda: o caminho de cima êÂ© o comum. O ramo ciano acontece quando o roteador marca <code>consultar</code>: atêÂ© 2 especialistas sêÂ³ leitura (ex.: <code>research</code>) rodam antes e o <code>lead</code> escreve a resposta final. SêÂ³ o lead escreve.</p>
   <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
     <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Pedido que sai certo</h4><ul class="space-y-3 text-neutral-300">
       <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Diz <strong>o que</strong> quer, <strong>onde</strong> (pasta, repo, arquivo) e <strong>como saber que estêÂ¡ pronto</strong>.</span></li>
@@ -705,9 +705,9 @@ Recentes
   </div>
   <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
   <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÅÂ¦</span> Dica prêÂ¡tica</h3>
-  <p class="text-neutral-300" data-ARCKHê-block="m3-1-t6-p2">Toda resposta que sai passa pela <strong>guarda de exfiltraêÂ§êÂ£o</strong>: token, chave de API, JWT e os valores das variêÂ¡veis sensêÂ­veis do <code>.env</code> viram <code>[REDIGIDO]</code>. Se um agente "devolveu" uma chave e vocêÂª vêÂª <code>[REDIGIDO]</code>, estêÂ¡ funcionando. NêÂ£o peêÂ§a para o bot imprimir segredos; ele nêÂ£o vai, e êÂ© assim que deve ser.</p>
+  <p class="text-neutral-300" data-ARCKHÉ-block="m3-1-t6-p2">Toda resposta que sai passa pela <strong>guarda de exfiltraêÂ§êÂ£o</strong>: token, chave de API, JWT e os valores das variêÂ¡veis sensêÂ­veis do <code>.env</code> viram <code>[REDIGIDO]</code>. Se um agente "devolveu" uma chave e vocêÂª vêÂª <code>[REDIGIDO]</code>, estêÂ¡ funcionando. NêÂ£o peêÂ§a para o bot imprimir segredos; ele nêÂ£o vai, e êÂ© assim que deve ser.</p>
 </div>
-  <div class="flex justify-start mt-6"><button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHê-read-label>Marcar como lido</span></button></div>
+  <div class="flex justify-start mt-6"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex justify-start items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors"><span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button></div>
 </section>
       <section class="mb-12">
   <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
@@ -731,8 +731,8 @@ Recentes
   </div>
 </section>
     </div>
-    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start">
-  <p class="ARCKHê-toc-progress"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
+    <nav data-ARCKHÉ-toc aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start">
+  <p class="ARCKHÉ-toc-progress"><span data-ARCKHÉ-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
   <ul class="space-y-1">
     <li><a href="#topico-1">1. Mapa dos comandos</a></li>
 <li><a href="#topico-2">2. Fila na prêÂ¡tica</a></li>
@@ -746,7 +746,7 @@ Recentes
 </main>
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>openpcbot v3: seu Jarvis local êÂ· ARCKHê AI êÂ· 2026</p>
+      <p>openpcbot v3: seu Jarvis local êÂ· ARCKHÉ AI êÂ· 2026</p>
     </div>
   </footer>
   <script>
@@ -754,7 +754,7 @@ function toggleTopic(button) {
   var panelId = button.getAttribute('aria-controls');
   var explanation = panelId ? document.getElementById(panelId) : null;
   if (!explanation) return;
-  var moduleCard = button.closest('[data-ARCKHê-module]') || button.closest('.module-shell') || document;
+  var moduleCard = button.closest('[data-ARCKHÉ-module]') || button.closest('.module-shell') || document;
   moduleCard.querySelectorAll('.topic-explanation.active').forEach(function (exp) {
     if (exp !== explanation) {
       exp.classList.remove('active');
@@ -787,24 +787,24 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-  window.ARCKHê.init();
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+  window.ARCKHÉ.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
   var nav = t.closest('nav');
   if (!nav) return;
-  var journey = t.closest('[data-ARCKHê-journey-open]');
-  if (journey && window.ARCKHê && ARCKHê.openJourney) {
+  var journey = t.closest('[data-ARCKHÉ-journey-open]');
+  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
     e.preventDefault();
-    ARCKHê.openJourney();
+    ARCKHÉ.openJourney();
     return;
   }
-  var toggle = t.closest('[data-ARCKHê-appearance-toggle]');
+  var toggle = t.closest('[data-ARCKHÉ-appearance-toggle]');
   if (toggle) {
-    var targetSel = toggle.getAttribute('data-ARCKHê-appearance-toggle');
-    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHê-appearance]');
+    var targetSel = toggle.getAttribute('data-ARCKHÉ-appearance-toggle');
+    var panel = targetSel ? document.querySelector(targetSel) : document.querySelector('[data-ARCKHÉ-appearance]');
     if (panel) {
       var open = panel.getAttribute('data-open') !== 'true';
       panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -813,29 +813,29 @@ document.addEventListener('click', function (e) {
     return;
   }
   var pairs = [
-    ['data-ARCKHê-set-theme', 'theme'],
-    ['data-ARCKHê-set-font', 'font'],
-    ['data-ARCKHê-set-fontscale', 'fontScale'],
-    ['data-ARCKHê-set-linewidth', 'lineWidth'],
-    ['data-ARCKHê-set-leading', 'leading'],
-    ['data-ARCKHê-set-accent', 'accent']
+    ['data-ARCKHÉ-set-theme', 'theme'],
+    ['data-ARCKHÉ-set-font', 'font'],
+    ['data-ARCKHÉ-set-fontscale', 'fontScale'],
+    ['data-ARCKHÉ-set-linewidth', 'lineWidth'],
+    ['data-ARCKHÉ-set-leading', 'leading'],
+    ['data-ARCKHÉ-set-accent', 'accent']
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.ARCKHê && ARCKHê.setPref) {
+    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
-      ARCKHê.setPref(key, value);
+      ARCKHÉ.setPref(key, value);
       return;
     }
   }
   var theme = t.closest('#theme-toggle');
   if (theme) {
     var html = document.documentElement;
-    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark';
-    if (window.ARCKHê && ARCKHê.setPref) {
-      ARCKHê.setPref('theme', next);
+    var next = html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark';
+    if (window.ARCKHÉ && ARCKHÉ.setPref) {
+      ARCKHÉ.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
