@@ -4,8 +4,8 @@
  * Namespace unico: window.ARCKHÉ (IIFE inline, sem build, sem deps).
  * Enhancement progressivo: se isto quebrar ou o localStorage estiver
  * bloqueado, o curso continua 100% legivel. Toda I/O em wrappers
- * no-throw; falha sempre para o estado seguro. Modelo de dados = Â§1
- * do DESIGN-SPEC; API = Â§2; markup = Â§4.
+ * no-throw; falha sempre para o estado seguro. Modelo de dados = §1
+ * do DESIGN-SPEC; API = §2; markup = §4.
  *
  * Chaves localStorage:
  *   ARCKHÉ.<courseId>.read   { "modulo-1-1#topico-3": true, ... }
@@ -29,7 +29,7 @@
 
   var SCHEMA_VERSION = 1;
 
-  // Nomes canonicos das CSS vars (espelham Â§3.5 / learn.css).
+  // Nomes canonicos das CSS vars (espelham §3.5 / learn.css).
   var coreVars = {
     fontScale: '--ARCKHÉ-font-scale',   // multiplicador no :root (1 | 1.12 | 1.25)
     measure: '--measure',              // largura da prosa (ch)
@@ -94,7 +94,7 @@
   };
 
   // ===================================================================
-  // 1. UTILITARIOS BLINDADOS (Â§2.10) â€” nao-publicos, no-throw
+  // 1. UTILITARIOS BLINDADOS (§2.10) â€” nao-publicos, no-throw
   // ===================================================================
 
   function warn() {
@@ -313,7 +313,7 @@
   function setMeta(o) { return storageSet(key('meta'), o); }
 
   // ===================================================================
-  // 3. PREFS / TEMA (Â§2.8, Â§3) â€” global ARCKHÉ.prefs + fallback legado
+  // 3. PREFS / TEMA (§2.8, §3) â€” global ARCKHÉ.prefs + fallback legado
   // ===================================================================
 
   function migratePrefs(p) {
@@ -463,7 +463,7 @@
   }
 
   // ===================================================================
-  // 4. PROGRESSO (derivado do DOM) â€” Â§2.2
+  // 4. PROGRESSO (derivado do DOM) â€” §2.2
   // ===================================================================
 
   // Lista todos os ids de topico (data-ARCKHÉ-topic) no DOM, com escopo.
@@ -656,7 +656,7 @@
     // slot de icone legado (single-icon): troca o glifo. O padrao 4-span
     // (.ARCKHÉ-ico-todo/.ARCKHÉ-ico-done) ja e regido por CSS via aria-pressed.
     var ico = btn.querySelector('.ARCKHÉ-read-icon');
-    if (ico) ico.textContent = isOn ? 'â—' : 'â—‹';
+    if (ico) ico.textContent = isOn ? '●' : '○';
     if (sec) sec.classList.toggle('is-read', isOn);
   }
 
@@ -721,7 +721,7 @@
   }
 
   // ===================================================================
-  // 5. DUVIDA â€” Â§2.3
+  // 5. DUVIDA â€” §2.3
   // ===================================================================
 
   function toggleDoubt(itemId) {
@@ -794,7 +794,7 @@
   }
 
   // ===================================================================
-  // 6. NOTAS / HIGHLIGHT â€” Â§2.4 (TreeWalker, nunca surroundContents)
+  // 6. NOTAS / HIGHLIGHT â€” §2.4 (TreeWalker, nunca surroundContents)
   // ===================================================================
 
   // Acha o bloco anotavel (data-ARCKHÉ-block) que contem o node.
@@ -927,7 +927,7 @@
     return rec.id;
   }
 
-  // Re-ancoragem por busca literal do quote (fallbacks Â§1.4).
+  // Re-ancoragem por busca literal do quote (fallbacks §1.4).
   function applyByQuote(block, rec) {
     var text = block.textContent || '';
     var idx = text.indexOf(rec.quote);
@@ -1208,7 +1208,7 @@
   }
 
   // ===================================================================
-  // 7. JORNADA â€” Â§2.5 (modal acessivel)
+  // 7. JORNADA â€” §2.5 (modal acessivel)
   // ===================================================================
 
   function getFocusable(root) {
@@ -1631,7 +1631,7 @@
   }
 
   // ===================================================================
-  // 8. CONTINUAR DE ONDE PAREI â€” Â§2.6
+  // 8. CONTINUAR DE ONDE PAREI â€” §2.6
   // ===================================================================
 
   function saveCheckpoint(topicId) {
@@ -1683,7 +1683,7 @@
   }
 
   // ===================================================================
-  // 9. EXPORT / IMPORT â€” Â§2.7 (round-trip lossless)
+  // 9. EXPORT / IMPORT â€” §2.7 (round-trip lossless)
   // ===================================================================
 
   function buildExportObject() {
@@ -1848,7 +1848,7 @@
   }
 
   // ===================================================================
-  // 10. CHECAGEM LEVE â€” Â§2.9 (nunca bloqueia)
+  // 10. CHECAGEM LEVE â€” §2.9 (nunca bloqueia)
   // ===================================================================
 
   function registerCheck(id, def) {
@@ -1902,7 +1902,7 @@
   }
 
   // ===================================================================
-  // 11. SELETOR DE APARENCIA (popover na nav) â€” Â§3.8
+  // 11. SELETOR DE APARENCIA (popover na nav) â€” §3.8
   // ===================================================================
 
   function syncAppearanceUI() {
