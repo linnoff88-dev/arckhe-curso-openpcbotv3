@@ -1,6 +1,6 @@
 # Curso: openpcbot v3, seu Jarvis local
 
-Curso completo sobre o [openpcbotv3](https://github.com/linnoff88-dev/openpcbotv3): o que é, como instalar e operar, como usar no dia a dia e como configurar e estender. Formato ARCKHÉ AI v2 (dark âmbar com camada de aprendizagem: progresso, marcar lido, dúvidas, anotações, minha jornada, temas).
+Curso completo sobre o [openpcbotv3](https://github.com/linnoff88-dev/arckhe-openpcbotv3): o que é, como instalar e operar, como usar no dia a dia e como configurar e estender. Formato ARCKHÉ AI v2 (dark âmbar com camada de aprendizagem: progresso, marcar lido, dúvidas, anotações, minha jornada, temas).
 
 **No ar:** https://linnoff88-dev.github.io/arckhe-curso-openpcbotv3/
 
@@ -38,7 +38,7 @@ Mudou o projeto? Atualize o módulo correspondente e rode `python3 scripts/verif
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-openpcbotv3/cursos/274-openpcbot-v3-seu-jarvis-local-instalar-usar-e-configurar/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-openpcbotv3/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-openpcbotv3/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-openpcbotv3/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-openpcbotv3/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-openpcbotv3/)
 <!-- /arckhe-backlink:v1 -->
