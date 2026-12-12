@@ -21,8 +21,8 @@ for f in paginas:
     if '<meta name="ARCKHÉ-course" content="curso-openpcbotv3">' not in s: falha(f, 'meta ARCKHÉ-course errado')
     if '—' in s: falha(f, f'{s.count("—")} travessão(ões)')
     if 'justify-center' in re.sub(r'<svg.*?</svg>', '', s, flags=re.S): falha(f, 'justify-center presente')
-    if 'linnoff88-dev.github.io/arckhe-curso-openpcbotv3' not in s: falha(f, 'link PRO ausente')
-    if 'text-sky-400' not in s or 'linnoff88-dev.github.io/arckhe-curso-openpcbotv3' not in s: falha(f, 'link ARCKHÉ AI.CLUB ausente')
+    if 'https://linnoff88-dev.github.io/arckhe-curso-openpcbotv3/arckhe-curso-openpcbotv3' not in s: falha(f, 'link PRO ausente')
+    if 'text-sky-400' not in s or 'https://linnoff88-dev.github.io/arckhe-curso-openpcbotv3/arckhe-curso-openpcbotv3' not in s: falha(f, 'link ARCKHÉ AI ausente')
     if 'learn.css' not in s or 'learn.js' not in s or 'ARCKHÉ AI.init' not in s: falha(f, 'camada de aprendizagem incompleta')
     if not re.search(r'<head>\s*<meta charset[^>]*>\s*<meta name="viewport"[^>]*>\s*<meta name="ARCKHÉ-course"[^>]*>\s*<script>\s*\(function', s): falha(f, 'anti-FOUC não é o primeiro script do head')
     for velho in ['Command Center', 'open-source-ai', 'Seguro mental', 'Opere com estabilidade', 'Stack Local', 'Escolha o modelo certo', 'Monte o painel']:
